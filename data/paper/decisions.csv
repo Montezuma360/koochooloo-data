@@ -660,3 +660,13 @@ date,strategy,symbol,decision,rsi,reason
 2026-11-27,research_setup_trend,BSM,NO_TRADE,40.4,"trend brake: the S&P 500 (717) is below its 200-day average (731), so no new entries"
 2026-11-27,research_setup_trend,UMH,NO_TRADE,47.9,"trend brake: the S&P 500 (717) is below its 200-day average (731), so no new entries"
 2026-11-27,research_setup_trend,HBCP,NO_TRADE,47.9,"trend brake: the S&P 500 (717) is below its 200-day average (731), so no new entries"
+2026-11-30,insider_cluster3,PCYO,NO_TRADE,45.4,all 50 slots are full
+2026-11-30,insider_big_250k,CCG,NO_TRADE,58.6,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-11-30,insider_big_250k,QTRX,NO_TRADE,32.3,all 50 slots are full
+2026-11-30,insider_big_250k,BETA,NO_TRADE,38.1,all 50 slots are full
+2026-11-30,insider_big_250k,WRD,NO_TRADE,34.3,all 50 slots are full
+2026-11-30,insider_big_250k,IESC,NO_TRADE,43.0,all 50 slots are full
+2026-11-30,insider_cluster2_smallcap,TMC,TRADE,46.1,"2 insiders each bought $25k+ within 30 days. Bought $1,977 (2.0% of the portfolio, the 2% cap) at the 2026-11-30 open, 2.13; RSI 46 is neutral"
+2026-11-30,insider_cluster2_smallcap,IESC,NO_TRADE,43.0,not a smaller company (trades $101M a day)
+2026-11-30,research_setup,TMC,TRADE,46.1,"research setup: 2 insiders bought $838,400 in total within 30 days (Barron Gerard, Karkar Andrei); 2 officers or directors each bought $25k+. Bought $1,990 (2.0% of the portfolio, the 2% cap) at the 2026-11-30 open, 2.13; RSI 46 is neutral"
+2026-11-30,research_setup_trend,TMC,NO_TRADE,46.1,"trend brake: the S&P 500 (728) is below its 200-day average (731), so no new entries"
