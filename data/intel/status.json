@@ -1,29 +1,29 @@
 {
- "updated": "2026-11-30T09:04:41Z",
+ "updated": "2026-11-30T09:05:56Z",
  "market_open": false,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
  },
  "sources": {
   "crypto": {
-   "last_try": "2026-11-30T08:50:58Z",
+   "last_try": "2026-11-30T09:05:56Z",
    "result": "100 coins, 15 trending, 3 exchanges",
-   "last_ok": "2026-11-30T08:50:58Z",
-   "seconds": 1.1,
+   "last_ok": "2026-11-30T09:05:56Z",
+   "seconds": 1.2,
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-11-30T09:04:41Z",
+   "last_try": "2026-11-30T09:05:56Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-11-30T09:04:41Z",
+   "last_ok": "2026-11-30T09:05:56Z",
    "seconds": 0.3,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
-   "last_try": "2026-11-30T08:05:47Z",
+   "last_try": "2026-11-30T09:05:56Z",
    "result": "19 (Extreme Fear)",
-   "last_ok": "2026-11-30T08:05:47Z",
-   "seconds": 0.2,
+   "last_ok": "2026-11-30T09:05:56Z",
+   "seconds": 0.3,
    "every_minutes": 60
   },
   "onchain": {
@@ -41,10 +41,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-11-30T09:04:41Z",
+   "last_try": "2026-11-30T09:05:56Z",
    "result": "31 quotes",
-   "last_ok": "2026-11-30T09:04:41Z",
-   "seconds": 1.9,
+   "last_ok": "2026-11-30T09:05:56Z",
+   "seconds": 1.2,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -55,10 +55,10 @@
    "every_minutes": 120
   },
   "macro_global": {
-   "last_try": "2026-11-30T03:05:58Z",
+   "last_try": "2026-11-30T09:05:56Z",
    "result": "7 series, 1 failed",
-   "last_ok": "2026-11-30T03:05:58Z",
-   "seconds": 3.6,
+   "last_ok": "2026-11-30T09:05:56Z",
+   "seconds": 4.0,
    "every_minutes": 360
   },
   "calendar": {
@@ -69,17 +69,17 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-11-30T09:04:41Z",
+   "last_try": "2026-11-30T09:05:56Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-11-30T09:04:41Z",
-   "seconds": 3.0,
+   "last_ok": "2026-11-30T09:05:56Z",
+   "seconds": 2.9,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-11-30T09:04:41Z",
+   "last_try": "2026-11-30T09:05:56Z",
    "result": "59 new filings (3 with a red flag)",
-   "last_ok": "2026-11-30T09:04:41Z",
-   "seconds": 1.7,
+   "last_ok": "2026-11-30T09:05:56Z",
+   "seconds": 5.9,
    "every_minutes": 2
   },
   "options": {
@@ -98,17 +98,17 @@
    "every_minutes": 60
   },
   "stocktwits": {
-   "last_try": "2026-11-30T08:50:58Z",
+   "last_try": "2026-11-30T09:05:56Z",
    "result": "30 trending",
-   "last_ok": "2026-11-30T08:50:58Z",
-   "seconds": 0.2,
+   "last_ok": "2026-11-30T09:05:56Z",
+   "seconds": 0.3,
    "every_minutes": 15
   },
   "reddit_forums": {
-   "last_try": "2026-11-30T08:35:44Z",
+   "last_try": "2026-11-30T09:05:56Z",
    "result": "5 forums",
-   "last_ok": "2026-11-30T08:35:44Z",
-   "seconds": 1.8,
+   "last_ok": "2026-11-30T09:05:56Z",
+   "seconds": 1.5,
    "every_minutes": 30
   },
   "finnhub": {
@@ -119,17 +119,17 @@
    "every_minutes": 360
   },
   "crypto_sectors": {
-   "last_try": "2026-11-30T08:05:47Z",
-   "result": "382 sectors; best Prediction Markets +35.0%, worst Trump-Affiliated -5.3%",
-   "last_ok": "2026-11-30T08:05:47Z",
+   "last_try": "2026-11-30T09:05:56Z",
+   "result": "382 sectors; best Prediction Markets +36.4%, worst Trump-Affiliated -5.7%",
+   "last_ok": "2026-11-30T09:05:56Z",
    "seconds": 0.1,
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-11-30T09:04:41Z",
-   "result": "BTC 59465.9, ETH 1656.46, SOL 71.59 from 3 exchanges",
-   "last_ok": "2026-11-30T09:04:41Z",
-   "seconds": 1.1,
+   "last_try": "2026-11-30T09:05:56Z",
+   "result": "BTC 59353.8, ETH 1655.39, SOL 71.54 from 3 exchanges",
+   "last_ok": "2026-11-30T09:05:56Z",
+   "seconds": 0.6,
    "every_minutes": 1
   }
  }
