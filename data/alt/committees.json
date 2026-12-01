@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24T00:16:04Z",
+ "updated": "2026-12-01T12:00:18Z",
  "source": "github.com/unitedstates/congress-legislators (public domain)",
  "members": {
   "C000127": {
@@ -4765,7 +4765,7 @@
     },
     {
      "committee": "House Committee on Foreign Affairs: Middle East and North Africa",
-     "role": "Ranking Member"
+     "role": "member, minority"
     }
    ]
   },
@@ -5196,6 +5196,10 @@
     },
     {
      "committee": "House Committee on Appropriations: Energy and Water Development and Related Agencies",
+     "role": "member, minority"
+    },
+    {
+     "committee": "House Committee on Foreign Affairs: Oversight and Intelligence",
      "role": "member, minority"
     },
     {
@@ -7062,6 +7066,10 @@
     {
      "committee": "House Committee on Appropriations: Financial Services and General Government",
      "role": "member, minority"
+    },
+    {
+     "committee": "House Committee on Foreign Affairs: Africa",
+     "role": "member, minority"
     }
    ]
   },
@@ -8784,7 +8792,7 @@
      "role": "member, minority"
     },
     {
-     "committee": "House Committee on Foreign Affairs: Oversight and Intelligence",
+     "committee": "House Committee on Foreign Affairs: Middle East and North Africa",
      "role": "member, minority"
     }
    ]
@@ -10149,7 +10157,7 @@
    "name": "Kevin Hern",
    "last": "Hern",
    "party": "Republican",
-   "chamber": "rep",
+   "chamber": "sen",
    "state": "OK",
    "committees": [
     {
@@ -15166,7 +15174,7 @@
      "role": "member, minority"
     },
     {
-     "committee": "House Committee on Foreign Affairs: Oversight and Intelligence",
+     "committee": "House Committee on Foreign Affairs: Middle East and North Africa",
      "role": "Ranking Member"
     },
     {
@@ -15410,6 +15418,10 @@
     {
      "committee": "House Committee on Foreign Affairs: Western Hemisphere",
      "role": "member, minority"
+    },
+    {
+     "committee": "House Committee on Foreign Affairs: Oversight and Intelligence",
+     "role": "Ranking Member"
     }
    ]
   },
@@ -18634,6 +18646,10 @@
      "role": "member, minority"
     },
     {
+     "committee": "House Committee on Foreign Affairs: Western Hemisphere",
+     "role": "member, minority"
+    },
+    {
      "committee": "House Committee on Oversight and Government Reform: Federal Law Enforcement",
      "role": "member, minority"
     },
@@ -19060,7 +19076,15 @@
      "role": "member, minority"
     },
     {
+     "committee": "House Committee on Veterans' Affairs: Health",
+     "role": "member, minority"
+    },
+    {
      "committee": "House Committee on Armed Services: Military Personnel",
+     "role": "member, minority"
+    },
+    {
+     "committee": "House Committee on Veterans' Affairs: Technology Modernization",
      "role": "member, minority"
     }
    ]
@@ -20309,31 +20333,6 @@
     }
    ]
   },
-  "A000383": {
-   "name": "Alan Armstrong",
-   "last": "Armstrong",
-   "party": "Republican",
-   "chamber": "sen",
-   "state": "OK",
-   "committees": [
-    {
-     "committee": "Senate Committee on Health, Education, Labor, and Pensions",
-     "role": "member, majority"
-    },
-    {
-     "committee": "Senate Committee on Health, Education, Labor, and Pensions: Employment and Workplace Safety",
-     "role": "member, majority"
-    },
-    {
-     "committee": "Senate Committee on Health, Education, Labor, and Pensions: Primary Health and Retirement Security",
-     "role": "member, majority"
-    },
-    {
-     "committee": "Senate Committee on Indian Affairs",
-     "role": "member, majority"
-    }
-   ]
-  },
   "F000485": {
    "name": "Clay Fuller",
    "last": "Fuller",
@@ -20407,7 +20406,76 @@
    "party": "Republican",
    "chamber": "sen",
    "state": "SC",
-   "committees": []
+   "committees": [
+    {
+     "committee": "Senate Committee on Appropriations",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on Appropriations: Commerce, Justice, Science, and Related Agencies",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on Appropriations: Energy and Water Development",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on Appropriations: Financial Services and General Government",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on Appropriations: Departments of Labor, Health and Human Services, and Education, and Related Agencies",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on Appropriations: Military Construction, Veterans Affairs, and Related Agencies",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on Appropriations: Transportation, Housing and Urban Development, and Related Agencies",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on Environment and Public Works",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on Environment and Public Works: Chemical Safety, Waste Management, Environmental Justice, and Regulatory Oversight",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on Environment and Public Works: Clean Air, Climate, and Nuclear Innovation and Safety",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on Environment and Public Works: Transportation and Infrastructure",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on the Budget",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on the Judiciary",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on the Judiciary: Crime and Counterterrorism",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on the Judiciary: Federal Courts, Oversight, Agency Action, and Federal Rights",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on the Judiciary: Border Security and Immigration",
+     "role": "member, majority"
+    },
+    {
+     "committee": "Senate Committee on the Judiciary: Privacy, Technology, and the Law",
+     "role": "member, majority"
+    }
+   ]
   },
   "B001328": {
    "name": "Everton Blair Jr.",
@@ -20415,7 +20483,12 @@
    "party": "Democrat",
    "chamber": "rep",
    "state": "GA",
-   "committees": []
+   "committees": [
+    {
+     "committee": "House Committee on Financial Services",
+     "role": "member, minority"
+    }
+   ]
   },
   "W000832": {
    "name": "Aisha Wahab",
@@ -20423,6 +20496,14 @@
    "party": "Democrat",
    "chamber": "rep",
    "state": "CA",
+   "committees": []
+  },
+  "T000493": {
+   "name": "Kevin Hern",
+   "last": "Tedford",
+   "party": "Republican",
+   "chamber": "rep",
+   "state": "OK",
    "committees": []
   }
  }
