@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:51:32Z",
+ "updated": "2026-12-02T05:52:34Z",
  "market_open": false,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
@@ -13,9 +13,9 @@
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-02T05:51:32Z",
+   "last_try": "2026-12-02T05:52:34Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-02T05:51:32Z",
+   "last_ok": "2026-12-02T05:52:34Z",
    "seconds": 0.4,
    "every_minutes": 1
   },
@@ -41,9 +41,9 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-02T05:51:32Z",
+   "last_try": "2026-12-02T05:52:34Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-02T05:51:32Z",
+   "last_ok": "2026-12-02T05:52:34Z",
    "seconds": 1.2,
    "every_minutes": 1
   },
@@ -69,17 +69,17 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-02T05:51:32Z",
+   "last_try": "2026-12-02T05:52:34Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-12-02T05:51:32Z",
-   "seconds": 1.7,
+   "last_ok": "2026-12-02T05:52:34Z",
+   "seconds": 1.8,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-02T05:50:56Z",
+   "last_try": "2026-12-02T05:52:34Z",
    "result": "0 new filings (0 with a red flag)",
-   "last_ok": "2026-12-02T05:50:56Z",
-   "seconds": 1.7,
+   "last_ok": "2026-12-02T05:52:34Z",
+   "seconds": 7.5,
    "every_minutes": 2
   },
   "options": {
@@ -126,9 +126,9 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-02T05:51:32Z",
-   "result": "BTC 59764.9, ETH 1665.54, SOL 72.29 from 3 exchanges",
-   "last_ok": "2026-12-02T05:51:32Z",
+   "last_try": "2026-12-02T05:52:34Z",
+   "result": "BTC 59768.29, ETH 1665.94, SOL 72.28 from 3 exchanges",
+   "last_ok": "2026-12-02T05:52:34Z",
    "seconds": 0.8,
    "every_minutes": 1
   }
