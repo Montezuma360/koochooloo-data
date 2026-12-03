@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:53:35Z",
+ "updated": "2026-12-03T11:54:39Z",
  "market_open": false,
  "failed": {
   "crypto": "HTTPError: HTTP Error 400: Bad Request",
@@ -15,9 +15,9 @@
    "error": "HTTPError: HTTP Error 400: Bad Request"
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-03T11:53:35Z",
+   "last_try": "2026-12-03T11:54:39Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-03T11:53:35Z",
+   "last_ok": "2026-12-03T11:54:39Z",
    "seconds": 0.2,
    "every_minutes": 1
   },
@@ -43,10 +43,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-03T11:53:35Z",
+   "last_try": "2026-12-03T11:54:39Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-03T11:53:35Z",
-   "seconds": 1.5,
+   "last_ok": "2026-12-03T11:54:39Z",
+   "seconds": 1.6,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -71,10 +71,10 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-03T11:53:35Z",
-   "result": "1 new headlines from 15 feeds",
-   "last_ok": "2026-12-03T11:53:35Z",
-   "seconds": 2.0,
+   "last_try": "2026-12-03T11:54:39Z",
+   "result": "7 new headlines from 15 feeds",
+   "last_ok": "2026-12-03T11:54:39Z",
+   "seconds": 3.1,
    "every_minutes": 1
   },
   "sec_filings": {
@@ -128,9 +128,9 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-03T11:53:35Z",
-   "result": "BTC 52689.3, ETH 1525.01, SOL 64.43 from 3 exchanges",
-   "last_ok": "2026-12-03T11:53:35Z",
+   "last_try": "2026-12-03T11:54:39Z",
+   "result": "BTC 52642.0, ETH 1524.45, SOL 64.43 from 3 exchanges",
+   "last_ok": "2026-12-03T11:54:39Z",
    "seconds": 0.9,
    "every_minutes": 1
   }
