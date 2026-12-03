@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:42:02Z",
+ "updated": "2026-12-03T22:53:28Z",
  "market_open": false,
  "failed": {
   "onchain": "URLError: <urlopen error [Errno 101] Network is unreachable>",
@@ -7,17 +7,17 @@
  },
  "sources": {
   "crypto": {
-   "last_try": "2026-12-03T22:33:45Z",
+   "last_try": "2026-12-03T22:53:28Z",
    "result": "100 coins, 15 trending, 3 exchanges",
-   "last_ok": "2026-12-03T22:33:45Z",
-   "seconds": 1.2,
+   "last_ok": "2026-12-03T22:53:28Z",
+   "seconds": 1.1,
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-03T22:42:02Z",
+   "last_try": "2026-12-03T22:53:28Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-03T22:42:02Z",
-   "seconds": 0.2,
+   "last_ok": "2026-12-03T22:53:28Z",
+   "seconds": 0.4,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
@@ -28,12 +28,11 @@
    "every_minutes": 60
   },
   "onchain": {
-   "last_try": "2026-12-03T22:42:02Z",
-   "result": "block 978669, 10 sat/vB",
-   "last_ok": "2026-12-03T22:37:43Z",
-   "seconds": 642.6,
-   "every_minutes": 5,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "last_try": "2026-12-03T22:53:28Z",
+   "result": "block 978670, 9 sat/vB",
+   "last_ok": "2026-12-03T22:53:28Z",
+   "seconds": 1.8,
+   "every_minutes": 5
   },
   "onchain_daily": {
    "last_try": "2026-12-03T18:48:44Z",
@@ -43,10 +42,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-03T22:42:02Z",
+   "last_try": "2026-12-03T22:53:28Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-03T22:42:02Z",
-   "seconds": 1.6,
+   "last_ok": "2026-12-03T22:53:28Z",
+   "seconds": 1.5,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -71,17 +70,17 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-03T22:42:02Z",
-   "result": "1 new headlines from 15 feeds",
-   "last_ok": "2026-12-03T22:42:02Z",
-   "seconds": 1.5,
+   "last_try": "2026-12-03T22:53:28Z",
+   "result": "16 new headlines from 15 feeds",
+   "last_ok": "2026-12-03T22:53:28Z",
+   "seconds": 2.0,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-03T22:42:02Z",
+   "last_try": "2026-12-03T22:53:28Z",
    "result": "0 new filings (0 with a red flag)",
-   "last_ok": "2026-12-03T22:42:02Z",
-   "seconds": 16.9,
+   "last_ok": "2026-12-03T22:53:28Z",
+   "seconds": 11.5,
    "every_minutes": 2
   },
   "options": {
@@ -100,16 +99,16 @@
    "every_minutes": 60
   },
   "stocktwits": {
-   "last_try": "2026-12-03T22:33:45Z",
+   "last_try": "2026-12-03T22:53:28Z",
    "result": "30 trending",
-   "last_ok": "2026-12-03T22:33:45Z",
-   "seconds": 0.2,
+   "last_ok": "2026-12-03T22:53:28Z",
+   "seconds": 0.1,
    "every_minutes": 15
   },
   "reddit_forums": {
-   "last_try": "2026-12-03T22:42:02Z",
+   "last_try": "2026-12-03T22:53:28Z",
    "result": "5 forums",
-   "last_ok": "2026-12-03T22:42:02Z",
+   "last_ok": "2026-12-03T22:53:28Z",
    "seconds": 1.5,
    "every_minutes": 30
   },
@@ -128,9 +127,9 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-03T22:42:02Z",
-   "result": "BTC 53725.5, ETH 1637.91, SOL 70.09 from 3 exchanges",
-   "last_ok": "2026-12-03T22:42:02Z",
+   "last_try": "2026-12-03T22:53:28Z",
+   "result": "BTC 53545.3, ETH 1630.48, SOL 69.68 from 3 exchanges",
+   "last_ok": "2026-12-03T22:53:28Z",
    "seconds": 0.7,
    "every_minutes": 1
   }
