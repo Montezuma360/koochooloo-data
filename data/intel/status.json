@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:02:54Z",
+ "updated": "2026-12-03T12:03:40Z",
  "market_open": false,
  "failed": {
   "crypto": "HTTPError: HTTP Error 400: Bad Request",
@@ -15,10 +15,10 @@
    "error": "HTTPError: HTTP Error 400: Bad Request"
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-03T12:02:54Z",
+   "last_try": "2026-12-03T12:03:40Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-03T12:02:54Z",
-   "seconds": 0.2,
+   "last_ok": "2026-12-03T12:03:40Z",
+   "seconds": 0.3,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
@@ -43,10 +43,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-03T12:02:54Z",
+   "last_try": "2026-12-03T12:03:40Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-03T12:02:54Z",
-   "seconds": 1.5,
+   "last_ok": "2026-12-03T12:03:40Z",
+   "seconds": 1.8,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -71,17 +71,17 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-03T12:02:54Z",
-   "result": "7 new headlines from 15 feeds",
-   "last_ok": "2026-12-03T12:02:54Z",
-   "seconds": 1.8,
+   "last_try": "2026-12-03T12:03:40Z",
+   "result": "1 new headlines from 15 feeds",
+   "last_ok": "2026-12-03T12:03:40Z",
+   "seconds": 3.7,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-03T12:02:54Z",
-   "result": "1 new filings (0 with a red flag)",
-   "last_ok": "2026-12-03T12:02:54Z",
-   "seconds": 10.8,
+   "last_try": "2026-12-03T12:03:40Z",
+   "result": "2 new filings (0 with a red flag)",
+   "last_ok": "2026-12-03T12:03:40Z",
+   "seconds": 14.4,
    "every_minutes": 2
   },
   "options": {
@@ -128,10 +128,10 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-03T12:02:54Z",
-   "result": "BTC 52419.1, ETH 1517.87, SOL 63.96 from 3 exchanges",
-   "last_ok": "2026-12-03T12:02:54Z",
-   "seconds": 1.0,
+   "last_try": "2026-12-03T12:03:40Z",
+   "result": "BTC 52448.3, ETH 1519.47, SOL 64.07 from 3 exchanges",
+   "last_ok": "2026-12-03T12:03:40Z",
+   "seconds": 0.7,
    "every_minutes": 1
   }
  }
