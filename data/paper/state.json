@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 50,
+ "runs": 51,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -103,7 +103,7 @@
      "stop_pct": 0.1125,
      "industry": "55",
      "rsi": 65.3,
-     "last_value": 1953.2054687565183
+     "last_value": 1953.5296749268487
     },
     {
      "sym": "LBRT",
@@ -117,7 +117,7 @@
      "stop_pct": 0.25,
      "industry": "13",
      "rsi": 23.1,
-     "last_value": 2391.2054433840217
+     "last_value": 2390.374856340711
     },
     {
      "sym": "MTDR",
@@ -131,7 +131,7 @@
      "stop_pct": 0.1248,
      "industry": "13",
      "rsi": 35.1,
-     "last_value": 1958.9000275424858
+     "last_value": 1958.4961984223462
     },
     {
      "sym": "LKQ",
@@ -173,7 +173,7 @@
      "stop_pct": 0.1413,
      "industry": "35",
      "rsi": 61.7,
-     "last_value": 2096.107804359996
+     "last_value": 2094.2030740022838
     },
     {
      "sym": "TTMI",
@@ -229,7 +229,7 @@
      "stop_pct": 0.1737,
      "industry": "10",
      "rsi": 42.6,
-     "last_value": 2240.158481193556
+     "last_value": 2241.76656969308
     },
     {
      "sym": "GOOD",
@@ -299,7 +299,7 @@
      "stop_pct": 0.25,
      "industry": "34",
      "rsi": 48.7,
-     "last_value": 2270.1555198480773
+     "last_value": 2279.3650672472872
     },
     {
      "sym": "FF",
@@ -355,7 +355,7 @@
      "stop_pct": 0.1982,
      "industry": "73",
      "rsi": 55.7,
-     "last_value": 1979.721313454605
+     "last_value": 1973.822128279794
     },
     {
      "sym": "KEEL",
@@ -397,7 +397,7 @@
      "stop_pct": 0.25,
      "industry": "50",
      "rsi": 23.5,
-     "last_value": 1960.8945216711325
+     "last_value": 1962.8653150787454
     },
     {
      "sym": "FPS",
@@ -453,7 +453,7 @@
      "stop_pct": 0.1423,
      "industry": "13",
      "rsi": 38.8,
-     "last_value": 2142.6430773973857
+     "last_value": 2144.047660879871
     },
     {
      "sym": "LPTH",
@@ -551,7 +551,7 @@
      "stop_pct": 0.25,
      "industry": "20",
      "rsi": 41.5,
-     "last_value": 2046.1526592427174
+     "last_value": 2039.682617283563
     },
     {
      "sym": "PAL",
@@ -579,7 +579,7 @@
      "stop_pct": 0.1034,
      "industry": "67",
      "rsi": 33.1,
-     "last_value": 1893.6254674077788
+     "last_value": 1894.4788557644617
     },
     {
      "sym": "BA",
@@ -593,7 +593,7 @@
      "stop_pct": 0.0727,
      "industry": "37",
      "rsi": 30.0,
-     "last_value": 2060.6541119471153
+     "last_value": 2061.1292100465002
     },
     {
      "sym": "SRTS",
@@ -649,7 +649,7 @@
      "stop_pct": 0.1003,
      "industry": "67",
      "rsi": 26.8,
-     "last_value": 2018.430272556651
+     "last_value": 2016.6872013268944
     },
     {
      "sym": "SEI",
@@ -663,7 +663,7 @@
      "stop_pct": 0.25,
      "industry": "35",
      "rsi": 40.0,
-     "last_value": 2302.1064944699065
+     "last_value": 2302.414740570515
     },
     {
      "sym": "CRMD",
@@ -705,7 +705,7 @@
      "stop_pct": 0.25,
      "industry": "10",
      "rsi": 25.5,
-     "last_value": 2059.62293921533
+     "last_value": 2061.476827733684
     }
    ],
    "pending": [
@@ -725,6 +725,18 @@
      "sym": "IESC",
      "signal": "2026-12-03",
      "event": "2026-11-30",
+     "note": "3 insiders bought within 30 days"
+    },
+    {
+     "sym": "BNGO",
+     "signal": "2026-12-03",
+     "event": "2026-12-01",
+     "note": "3 insiders bought within 30 days"
+    },
+    {
+     "sym": "PED",
+     "signal": "2026-12-03",
+     "event": "2026-12-02",
      "note": "3 insiders bought within 30 days"
     }
    ],
@@ -886,7 +898,9 @@
     "BHR": "2026-12-02",
     "GPRE": "2026-12-03",
     "CWD": "2026-12-03",
-    "IESC": "2026-12-03"
+    "IESC": "2026-12-03",
+    "BNGO": "2026-12-03",
+    "PED": "2026-12-03"
    },
    "events": [
     {
@@ -1521,7 +1535,7 @@
     ],
     [
      "2026-12-03",
-     104331.14
+     104331.89
     ]
    ],
    "started": "2026-11-01",
@@ -1601,7 +1615,7 @@
      "stop_pct": 0.1009,
      "industry": "35",
      "rsi": 43.2,
-     "last_value": 2070.2088892443026
+     "last_value": 2070.6226057608137
     },
     {
      "sym": "DINO",
@@ -1615,7 +1629,7 @@
      "stop_pct": 0.1205,
      "industry": "46",
      "rsi": 42.5,
-     "last_value": 1653.9136407858252
+     "last_value": 1653.5516963839912
     },
     {
      "sym": "JBLU",
@@ -1671,7 +1685,7 @@
      "stop_pct": 0.1171,
      "industry": "35",
      "rsi": 26.5,
-     "last_value": 1969.500065986381
+     "last_value": 1969.2357313563436
     },
     {
      "sym": "MGM",
@@ -1685,7 +1699,7 @@
      "stop_pct": 0.0959,
      "industry": "70",
      "rsi": 51.6,
-     "last_value": 2088.472916456766
+     "last_value": 2087.537118981873
     },
     {
      "sym": "LSCC",
@@ -1727,7 +1741,7 @@
      "stop_pct": 0.1372,
      "industry": "35",
      "rsi": 23.8,
-     "last_value": 2081.255344849563
+     "last_value": 2080.6412893140373
     },
     {
      "sym": "GLXY",
@@ -1769,7 +1783,7 @@
      "stop_pct": 0.0977,
      "industry": "67",
      "rsi": 47.1,
-     "last_value": 1816.1410807417737
+     "last_value": 1819.240220685765
     },
     {
      "sym": "AN",
@@ -1783,7 +1797,7 @@
      "stop_pct": 0.1125,
      "industry": "55",
      "rsi": 65.3,
-     "last_value": 1951.8726288632547
+     "last_value": 1952.1966137998625
     },
     {
      "sym": "CACC",
@@ -1811,7 +1825,7 @@
      "stop_pct": 0.25,
      "industry": "13",
      "rsi": 23.1,
-     "last_value": 2390.851157451007
+     "last_value": 2390.0206934691873
     },
     {
      "sym": "BXMT",
@@ -1825,7 +1839,7 @@
      "stop_pct": 0.0948,
      "industry": "67",
      "rsi": 55.1,
-     "last_value": 1861.688442237729
+     "last_value": 1863.4186755214678
     },
     {
      "sym": "KYN",
@@ -1839,7 +1853,7 @@
      "stop_pct": 0.0644,
      "industry": null,
      "rsi": 31.9,
-     "last_value": 2129.645236285398
+     "last_value": 2130.7174834114335
     },
     {
      "sym": "CVS",
@@ -1895,7 +1909,7 @@
      "stop_pct": 0.06,
      "industry": "67",
      "rsi": 53.6,
-     "last_value": 1894.6698042768053
+     "last_value": 1893.599344904965
     },
     {
      "sym": "GFS",
@@ -1923,7 +1937,7 @@
      "stop_pct": 0.1257,
      "industry": "13",
      "rsi": 34.2,
-     "last_value": 1992.720870672584
+     "last_value": 1992.3100693531837
     },
     {
      "sym": "WCC",
@@ -1937,7 +1951,7 @@
      "stop_pct": 0.1726,
      "industry": "50",
      "rsi": 44.3,
-     "last_value": 2105.054623764546
+     "last_value": 2104.425200153284
     },
     {
      "sym": "LUMN",
@@ -1979,7 +1993,7 @@
      "stop_pct": 0.1148,
      "industry": "38",
      "rsi": 35.9,
-     "last_value": 2096.0081190229694
+     "last_value": 2096.1110831540313
     },
     {
      "sym": "BSM",
@@ -1993,7 +2007,7 @@
      "stop_pct": 0.06,
      "industry": "13",
      "rsi": 32.3,
-     "last_value": 1962.6302339871393
+     "last_value": 1963.364493316971
     },
     {
      "sym": "PSEC",
@@ -2021,7 +2035,7 @@
      "stop_pct": 0.25,
      "industry": "38",
      "rsi": 23.5,
-     "last_value": 2146.0696271743886
+     "last_value": 2144.605698955325
     },
     {
      "sym": "TXO",
@@ -2035,7 +2049,7 @@
      "stop_pct": 0.1004,
      "industry": "13",
      "rsi": 48.3,
-     "last_value": 1902.7863805247082
+     "last_value": 1905.0434491926421
     },
     {
      "sym": "CRH",
@@ -2049,7 +2063,7 @@
      "stop_pct": 0.0933,
      "industry": "32",
      "rsi": 63.8,
-     "last_value": 2059.253680422841
+     "last_value": 2059.040292909755
     },
     {
      "sym": "FUN",
@@ -2077,7 +2091,7 @@
      "stop_pct": 0.1737,
      "industry": "10",
      "rsi": 42.6,
-     "last_value": 2250.8878438234406
+     "last_value": 2252.503634351547
     },
     {
      "sym": "LILA",
@@ -2147,7 +2161,7 @@
      "stop_pct": 0.1373,
      "industry": "56",
      "rsi": 54.3,
-     "last_value": 2009.444082491961
+     "last_value": 2009.8802061028625
     },
     {
      "sym": "ALNY",
@@ -2175,7 +2189,7 @@
      "stop_pct": 0.25,
      "industry": "38",
      "rsi": 49.2,
-     "last_value": 2361.593124550986
+     "last_value": 2360.850078790845
     },
     {
      "sym": "BLMN",
@@ -2203,7 +2217,7 @@
      "stop_pct": 0.1648,
      "industry": "80",
      "rsi": 35.3,
-     "last_value": 2009.6943053306081
+     "last_value": 2014.0114790863822
     },
     {
      "sym": "KGS",
@@ -2252,6 +2266,24 @@
      "signal": "2026-12-03",
      "event": "2026-11-30",
      "note": "PENN ARTHUR H (Chairman) bought $273,105"
+    },
+    {
+     "sym": "NTRP",
+     "signal": "2026-12-03",
+     "event": "2026-11-30",
+     "note": "KERBY WILLIAM (Chief executive officer) bought $879,999"
+    },
+    {
+     "sym": "URSB",
+     "signal": "2026-12-03",
+     "event": "2026-12-02",
+     "note": "Totten Kenneth R. (President & CEO) bought $321,068"
+    },
+    {
+     "sym": "KRT",
+     "signal": "2026-12-03",
+     "event": "2026-12-03",
+     "note": "Yu Alan (Chief Executive Officer) bought $721,890"
     }
    ],
    "closed": [],
@@ -2507,7 +2539,10 @@
     "NAT": "2026-12-02",
     "NTZ": "2026-12-03",
     "ABTC": "2026-12-03",
-    "PNNT": "2026-12-03"
+    "PNNT": "2026-12-03",
+    "NTRP": "2026-12-03",
+    "URSB": "2026-12-03",
+    "KRT": "2026-12-03"
    },
    "events": [
     {
@@ -3387,7 +3422,7 @@
     ],
     [
      "2026-12-03",
-     102307.79
+     102316.35
     ]
    ],
    "started": "2026-11-01",
@@ -3411,7 +3446,7 @@
      "stop_pct": 0.0903,
      "industry": "48",
      "rsi": 38.6,
-     "last_value": 2164.9940366881665
+     "last_value": 2166.413647142498
     },
     {
      "sym": "LLY",
@@ -3425,7 +3460,7 @@
      "stop_pct": 0.0886,
      "industry": "28",
      "rsi": 68.0,
-     "last_value": 1944.3412983649655
+     "last_value": 1944.516045490469
     },
     {
      "sym": "CMS",
@@ -3439,7 +3474,7 @@
      "stop_pct": 0.06,
      "industry": "49",
      "rsi": 54.3,
-     "last_value": 2011.4758417036094
+     "last_value": 2011.3337599819108
     },
     {
      "sym": "GLW",
@@ -3467,7 +3502,7 @@
      "stop_pct": 0.06,
      "industry": "20",
      "rsi": 54.8,
-     "last_value": 1959.4687186626752
+     "last_value": 1959.8819085372963
     },
     {
      "sym": "TXN",
@@ -3509,7 +3544,7 @@
      "stop_pct": 0.06,
      "industry": "67",
      "rsi": 48.5,
-     "last_value": 2007.9788032157555
+     "last_value": 2007.9003759308946
     },
     {
      "sym": "MU",
@@ -3537,7 +3572,7 @@
      "stop_pct": 0.0762,
      "industry": "67",
      "rsi": 48.5,
-     "last_value": 1980.1717583912705
+     "last_value": 1981.3683098223787
     },
     {
      "sym": "C",
@@ -3551,7 +3586,7 @@
      "stop_pct": 0.0757,
      "industry": "60",
      "rsi": 36.0,
-     "last_value": 2037.445988799487
+     "last_value": 2037.6192632849595
     },
     {
      "sym": "KLAC",
@@ -3803,7 +3838,7 @@
     ],
     [
      "2026-12-03",
-     101282.44
+     101285.6
     ]
    ],
    "started": "2026-11-01",
@@ -3827,7 +3862,7 @@
      "stop_pct": 0.1854,
      "industry": "73",
      "rsi": 37.2,
-     "last_value": 1982.2728056330923
+     "last_value": 1982.4569341861356
     },
     {
      "sym": "AAPL",
@@ -3855,7 +3890,7 @@
      "stop_pct": 0.0805,
      "industry": "73",
      "rsi": 60.1,
-     "last_value": 1916.3884458650723
+     "last_value": 1916.1284705845442
     },
     {
      "sym": "CME",
@@ -3897,7 +3932,7 @@
      "stop_pct": 0.1402,
      "industry": "49",
      "rsi": 47.1,
-     "last_value": 2226.906340052437
+     "last_value": 2227.9890052409
     }
    ],
    "pending": [],
@@ -4150,7 +4185,7 @@
     ],
     [
      "2026-12-03",
-     100121.4
+     100122.4
     ]
    ],
    "started": "2026-11-01",
@@ -4174,7 +4209,7 @@
      "stop_pct": 0.1125,
      "industry": "55",
      "rsi": 65.3,
-     "last_value": 1919.3643337466353
+     "last_value": 1919.6829227379458
     },
     {
      "sym": "FBRT",
@@ -4188,7 +4223,7 @@
      "stop_pct": 0.0977,
      "industry": "67",
      "rsi": 47.1,
-     "last_value": 1784.5871896950634
+     "last_value": 1787.6324847449725
     },
     {
      "sym": "ETRA",
@@ -4216,7 +4251,7 @@
      "stop_pct": 0.1248,
      "industry": "13",
      "rsi": 35.1,
-     "last_value": 1966.879203729417
+     "last_value": 1966.4737296944509
     },
     {
      "sym": "KYN",
@@ -4230,7 +4265,7 @@
      "stop_pct": 0.0644,
      "industry": null,
      "rsi": 31.9,
-     "last_value": 2115.0612718114967
+     "last_value": 2116.126176111729
     },
     {
      "sym": "OBIO",
@@ -4258,7 +4293,7 @@
      "stop_pct": 0.1413,
      "industry": "35",
      "rsi": 61.7,
-     "last_value": 2083.326882529805
+     "last_value": 2081.433766178662
     },
     {
      "sym": "SOPH",
@@ -4328,7 +4363,7 @@
      "stop_pct": 0.06,
      "industry": "13",
      "rsi": 43.9,
-     "last_value": 1903.5005756572748
+     "last_value": 1904.2127133961176
     },
     {
      "sym": "SCM",
@@ -4342,7 +4377,7 @@
      "stop_pct": 0.1023,
      "industry": null,
      "rsi": 38.3,
-     "last_value": 1886.212705592574
+     "last_value": 1887.7600853649333
     },
     {
      "sym": "INR",
@@ -4370,7 +4405,7 @@
      "stop_pct": 0.1069,
      "industry": "80",
      "rsi": 50.5,
-     "last_value": 1904.8355368601096
+     "last_value": 1908.9274556992016
     },
     {
      "sym": "GAM",
@@ -4384,7 +4419,7 @@
      "stop_pct": 0.0677,
      "industry": "00",
      "rsi": 51.0,
-     "last_value": 1948.1586187331507
+     "last_value": 1941.4116098695843
     },
     {
      "sym": "APLD",
@@ -4443,6 +4478,24 @@
      "signal": "2026-12-03",
      "event": "2026-12-03",
      "note": "score 10: Director THIEL PETER bought $42,693,712 on 2026-11-20; Director THIEL PETER bought $49,057,056 on 2026-11-20"
+    },
+    {
+     "sym": "BNGO",
+     "signal": "2026-12-03",
+     "event": "2026-12-03",
+     "note": "score 11: 3 insiders bought $149,998 in 30 days (last 2026-12-01); Interim Chief Executive Luderer Albert bought $110,999 on 2026-12-01"
+    },
+    {
+     "sym": "FIVN",
+     "signal": "2026-12-03",
+     "event": "2026-12-03",
+     "note": "score 10: 2 insiders bought $1,783,772 in 30 days (last 2026-12-02); Director Ramakrishna Sudhakar bought $288,750 on 2026-12-02"
+    },
+    {
+     "sym": "KRT",
+     "signal": "2026-12-03",
+     "event": "2026-12-03",
+     "note": "score 10: 2 insiders bought $1,142,978 in 30 days (last 2026-12-03); Chief Executive Officer Yu Alan bought $721,890 on 2026-12-03"
     }
    ],
    "closed": [
@@ -5361,7 +5414,10 @@
     "WKHS": "2026-12-03",
     "LPCN": "2026-12-03",
     "DXYZ": "2026-12-03",
-    "PLTR": "2026-12-03"
+    "PLTR": "2026-12-03",
+    "BNGO": "2026-12-03",
+    "FIVN": "2026-12-03",
+    "KRT": "2026-12-03"
    },
    "events": [
     {
@@ -6456,11 +6512,11 @@
     ],
     [
      "2026-12-03",
-     97118.23
+     97119.96
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -4.03,
+   "drawdown_pct": -4.05,
    "paused": false
   },
   "spy_benchmark": {
@@ -6480,7 +6536,7 @@
      "stop_pct": 1.0,
      "industry": null,
      "rsi": 40.4,
-     "last_value": 97196.80066325753
+     "last_value": 97184.9642271866
     }
    ],
    "pending": [],
@@ -6584,11 +6640,11 @@
     ],
     [
      "2026-12-03",
-     97196.8
+     97184.96
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -3.59,
+   "drawdown_pct": -3.6,
    "paused": false
   },
   "insider_cluster2_smallcap": {
@@ -6650,7 +6706,7 @@
      "stop_pct": 0.1963,
      "industry": "34",
      "rsi": 28.2,
-     "last_value": 2030.9445899631296
+     "last_value": 2031.3893367043179
     },
     {
      "sym": "KYN",
@@ -6664,7 +6720,7 @@
      "stop_pct": 0.0644,
      "industry": null,
      "rsi": 31.9,
-     "last_value": 2110.7478085455145
+     "last_value": 2111.8105410762373
     },
     {
      "sym": "PMN",
@@ -6706,7 +6762,7 @@
      "stop_pct": 0.1413,
      "industry": "35",
      "rsi": 61.7,
-     "last_value": 2099.212257444303
+     "last_value": 2097.304706074226
     },
     {
      "sym": "OBIO",
@@ -6818,7 +6874,7 @@
      "stop_pct": 0.2381,
      "industry": "38",
      "rsi": 31.3,
-     "last_value": 1985.7647784449982
+     "last_value": 1984.4102011942048
     },
     {
      "sym": "LRMR",
@@ -6874,7 +6930,7 @@
      "stop_pct": 0.25,
      "industry": "50",
      "rsi": 23.5,
-     "last_value": 1955.1213738319054
+     "last_value": 1957.0863649479738
     },
     {
      "sym": "NPCE",
@@ -6902,7 +6958,7 @@
      "stop_pct": 0.1423,
      "industry": "13",
      "rsi": 38.8,
-     "last_value": 2135.1620186318078
+     "last_value": 2136.561697997651
     },
     {
      "sym": "ITG",
@@ -6944,7 +7000,7 @@
      "stop_pct": 0.0781,
      "industry": "60",
      "rsi": 34.8,
-     "last_value": 1929.148080195678
+     "last_value": 1931.96097627403
     },
     {
      "sym": "OBK",
@@ -6958,7 +7014,7 @@
      "stop_pct": 0.0889,
      "industry": "60",
      "rsi": 47.1,
-     "last_value": 1826.4299454208722
+     "last_value": 1834.4953171587824
     },
     {
      "sym": "OFRM",
@@ -6972,7 +7028,7 @@
      "stop_pct": 0.25,
      "industry": "20",
      "rsi": 41.5,
-     "last_value": 2041.0383799625583
+     "last_value": 2034.5845096225567
     },
     {
      "sym": "CRMD",
@@ -7014,7 +7070,7 @@
      "stop_pct": 0.0971,
      "industry": "67",
      "rsi": 45.3,
-     "last_value": 1851.633302716904
+     "last_value": 1854.7930080894246
     },
     {
      "sym": "ECC",
@@ -7028,7 +7084,7 @@
      "stop_pct": 0.1654,
      "industry": null,
      "rsi": 41.5,
-     "last_value": 2253.2076947227106
+     "last_value": 2261.461194833165
     },
     {
      "sym": "SRTS",
@@ -7070,7 +7126,7 @@
      "stop_pct": 0.25,
      "industry": "10",
      "rsi": 27.0,
-     "last_value": 2211.0748405460754
+     "last_value": 2213.0650525319993
     },
     {
      "sym": "OIG",
@@ -7140,7 +7196,7 @@
      "stop_pct": 0.1502,
      "industry": null,
      "rsi": 31.2,
-     "last_value": 2179.046021226508
+     "last_value": 2197.6742213030975
     },
     {
      "sym": "PICS",
@@ -7182,7 +7238,7 @@
      "stop_pct": 0.0611,
      "industry": "13",
      "rsi": 40.4,
-     "last_value": 1934.0765192254357
+     "last_value": 1934.8000960379486
     },
     {
      "sym": "SCM",
@@ -7196,7 +7252,7 @@
      "stop_pct": 0.113,
      "industry": null,
      "rsi": 32.0,
-     "last_value": 1939.4299026024153
+     "last_value": 1941.0209398127454
     },
     {
      "sym": "UMH",
@@ -7262,6 +7318,18 @@
      "sym": "LOOP",
      "signal": "2026-12-03",
      "event": "2026-11-30",
+     "note": "2 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "FIVN",
+     "signal": "2026-12-03",
+     "event": "2026-12-02",
+     "note": "2 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "ADEA",
+     "signal": "2026-12-03",
+     "event": "2026-12-02",
      "note": "2 insiders each bought $25k+ within 30 days"
     }
    ],
@@ -7474,7 +7542,9 @@
     "OXBR": "2026-12-03",
     "ORBS": "2026-12-03",
     "STXS": "2026-12-03",
-    "LOOP": "2026-12-03"
+    "LOOP": "2026-12-03",
+    "FIVN": "2026-12-03",
+    "ADEA": "2026-12-03"
    },
    "events": [
     {
@@ -8299,7 +8369,7 @@
     ],
     [
      "2026-12-03",
-     101834.81
+     101875.19
     ]
    ],
    "started": "2026-11-02",
@@ -8323,7 +8393,7 @@
      "stop_pct": 0.1963,
      "industry": "34",
      "rsi": 28.2,
-     "last_value": 2031.8556313873655
+     "last_value": 2032.3005776331129
     },
     {
      "sym": "PMN",
@@ -8351,7 +8421,7 @@
      "stop_pct": 0.1413,
      "industry": "35",
      "rsi": 61.7,
-     "last_value": 2099.596718373651
+     "last_value": 2097.6888176444418
     },
     {
      "sym": "OBIO",
@@ -8477,7 +8547,7 @@
      "stop_pct": 0.1423,
      "industry": "13",
      "rsi": 38.8,
-     "last_value": 2168.9083812555145
+     "last_value": 2170.330182636935
     },
     {
      "sym": "NPCE",
@@ -8519,7 +8589,7 @@
      "stop_pct": 0.0971,
      "industry": "67",
      "rsi": 45.3,
-     "last_value": 1889.2453729782926
+     "last_value": 1892.4692611781052
     },
     {
      "sym": "OBK",
@@ -8533,7 +8603,7 @@
      "stop_pct": 0.0889,
      "industry": "60",
      "rsi": 47.1,
-     "last_value": 1865.959755019644
+     "last_value": 1874.1996873039045
     },
     {
      "sym": "CTGO",
@@ -8547,7 +8617,7 @@
      "stop_pct": 0.25,
      "industry": "10",
      "rsi": 27.0,
-     "last_value": 2283.579907197139
+     "last_value": 2285.635381764882
     },
     {
      "sym": "SRTS",
@@ -8617,7 +8687,7 @@
      "stop_pct": 0.0611,
      "industry": "13",
      "rsi": 40.4,
-     "last_value": 1952.3439371011766
+     "last_value": 1953.0743481210582
     },
     {
      "sym": "UMH",
@@ -9012,7 +9082,7 @@
     ],
     [
      "2026-12-03",
-     101744.61
+     101758.82
     ]
    ],
    "started": "2026-11-04",
@@ -9036,7 +9106,7 @@
      "stop_pct": 0.1963,
      "industry": "34",
      "rsi": 28.2,
-     "last_value": 2031.8556313873655
+     "last_value": 2032.3005776331129
     },
     {
      "sym": "PMN",
@@ -9064,7 +9134,7 @@
      "stop_pct": 0.1413,
      "industry": "35",
      "rsi": 61.7,
-     "last_value": 2099.596718373651
+     "last_value": 2097.6888176444418
     },
     {
      "sym": "OBIO",
@@ -9190,7 +9260,7 @@
      "stop_pct": 0.1423,
      "industry": "13",
      "rsi": 38.8,
-     "last_value": 2168.9083812555145
+     "last_value": 2170.330182636935
     },
     {
      "sym": "NPCE",
@@ -9232,7 +9302,7 @@
      "stop_pct": 0.0971,
      "industry": "67",
      "rsi": 45.3,
-     "last_value": 1889.2453729782926
+     "last_value": 1892.4692611781052
     },
     {
      "sym": "OBK",
@@ -9246,7 +9316,7 @@
      "stop_pct": 0.0889,
      "industry": "60",
      "rsi": 47.1,
-     "last_value": 1865.959755019644
+     "last_value": 1874.1996873039045
     },
     {
      "sym": "INR",
@@ -9613,7 +9683,7 @@
     ],
     [
      "2026-12-03",
-     101519.09
+     101530.52
     ]
    ],
    "started": "2026-11-04",
@@ -9621,7 +9691,7 @@
    "paused": false
   }
  },
- "updated": "2026-12-03T21:10:58+00:00",
+ "updated": "2026-12-03T22:06:54+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
@@ -11030,6 +11100,26 @@
   "OXBR": {
    "sic": "63",
    "name": "Fire, Marine & Casualty Insurance"
+  },
+  "ADEA": {
+   "sic": "48",
+   "name": "Cable & Other Pay Television Services"
+  },
+  "BNGO": {
+   "sic": "38",
+   "name": "Laboratory Analytical Instruments"
+  },
+  "NTRP": {
+   "sic": "47",
+   "name": "Transportation Services"
+  },
+  "URSB": {
+   "sic": "60",
+   "name": "Savings Institutions, Not Federally Chartered"
+  },
+  "KRT": {
+   "sic": "30",
+   "name": "Plastics Products, NEC"
   }
  }
 }
