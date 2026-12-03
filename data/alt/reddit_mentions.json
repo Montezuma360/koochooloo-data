@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:36:00Z",
+ "updated": "2026-12-03T06:36:46Z",
  "source": "apewisdom.io (Reddit investing communities)",
  "top": [
   {
@@ -58,6 +58,15 @@
   },
   {
    "rank": 7,
+   "symbol": "SNOW",
+   "name": "Snowflake",
+   "mentions": 59,
+   "mentions_24h_ago": 8,
+   "rank_24h_ago": 54,
+   "upvotes": 141
+  },
+  {
+   "rank": 8,
    "symbol": "GOOGL",
    "name": "Alphabet (Google)",
    "mentions": 59,
@@ -130,24 +139,15 @@
   },
   {
    "rank": 15,
-   "symbol": "GOAT",
-   "name": "VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat",
+   "symbol": "AAPL",
+   "name": "Apple",
    "mentions": 29,
-   "mentions_24h_ago": 117,
-   "rank_24h_ago": 6,
-   "upvotes": 16027
+   "mentions_24h_ago": 35,
+   "rank_24h_ago": 24,
+   "upvotes": 44
   },
   {
    "rank": 16,
-   "symbol": "GOOG",
-   "name": "Alphabet (Google)",
-   "mentions": 29,
-   "mentions_24h_ago": 52,
-   "rank_24h_ago": 16,
-   "upvotes": 60
-  },
-  {
-   "rank": 17,
    "symbol": "AMZN",
    "name": "Amazon",
    "mentions": 29,
@@ -156,13 +156,22 @@
    "upvotes": 45
   },
   {
-   "rank": 18,
-   "symbol": "AAPL",
-   "name": "Apple",
+   "rank": 17,
+   "symbol": "GOOG",
+   "name": "Alphabet (Google)",
    "mentions": 29,
-   "mentions_24h_ago": 35,
-   "rank_24h_ago": 24,
-   "upvotes": 44
+   "mentions_24h_ago": 52,
+   "rank_24h_ago": 16,
+   "upvotes": 60
+  },
+  {
+   "rank": 18,
+   "symbol": "GOAT",
+   "name": "VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat",
+   "mentions": 29,
+   "mentions_24h_ago": 117,
+   "rank_24h_ago": 6,
+   "upvotes": 16027
   },
   {
    "rank": 19,
@@ -184,21 +193,21 @@
   },
   {
    "rank": 21,
-   "symbol": "PR",
-   "name": "Permian Resources",
-   "mentions": 26,
-   "mentions_24h_ago": 15,
-   "rank_24h_ago": 45,
-   "upvotes": 2341
-  },
-  {
-   "rank": 22,
    "symbol": "MSFT",
    "name": "Microsoft",
    "mentions": 26,
    "mentions_24h_ago": 57,
    "rank_24h_ago": 15,
    "upvotes": 39
+  },
+  {
+   "rank": 22,
+   "symbol": "PR",
+   "name": "Permian Resources",
+   "mentions": 26,
+   "mentions_24h_ago": 15,
+   "rank_24h_ago": 45,
+   "upvotes": 2341
   },
   {
    "rank": 23,
@@ -211,15 +220,6 @@
   },
   {
    "rank": 24,
-   "symbol": "NBIS",
-   "name": "Nebius Group",
-   "mentions": 24,
-   "mentions_24h_ago": 51,
-   "rank_24h_ago": 14,
-   "upvotes": 37
-  },
-  {
-   "rank": 25,
    "symbol": "BE",
    "name": "Bloom Energy",
    "mentions": 24,
@@ -228,16 +228,16 @@
    "upvotes": 43
   },
   {
-   "rank": 26,
-   "symbol": "YOU",
-   "name": "CLEAR Secure",
-   "mentions": 22,
-   "mentions_24h_ago": 10,
-   "rank_24h_ago": 65,
-   "upvotes": 152
+   "rank": 25,
+   "symbol": "NBIS",
+   "name": "Nebius Group",
+   "mentions": 24,
+   "mentions_24h_ago": 51,
+   "rank_24h_ago": 14,
+   "upvotes": 37
   },
   {
-   "rank": 27,
+   "rank": 26,
    "symbol": "IT",
    "name": "Gartner",
    "mentions": 22,
@@ -246,22 +246,31 @@
    "upvotes": 69
   },
   {
-   "rank": 28,
-   "symbol": "SOXL",
-   "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
-   "mentions": 21,
-   "mentions_24h_ago": 34,
-   "rank_24h_ago": 23,
-   "upvotes": 32
+   "rank": 27,
+   "symbol": "YOU",
+   "name": "CLEAR Secure",
+   "mentions": 22,
+   "mentions_24h_ago": 10,
+   "rank_24h_ago": 65,
+   "upvotes": 152
   },
   {
-   "rank": 29,
+   "rank": 28,
    "symbol": "ASML",
    "name": "ASML",
    "mentions": 21,
    "mentions_24h_ago": 7,
    "rank_24h_ago": 70,
    "upvotes": 187
+  },
+  {
+   "rank": 29,
+   "symbol": "SOXL",
+   "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+   "mentions": 21,
+   "mentions_24h_ago": 34,
+   "rank_24h_ago": 23,
+   "upvotes": 32
   },
   {
    "rank": 30,
@@ -274,15 +283,6 @@
   },
   {
    "rank": 31,
-   "symbol": "SPCX",
-   "name": "SpaceX",
-   "mentions": 16,
-   "mentions_24h_ago": 49,
-   "rank_24h_ago": 13,
-   "upvotes": 69
-  },
-  {
-   "rank": 32,
    "symbol": "ES",
    "name": "Eversource Energy",
    "mentions": 16,
@@ -291,7 +291,25 @@
    "upvotes": -6
   },
   {
+   "rank": 32,
+   "symbol": "SPCX",
+   "name": "SpaceX",
+   "mentions": 16,
+   "mentions_24h_ago": 49,
+   "rank_24h_ago": 13,
+   "upvotes": 69
+  },
+  {
    "rank": 33,
+   "symbol": "BB",
+   "name": "BlackBerry",
+   "mentions": 15,
+   "mentions_24h_ago": 2,
+   "rank_24h_ago": 170,
+   "upvotes": 23
+  },
+  {
+   "rank": 34,
    "symbol": "CRDO",
    "name": "Credo Technology",
    "mentions": 15,
@@ -328,21 +346,21 @@
   },
   {
    "rank": 37,
-   "symbol": "GME",
-   "name": "GameStop",
+   "symbol": "KO",
+   "name": "Coca-Cola",
    "mentions": 12,
-   "mentions_24h_ago": 7,
-   "rank_24h_ago": 83,
-   "upvotes": 18
+   "mentions_24h_ago": 24,
+   "rank_24h_ago": 28,
+   "upvotes": 14
   },
   {
    "rank": 38,
-   "symbol": "TQQQ",
-   "name": "ProShares Trust - ProShares UltraPro QQQ",
+   "symbol": "NOW",
+   "name": "ServiceNow",
    "mentions": 12,
-   "mentions_24h_ago": 6,
-   "rank_24h_ago": 94,
-   "upvotes": 25
+   "mentions_24h_ago": 5,
+   "rank_24h_ago": 87,
+   "upvotes": 30
   },
   {
    "rank": 39,
@@ -355,33 +373,24 @@
   },
   {
    "rank": 40,
-   "symbol": "NOW",
-   "name": "ServiceNow",
+   "symbol": "TQQQ",
+   "name": "ProShares Trust - ProShares UltraPro QQQ",
    "mentions": 12,
-   "mentions_24h_ago": 5,
-   "rank_24h_ago": 87,
-   "upvotes": 30
+   "mentions_24h_ago": 6,
+   "rank_24h_ago": 94,
+   "upvotes": 25
   },
   {
    "rank": 41,
    "symbol": "KO",
    "name": "Coca-Cola",
    "mentions": 12,
-   "mentions_24h_ago": 24,
-   "rank_24h_ago": 28,
-   "upvotes": 14
+   "mentions_24h_ago": 7,
+   "rank_24h_ago": 83,
+   "upvotes": 18
   },
   {
    "rank": 42,
-   "symbol": "ALAB",
-   "name": "Astera Labs",
-   "mentions": 11,
-   "mentions_24h_ago": 4,
-   "rank_24h_ago": 118,
-   "upvotes": 11
-  },
-  {
-   "rank": 43,
    "symbol": "IREN",
    "name": "Iris Energy",
    "mentions": 11,
@@ -390,22 +399,31 @@
    "upvotes": 17
   },
   {
+   "rank": 43,
+   "symbol": "ALAB",
+   "name": "Astera Labs",
+   "mentions": 11,
+   "mentions_24h_ago": 4,
+   "rank_24h_ago": 118,
+   "upvotes": 11
+  },
+  {
    "rank": 44,
-   "symbol": "RDDT",
-   "name": "Reddit",
+   "symbol": "ALL",
+   "name": "Allstate",
    "mentions": 10,
-   "mentions_24h_ago": 19,
-   "rank_24h_ago": 29,
-   "upvotes": 30
+   "mentions_24h_ago": 21,
+   "rank_24h_ago": 38,
+   "upvotes": 9
   },
   {
    "rank": 45,
-   "symbol": "META",
-   "name": "Meta Platforms (Facebook)",
+   "symbol": "UPRO",
+   "name": "ProShares Trust - ProShares UltraPro S&P 500 ETF",
    "mentions": 10,
-   "mentions_24h_ago": 16,
-   "rank_24h_ago": 41,
-   "upvotes": 94
+   "mentions_24h_ago": 1,
+   "rank_24h_ago": 577,
+   "upvotes": 8
   },
   {
    "rank": 46,
@@ -418,39 +436,39 @@
   },
   {
    "rank": 47,
-   "symbol": "UPRO",
-   "name": "ProShares Trust - ProShares UltraPro S&P 500 ETF",
+   "symbol": "META",
+   "name": "Meta Platforms (Facebook)",
    "mentions": 10,
-   "mentions_24h_ago": 1,
-   "rank_24h_ago": 577,
-   "upvotes": 8
+   "mentions_24h_ago": 16,
+   "rank_24h_ago": 41,
+   "upvotes": 94
   },
   {
    "rank": 48,
-   "symbol": "ALL",
-   "name": "Allstate",
+   "symbol": "RDDT",
+   "name": "Reddit",
    "mentions": 10,
-   "mentions_24h_ago": 21,
-   "rank_24h_ago": 38,
-   "upvotes": 9
+   "mentions_24h_ago": 19,
+   "rank_24h_ago": 29,
+   "upvotes": 30
   },
   {
    "rank": 49,
-   "symbol": "RR",
-   "name": "Richtech Robotics",
+   "symbol": "ORCL",
+   "name": "Oracle",
    "mentions": 9,
-   "mentions_24h_ago": 1,
-   "rank_24h_ago": 743,
-   "upvotes": 45
+   "mentions_24h_ago": 13,
+   "rank_24h_ago": 43,
+   "upvotes": 13
   },
   {
    "rank": 50,
-   "symbol": "API",
-   "name": "Agora.io",
+   "symbol": "SO",
+   "name": "Southern Company",
    "mentions": 9,
-   "mentions_24h_ago": 10,
-   "rank_24h_ago": 58,
-   "upvotes": 53
+   "mentions_24h_ago": 6,
+   "rank_24h_ago": 88,
+   "upvotes": 16
   }
  ],
  "rising": [
@@ -464,7 +482,7 @@
    "upvotes": 241
   },
   {
-   "rank": 47,
+   "rank": 45,
    "symbol": "UPRO",
    "name": "ProShares Trust - ProShares UltraPro S&P 500 ETF",
    "mentions": 10,
@@ -500,7 +518,7 @@
    "upvotes": 19
   },
   {
-   "rank": 29,
+   "rank": 28,
    "symbol": "ASML",
    "name": "ASML",
    "mentions": 21,
@@ -509,13 +527,22 @@
    "upvotes": 187
   },
   {
-   "rank": 42,
+   "rank": 43,
    "symbol": "ALAB",
    "name": "Astera Labs",
    "mentions": 11,
    "mentions_24h_ago": 4,
    "rank_24h_ago": 118,
    "upvotes": 11
+  },
+  {
+   "rank": 38,
+   "symbol": "NOW",
+   "name": "ServiceNow",
+   "mentions": 12,
+   "mentions_24h_ago": 5,
+   "rank_24h_ago": 87,
+   "upvotes": 30
   },
   {
    "rank": 39,
@@ -527,16 +554,7 @@
    "upvotes": 24
   },
   {
-   "rank": 40,
-   "symbol": "NOW",
-   "name": "ServiceNow",
-   "mentions": 12,
-   "mentions_24h_ago": 5,
-   "rank_24h_ago": 87,
-   "upvotes": 30
-  },
-  {
-   "rank": 26,
+   "rank": 27,
    "symbol": "YOU",
    "name": "CLEAR Secure",
    "mentions": 22,
@@ -545,7 +563,7 @@
    "upvotes": 152
   },
   {
-   "rank": 27,
+   "rank": 26,
    "symbol": "IT",
    "name": "Gartner",
    "mentions": 22,
@@ -554,7 +572,7 @@
    "upvotes": 69
   },
   {
-   "rank": 32,
+   "rank": 31,
    "symbol": "ES",
    "name": "Eversource Energy",
    "mentions": 16,
@@ -572,7 +590,7 @@
    "upvotes": 25
   },
   {
-   "rank": 21,
+   "rank": 22,
    "symbol": "PR",
    "name": "Permian Resources",
    "mentions": 26,
