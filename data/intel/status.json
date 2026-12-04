@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:27:35Z",
+ "updated": "2026-12-04T09:28:45Z",
  "market_open": false,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
@@ -13,17 +13,17 @@
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-04T09:27:35Z",
+   "last_try": "2026-12-04T09:28:45Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-04T09:27:35Z",
-   "seconds": 0.3,
+   "last_ok": "2026-12-04T09:28:45Z",
+   "seconds": 0.2,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
-   "last_try": "2026-12-04T08:28:43Z",
+   "last_try": "2026-12-04T09:28:45Z",
    "result": "6 (Extreme Fear)",
-   "last_ok": "2026-12-04T08:28:43Z",
-   "seconds": 0.4,
+   "last_ok": "2026-12-04T09:28:45Z",
+   "seconds": 0.3,
    "every_minutes": 60
   },
   "onchain": {
@@ -41,10 +41,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-04T09:27:35Z",
+   "last_try": "2026-12-04T09:28:45Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-04T09:27:35Z",
-   "seconds": 1.4,
+   "last_ok": "2026-12-04T09:28:45Z",
+   "seconds": 1.0,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -69,10 +69,10 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-04T09:27:35Z",
+   "last_try": "2026-12-04T09:28:45Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-12-04T09:27:35Z",
-   "seconds": 2.5,
+   "last_ok": "2026-12-04T09:28:45Z",
+   "seconds": 1.7,
    "every_minutes": 1
   },
   "sec_filings": {
@@ -119,16 +119,16 @@
    "every_minutes": 360
   },
   "crypto_sectors": {
-   "last_try": "2026-12-04T08:28:43Z",
-   "result": "383 sectors; best Quantum-Resistant +19.9%, worst Prediction Markets -9.8%",
-   "last_ok": "2026-12-04T08:28:43Z",
+   "last_try": "2026-12-04T09:28:45Z",
+   "result": "383 sectors; best Tokenized Assets +131.5%, worst Proof of Work (PoW) -8.1%",
+   "last_ok": "2026-12-04T09:28:45Z",
    "seconds": 0.1,
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-04T09:27:35Z",
-   "result": "BTC 50975.5, ETH 1548.12, SOL 66.98 from 3 exchanges",
-   "last_ok": "2026-12-04T09:27:35Z",
+   "last_try": "2026-12-04T09:28:45Z",
+   "result": "BTC 50891.8, ETH 1545.22, SOL 66.82 from 3 exchanges",
+   "last_ok": "2026-12-04T09:28:45Z",
    "seconds": 0.7,
    "every_minutes": 1
   }
