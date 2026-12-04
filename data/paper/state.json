@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 51,
+ "runs": 52,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -2133,7 +2133,7 @@
      "stop_pct": 0.1878,
      "industry": "73",
      "rsi": 28.8,
-     "last_value": 1855.7699008103425
+     "last_value": 1887.5838755901664
     },
     {
      "sym": "EQPT",
@@ -2284,6 +2284,18 @@
      "signal": "2026-12-03",
      "event": "2026-12-03",
      "note": "Yu Alan (Chief Executive Officer) bought $721,890"
+    },
+    {
+     "sym": "JBS",
+     "signal": "2026-12-04",
+     "event": "2026-12-01",
+     "note": "Batista Wesley Mendonca (Director) bought $4,746,105"
+    },
+    {
+     "sym": "FBDT",
+     "signal": "2026-12-04",
+     "event": "2026-11-30",
+     "note": "BASOLIS ELBERT G JR (Director) bought $2,000,000"
     }
    ],
    "closed": [],
@@ -2542,7 +2554,9 @@
     "PNNT": "2026-12-03",
     "NTRP": "2026-12-03",
     "URSB": "2026-12-03",
-    "KRT": "2026-12-03"
+    "KRT": "2026-12-03",
+    "JBS": "2026-12-04",
+    "FBDT": "2026-12-04"
    },
    "events": [
     {
@@ -3422,7 +3436,7 @@
     ],
     [
      "2026-12-03",
-     102316.35
+     102348.17
     ]
    ],
    "started": "2026-11-01",
@@ -3842,7 +3856,7 @@
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": 0.0,
+   "drawdown_pct": -0.0,
    "paused": false
   },
   "congress_big_100k": {
@@ -4496,6 +4510,24 @@
      "signal": "2026-12-03",
      "event": "2026-12-03",
      "note": "score 10: 2 insiders bought $1,142,978 in 30 days (last 2026-12-03); Chief Executive Officer Yu Alan bought $721,890 on 2026-12-03"
+    },
+    {
+     "sym": "API",
+     "signal": "2026-12-04",
+     "event": "2026-12-04",
+     "note": "score 14: Chief Executive Officer Zhao Bin bought $133,789 on 2026-12-03; Chief Executive Officer Zhao Bin bought $131,567 on 2026-12-02"
+    },
+    {
+     "sym": "JBS",
+     "signal": "2026-12-04",
+     "event": "2026-12-04",
+     "note": "score 10: 2 insiders bought $9,492,210 in 30 days (last 2026-12-01); Director Batista Wesley Mendonca bought $4,746,105 on 2026-12-01"
+    },
+    {
+     "sym": "ABTC",
+     "signal": "2026-12-04",
+     "event": "2026-12-04",
+     "note": "score 10: 2 insiders bought $4,307,674 in 30 days (last 2026-12-02); Director Busch Richard bought $269,082 on 2026-12-02"
     }
    ],
    "closed": [
@@ -5417,7 +5449,10 @@
     "PLTR": "2026-12-03",
     "BNGO": "2026-12-03",
     "FIVN": "2026-12-03",
-    "KRT": "2026-12-03"
+    "KRT": "2026-12-03",
+    "API": "2026-12-04",
+    "JBS": "2026-12-04",
+    "ABTC": "2026-12-04"
    },
    "events": [
     {
@@ -7331,6 +7366,18 @@
      "signal": "2026-12-03",
      "event": "2026-12-02",
      "note": "2 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "JBS",
+     "signal": "2026-12-04",
+     "event": "2026-12-01",
+     "note": "2 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "ABTC",
+     "signal": "2026-12-04",
+     "event": "2026-12-02",
+     "note": "2 insiders each bought $25k+ within 30 days"
     }
    ],
    "closed": [],
@@ -7544,7 +7591,9 @@
     "STXS": "2026-12-03",
     "LOOP": "2026-12-03",
     "FIVN": "2026-12-03",
-    "ADEA": "2026-12-03"
+    "ADEA": "2026-12-03",
+    "JBS": "2026-12-04",
+    "ABTC": "2026-12-04"
    },
    "events": [
     {
@@ -8373,7 +8422,7 @@
     ]
    ],
    "started": "2026-11-02",
-   "drawdown_pct": 0.0,
+   "drawdown_pct": -0.0,
    "paused": false
   },
   "research_setup": {
@@ -8776,6 +8825,12 @@
      "signal": "2026-12-03",
      "event": "2026-12-02",
      "note": "research setup: 2 insiders bought $91,595 in total within 30 days (Madhu Sanjay, TIMOTHY WRENDON); 2 officers or directors each bought $25k+"
+    },
+    {
+     "sym": "ABTC",
+     "signal": "2026-12-04",
+     "event": "2026-12-02",
+     "note": "research setup: 2 insiders bought $4,307,674 in total within 30 days (Busch Richard, Mateen Justin); 2 officers or directors each bought $25k+"
     }
    ],
    "closed": [],
@@ -8824,7 +8879,8 @@
     "GPRE": "2026-12-03",
     "LOOP": "2026-12-03",
     "ORBS": "2026-12-03",
-    "OXBR": "2026-12-03"
+    "OXBR": "2026-12-03",
+    "ABTC": "2026-12-04"
    },
    "events": [
     {
@@ -9377,6 +9433,12 @@
      "signal": "2026-12-03",
      "event": "2026-12-02",
      "note": "research setup: 2 insiders bought $91,595 in total within 30 days (Madhu Sanjay, TIMOTHY WRENDON); 2 officers or directors each bought $25k+"
+    },
+    {
+     "sym": "ABTC",
+     "signal": "2026-12-04",
+     "event": "2026-12-02",
+     "note": "research setup: 2 insiders bought $4,307,674 in total within 30 days (Busch Richard, Mateen Justin); 2 officers or directors each bought $25k+"
     }
    ],
    "closed": [],
@@ -9425,7 +9487,8 @@
     "GPRE": "2026-12-03",
     "LOOP": "2026-12-03",
     "ORBS": "2026-12-03",
-    "OXBR": "2026-12-03"
+    "OXBR": "2026-12-03",
+    "ABTC": "2026-12-04"
    },
    "events": [
     {
@@ -9687,11 +9750,11 @@
     ]
    ],
    "started": "2026-11-04",
-   "drawdown_pct": 0.0,
+   "drawdown_pct": -0.0,
    "paused": false
   }
  },
- "updated": "2026-12-03T22:06:54+00:00",
+ "updated": "2026-12-04T10:48:37+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
@@ -11120,6 +11183,18 @@
   "KRT": {
    "sic": "30",
    "name": "Plastics Products, NEC"
+  },
+  "FBDT": {
+   "sic": "34",
+   "name": "Ordnance & Accessories, (No Vehicles/Guided Missiles)"
+  },
+  "JBS": {
+   "sic": "20",
+   "name": "Meat Packing Plants"
+  },
+  "API": {
+   "sic": "73",
+   "name": "Services-Prepackaged Software"
   }
  }
 }

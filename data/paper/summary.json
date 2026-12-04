@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T22:06:54+00:00",
+ "updated": "2026-12-04T10:48:37+00:00",
  "priced_to": "2026-12-03",
  "rules": "Each strategy starts with $100,000 and follows fixed rules:\n- A signal counts from the first run that sees it, and only if it is at most 4 days old (no hindsight).\n- Orders fill at the open of the next trading day after the signal; sells happen at the close once the holding period ends.\n- Costs per side: 0.15% for stocks priced $10+, 0.40% below $10. Stocks under $1 or trading under $1M a day are skipped.\n- 50 equal slots of 2% per strategy, so no single trade can lose more than 2% of the portfolio. A volatility size (0.5x-1.5x) and a stop-loss distance (2.5x average daily range, 6-25%) are recorded\n  for every position but NOT applied: in round 3 research the stop-loss halved returns in both test periods, and volatility\n  sizing cut returns by more than it cut risk. Switch on with USE_STOP / USE_VOL_SIZE if later research says otherwise.\n- No new entries while a strategy is 15%+ below its own peak value, or while markets are stressed (VIX above 30, or high-yield credit spreads up 1+ point in a month).\n- At most 4 positions in the same industry (SEC 2-digit SIC code) per strategy.\n- Trading rules: only at regular-session prices (9:30 open, 4:00 close ET); no new trade when RSI(14) is above 70 (overbought) or\n  below 30 (oversold) unless there is a strong contrarian reason (insiders buying their own stock after a fall); when the\n  data is in doubt (stale feeds or too little price history) the default is NO_TRADE. Every decision is logged with its\n  reason in plain language in data/paper/decisions.csv.\n- Two strategies were added on 4 Nov 2026 and follow every rule above: \"research_setup\" (smaller company, 2+ insiders at $25k+, cash flow above\n  profit) and \"research_setup_trend\" (the same, but no new entries while the S&P 500 is below its 200-day average). The older strategies are unchanged.\n- Goal: beat the S&P 500 by the largest possible margin after costs, and turn a virtual GBP 100 into GBP 10,000. Strategies\n  are ranked by their margin over the S&P 500; summary.json \"goal\" shows what GBP 100 has become in each and how long\n  GBP 10,000 would take at the live pace (after 90 days) and at the paces measured in research.\nWrites data/paper/state.json, data/paper/summary.json, data/paper/decisions.csv and appends closed trades to data/paper/trades.csv.",
  "market_stress": false,
- "market_note": "calm (VIX 19.26, high-yield spread 3.51)",
+ "market_note": "calm (VIX 18.38, high-yield spread 3.48)",
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -816,12 +816,12 @@
    "label": "A director or officer buys $250k+ on the open market",
    "hold_days": 60,
    "started": "2026-11-01",
-   "value": 102316.35,
+   "value": 102348.17,
    "paused": false,
    "drawdown_pct": 0.0,
    "max_drawdown_pct": -10.09,
    "stops_hit": 0,
-   "return_pct": 2.32,
+   "return_pct": 2.35,
    "cash": 0.0,
    "open": [
     {
@@ -1319,11 +1319,11 @@
     {
      "symbol": "TEAM",
      "since": "2026-11-13",
-     "value": 1855.77,
-     "return_pct": -7.86,
+     "value": 1887.58,
+     "return_pct": -6.28,
      "why": "Cannon-Brookes Michael (CEO, Co-Founder) bought $1,497,212",
      "spy_same_days_pct": -2.75,
-     "excess_pct": -5.11,
+     "excess_pct": -3.53,
      "size_x": 1.0,
      "stop_pct": 18.8,
      "industry": "Services-Prepackaged Software"
@@ -1426,8 +1426,8 @@
     }
    ],
    "invested_pct": 100.0,
-   "open_excess_pct": 5.17,
-   "skill_vs_spy_pct": 4.07,
+   "open_excess_pct": 5.19,
+   "skill_vs_spy_pct": 4.1,
    "trades_measured": 50,
    "trades_beating_spy_pct": 64.0,
    "pending": [
@@ -1436,7 +1436,9 @@
     "PNNT",
     "NTRP",
     "URSB",
-    "KRT"
+    "KRT",
+    "JBS",
+    "FBDT"
    ],
    "closed_trades": 0,
    "win_pct": null,
@@ -1535,7 +1537,7 @@
     ],
     [
      "2026-12-03",
-     102316.35
+     102348.17
     ]
    ],
    "events": [
@@ -1615,8 +1617,8 @@
      "what": "NO_TRADE: all 50 slots are full"
     }
    ],
-   "margin_vs_spy_pct": 5.14,
-   "gbp100_now": 102.32,
+   "margin_vs_spy_pct": 5.17,
+   "gbp100_now": 102.35,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -1626,7 +1628,7 @@
    "started": "2026-11-01",
    "value": 101285.6,
    "paused": false,
-   "drawdown_pct": 0.0,
+   "drawdown_pct": -0.0,
    "max_drawdown_pct": -0.31,
    "stops_hit": 0,
    "return_pct": 1.29,
@@ -2432,7 +2434,10 @@
     "PLTR",
     "BNGO",
     "FIVN",
-    "KRT"
+    "KRT",
+    "API",
+    "JBS",
+    "ABTC"
    ],
    "closed_trades": 41,
    "win_pct": 26.8,
@@ -2936,7 +2941,7 @@
    "started": "2026-11-02",
    "value": 101875.19,
    "paused": false,
-   "drawdown_pct": 0.0,
+   "drawdown_pct": -0.0,
    "max_drawdown_pct": -5.34,
    "stops_hit": 0,
    "return_pct": 1.88,
@@ -3496,7 +3501,9 @@
     "STXS",
     "LOOP",
     "FIVN",
-    "ADEA"
+    "ADEA",
+    "JBS",
+    "ABTC"
    ],
    "closed_trades": 0,
    "win_pct": null,
@@ -4015,7 +4022,8 @@
     "GPRE",
     "LOOP",
     "ORBS",
-    "OXBR"
+    "OXBR",
+    "ABTC"
    ],
    "closed_trades": 0,
    "win_pct": null,
@@ -4193,7 +4201,7 @@
    "started": "2026-11-04",
    "value": 101530.52,
    "paused": false,
-   "drawdown_pct": 0.0,
+   "drawdown_pct": -0.0,
    "max_drawdown_pct": -1.87,
    "stops_hit": 0,
    "return_pct": 1.53,
@@ -4426,7 +4434,8 @@
     "GPRE",
     "LOOP",
     "ORBS",
-    "OXBR"
+    "OXBR",
+    "ABTC"
    ],
    "closed_trades": 0,
    "win_pct": null,
@@ -4611,7 +4620,7 @@
     "invested_pct": 36.9,
     "margin_vs_spy_pct": 4.35,
     "gbp100_now": 101.53,
-    "days_live": 29
+    "days_live": 30
    },
    {
     "strategy": "insider_cluster3",
@@ -4621,17 +4630,17 @@
     "invested_pct": 98.5,
     "margin_vs_spy_pct": 7.15,
     "gbp100_now": 104.33,
-    "days_live": 32
+    "days_live": 33
    },
    {
     "strategy": "insider_big_250k",
-    "skill_vs_spy_pct": 4.07,
+    "skill_vs_spy_pct": 4.1,
     "trades_measured": 50,
     "trades_beating_spy_pct": 64.0,
     "invested_pct": 100.0,
-    "margin_vs_spy_pct": 5.14,
-    "gbp100_now": 102.32,
-    "days_live": 32
+    "margin_vs_spy_pct": 5.17,
+    "gbp100_now": 102.35,
+    "days_live": 33
    },
    {
     "strategy": "congress_cluster3",
@@ -4641,7 +4650,7 @@
     "invested_pct": 27.0,
     "margin_vs_spy_pct": 4.11,
     "gbp100_now": 101.29,
-    "days_live": 32
+    "days_live": 33
    },
    {
     "strategy": "research_setup",
@@ -4651,7 +4660,7 @@
     "invested_pct": 52.6,
     "margin_vs_spy_pct": 4.58,
     "gbp100_now": 101.76,
-    "days_live": 29
+    "days_live": 30
    },
    {
     "strategy": "insider_cluster2_smallcap",
@@ -4661,7 +4670,7 @@
     "invested_pct": 88.6,
     "margin_vs_spy_pct": 4.7,
     "gbp100_now": 101.88,
-    "days_live": 31
+    "days_live": 32
    },
    {
     "strategy": "terminal_top_signals",
@@ -4671,7 +4680,7 @@
     "invested_pct": 35.2,
     "margin_vs_spy_pct": -0.06,
     "gbp100_now": 97.12,
-    "days_live": 32
+    "days_live": 33
    },
    {
     "strategy": "congress_big_100k",
@@ -4681,7 +4690,7 @@
     "invested_pct": 12.1,
     "margin_vs_spy_pct": 2.94,
     "gbp100_now": 100.12,
-    "days_live": 32
+    "days_live": 33
    }
   ],
   "leader": "research_setup_trend",
