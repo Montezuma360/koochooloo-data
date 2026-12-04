@@ -1,39 +1,35 @@
 {
- "updated": "2026-12-04T15:28:24Z",
+ "updated": "2026-12-04T15:29:08Z",
  "healthy": false,
  "problems": [
-  "intelligence: 2 part(s) failed"
+  "intelligence: 1 part(s) failed"
  ],
  "market_open": true,
- "warnings": [
-  "prices: 11 min since last update, target 3 (refresh running slow)",
-  "sec_insiders: 11 min since last update, target 3 (refresh running slow)",
-  "intelligence: 11 min since last update, target 3 (refresh running slow)"
- ],
+ "warnings": [],
  "repo_size_mb": 235.0,
  "feeds": {
   "prices": {
-   "updated": "2026-12-04T15:27:16Z",
-   "age_hours": 0.02,
+   "updated": "2026-12-04T15:28:55Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
    "ok": true,
    "target_minutes_when_market_open": 3,
-   "on_target": false
+   "on_target": true
   },
   "sec_insiders": {
-   "updated": "2026-12-04T15:27:21Z",
-   "age_hours": 0.02,
+   "updated": "2026-12-04T15:28:59Z",
+   "age_hours": 0.0,
    "stale_after_hours": 1,
    "stale": false,
    "failed_parts": {},
    "ok": true,
    "target_minutes_when_market_open": 3,
-   "on_target": false
+   "on_target": true
   },
   "signals": {
-   "updated": "2026-12-04T15:28:24Z",
+   "updated": "2026-12-04T15:29:08Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
@@ -44,7 +40,7 @@
   },
   "treasury_rates": {
    "updated": "2026-12-04T15:14:33Z",
-   "age_hours": 0.23,
+   "age_hours": 0.24,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -52,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2026-12-04T11:37:44Z",
-   "age_hours": 3.84,
+   "age_hours": 3.86,
    "stale_after_hours": 30,
    "stale": false,
    "failed_parts": {},
@@ -60,30 +56,29 @@
   },
   "paper_trading": {
    "updated": "2026-12-04T11:32:41+00:00",
-   "age_hours": 3.93,
+   "age_hours": 3.94,
    "stale_after_hours": 30,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-04T15:27:28Z",
-   "age_hours": 0.02,
+   "updated": "2026-12-04T15:29:04Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
-    "onchain": "URLError: <urlopen error [Errno 101] Network is unreachable>",
     "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
    },
    "ok": false,
    "target_minutes_when_market_open": 3,
-   "on_target": false
+   "on_target": true
   }
  },
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-04T15:28:20Z",
+   "at": "2026-12-04T15:28:40Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 49
   },
@@ -91,7 +86,7 @@
    "last": "cancelled",
    "at": "2026-12-04T15:28:16Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 48
+   "runs_in_last_100": 49
   },
   "Morning brief": {
    "last": "success",
