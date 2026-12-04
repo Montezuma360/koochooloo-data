@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04T04:08:45Z",
+  "updated": "2026-12-04T04:16:24Z",
   "ok": {
-    "congress_source": 5000,
-    "congress_trades": 3170,
     "congress_clusters": 97,
     "signals": 100,
-    "dashboard_bytes": 71377
+    "dashboard_bytes": 64800
   },
-  "failed": {},
+  "failed": {
+    "congress_source": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
   "dashboard_changed": true,
   "layers": {
     "gainers": 100,
