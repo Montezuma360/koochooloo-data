@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:47:33Z",
+ "updated": "2026-12-04T01:48:41Z",
  "market_open": false,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
@@ -13,10 +13,10 @@
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-04T01:47:33Z",
+   "last_try": "2026-12-04T01:48:41Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-04T01:47:33Z",
-   "seconds": 0.4,
+   "last_ok": "2026-12-04T01:48:41Z",
+   "seconds": 0.2,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
@@ -27,10 +27,10 @@
    "every_minutes": 60
   },
   "onchain": {
-   "last_try": "2026-12-04T01:43:49Z",
+   "last_try": "2026-12-04T01:48:41Z",
    "result": "block 978688, 1 sat/vB",
-   "last_ok": "2026-12-04T01:43:49Z",
-   "seconds": 1.7,
+   "last_ok": "2026-12-04T01:48:41Z",
+   "seconds": 1.9,
    "every_minutes": 5
   },
   "onchain_daily": {
@@ -41,9 +41,9 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-04T01:47:33Z",
+   "last_try": "2026-12-04T01:48:41Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-04T01:47:33Z",
+   "last_ok": "2026-12-04T01:48:41Z",
    "seconds": 1.5,
    "every_minutes": 1
   },
@@ -69,10 +69,10 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-04T01:47:33Z",
+   "last_try": "2026-12-04T01:48:41Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-12-04T01:47:33Z",
-   "seconds": 2.1,
+   "last_ok": "2026-12-04T01:48:41Z",
+   "seconds": 2.3,
    "every_minutes": 1
   },
   "sec_filings": {
@@ -126,9 +126,9 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-04T01:47:33Z",
-   "result": "BTC 52603.98, ETH 1601.03, SOL 68.85 from 3 exchanges",
-   "last_ok": "2026-12-04T01:47:33Z",
+   "last_try": "2026-12-04T01:48:41Z",
+   "result": "BTC 52542.7, ETH 1600.73, SOL 68.79 from 3 exchanges",
+   "last_ok": "2026-12-04T01:48:41Z",
    "seconds": 0.9,
    "every_minutes": 1
   }
