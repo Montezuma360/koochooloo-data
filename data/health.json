@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06T13:31:18Z",
+ "updated": "2026-12-06T13:46:34Z",
  "healthy": false,
  "problems": [
-  "intelligence: 1 part(s) failed"
+  "intelligence: 2 part(s) failed"
  ],
  "market_open": false,
  "warnings": [],
  "repo_size_mb": 82.6,
  "feeds": {
   "prices": {
-   "updated": "2026-12-06T13:25:41Z",
-   "age_hours": 0.09,
+   "updated": "2026-12-06T13:35:46Z",
+   "age_hours": 0.18,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
@@ -19,8 +19,8 @@
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2026-12-06T13:25:48Z",
-   "age_hours": 0.09,
+   "updated": "2026-12-06T13:35:50Z",
+   "age_hours": 0.18,
    "stale_after_hours": 55,
    "stale": false,
    "failed_parts": {},
@@ -29,8 +29,8 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2026-12-06T13:25:54Z",
-   "age_hours": 0.09,
+   "updated": "2026-12-06T13:46:34Z",
+   "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
    "failed_parts": {},
@@ -40,7 +40,7 @@
   },
   "treasury_rates": {
    "updated": "2026-12-06T12:40:48Z",
-   "age_hours": 0.84,
+   "age_hours": 1.1,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -48,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2026-12-05T21:48:32Z",
-   "age_hours": 15.71,
+   "age_hours": 15.97,
    "stale_after_hours": 84,
    "stale": false,
    "failed_parts": {},
@@ -56,18 +56,19 @@
   },
   "paper_trading": {
    "updated": "2026-12-05T04:21:14+00:00",
-   "age_hours": 33.17,
+   "age_hours": 33.42,
    "stale_after_hours": 84,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-06T13:25:49Z",
-   "age_hours": 0.09,
+   "updated": "2026-12-06T13:35:51Z",
+   "age_hours": 0.18,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
+    "onchain": "URLError: <urlopen error [Errno 101] Network is unreachable>",
     "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
    },
    "ok": false,
@@ -76,17 +77,23 @@
   }
  },
  "workflows": {
-  "Live market refresh": {
-   "last": "success",
-   "at": "2026-12-06T13:31:17Z",
+  "Caesar's voice": {
+   "last": "skipped",
+   "at": "2026-12-06T13:46:29Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 49
   },
-  "Caesar's voice": {
-   "last": "skipped",
-   "at": "2026-12-06T13:29:23Z",
+  "Live market refresh": {
+   "last": "cancelled",
+   "at": "2026-12-06T13:46:17Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 48
+  },
+  "Refresh signals and dashboard": {
+   "last": "success",
+   "at": "2026-12-06T13:31:47Z",
+   "failures_in_last_100": 0,
+   "runs_in_last_100": 1
   }
  }
 }
