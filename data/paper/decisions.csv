@@ -749,3 +749,23 @@ date,strategy,symbol,decision,rsi,reason
 2026-12-05,research_setup_trend,LOOP,NO_TRADE,47.2,penny stock or too thinly traded (under $1 or under $1M a day)
 2026-12-05,research_setup_trend,ORBS,NO_TRADE,40.1,penny stock or too thinly traded (under $1 or under $1M a day)
 2026-12-05,research_setup_trend,OXBR,NO_TRADE,55.4,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-08,insider_cluster3,ECVT,NO_TRADE,47.8,all 50 slots are full
+2026-12-08,insider_cluster3,XRN,NO_TRADE,64.7,all 50 slots are full
+2026-12-08,insider_big_250k,JBS,NO_TRADE,59.5,all 50 slots are full
+2026-12-08,insider_big_250k,FBDT,NO_TRADE,43.8,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-08,insider_big_250k,LOMA,NO_TRADE,63.6,all 50 slots are full
+2026-12-08,insider_big_250k,XRN,NO_TRADE,64.7,all 50 slots are full
+2026-12-08,insider_big_250k,HSIC,NO_TRADE,47.5,all 50 slots are full
+2026-12-08,terminal_top_signals,API,NO_TRADE,36.6,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-08,terminal_top_signals,JBS,TRADE,59.5,"score 10: 2 insiders bought $9,492,210 in 30 days (last 2026-12-01); Director Batista Wesley Mendonca bought $4,746,105 on 2026-12-01. Bought $1,924 (2.0% of the portfolio, the 2% cap) at the 2026-12-07 open, 13.21; RSI 59 is neutral"
+2026-12-08,terminal_top_signals,ABTC,TRADE,45.2,"score 10: 2 insiders bought $4,307,674 in 30 days (last 2026-12-02); Director Busch Richard bought $269,082 on 2026-12-02. Bought $1,923 (2.0% of the portfolio, the 2% cap) at the 2026-12-07 open, 4.67; RSI 45 is neutral"
+2026-12-08,terminal_top_signals,ECVT,TRADE,47.8,"score 14: 4 insiders bought $410,894 in 30 days (last 2026-12-02); Director Althoff Donald L. bought $100,165 on 2026-12-02. Bought $1,925 (2.0% of the portfolio, the 2% cap) at the 2026-12-07 open, 10.14; RSI 48 is neutral"
+2026-12-08,terminal_top_signals,XRN,TRADE,64.7,"score 13: 3 insiders bought $1,434,522 in 30 days (last 2026-12-04); Director Fitzgerald Charles bought $299,209 on 2026-12-03. Bought $1,924 (2.0% of the portfolio, the 2% cap) at the 2026-12-07 open, 34.29; RSI 65 is neutral"
+2026-12-08,insider_cluster2_smallcap,JBS,NO_TRADE,59.5,not a smaller company (trades $163M a day)
+2026-12-08,insider_cluster2_smallcap,ABTC,TRADE,45.2,"2 insiders each bought $25k+ within 30 days. Bought $1,967 (2.0% of the portfolio, the 2% cap) at the 2026-12-07 open, 4.67; RSI 45 is neutral"
+2026-12-08,insider_cluster2_smallcap,XRN,NO_TRADE,64.7,already 4 positions in the same industry (Real Estate Investment Trusts)
+2026-12-08,insider_cluster2_smallcap,RELY,NO_TRADE,58.9,not a smaller company (trades $69M a day)
+2026-12-08,research_setup,ABTC,TRADE,45.2,"research setup: 2 insiders bought $4,307,674 in total within 30 days (Busch Richard, Mateen Justin); 2 officers or directors each bought $25k+. Bought $1,999 (2.0% of the portfolio, the 2% cap) at the 2026-12-07 open, 4.67; RSI 45 is neutral"
+2026-12-08,research_setup,BHR,TRADE,64.4,"research setup: 4 insiders bought $470,264 in total within 30 days (Coe Justin, Haiman Robert G., Hirsch Daniel J., Stockton Richard J); 4 officers or direc. Bought $2,001 (2.0% of the portfolio, the 2% cap) at the 2026-12-07 open, 1.88; RSI 64 is neutral"
+2026-12-08,research_setup_trend,ABTC,NO_TRADE,45.2,"trend brake: the S&P 500 (728) is below its 200-day average (732), so no new entries"
+2026-12-08,research_setup_trend,BHR,NO_TRADE,64.4,"trend brake: the S&P 500 (728) is below its 200-day average (732), so no new entries"
