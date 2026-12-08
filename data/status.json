@@ -1,12 +1,16 @@
 {
-  "updated": "2026-12-08T07:57:36Z",
+  "updated": "2026-12-08T08:09:05Z",
   "ok": {
-    "quotes": 54,
-    "intraday_5m": 4338,
-    "gainers": 59,
-    "losers": 100,
-    "most_active": 100
+    "quotes": 0,
+    "intraday_5m": 0,
+    "prices_daily": 0,
+    "treasury_rates": 260
   },
-  "failed": {},
-  "slow_last": "2026-12-08T07:02:58Z"
+  "failed": {
+    "gainers": "YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+    "losers": "YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+    "most_active": "YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+    "sector_board": "IndexError: single positional indexer is out-of-bounds"
+  },
+  "slow_last": "2026-12-08T08:09:05Z"
 }
