@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:08:39Z",
+ "updated": "2026-12-08T01:09:31Z",
  "market_open": false,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
@@ -13,9 +13,9 @@
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-08T01:08:39Z",
+   "last_try": "2026-12-08T01:09:31Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-08T01:08:39Z",
+   "last_ok": "2026-12-08T01:09:31Z",
    "seconds": 0.4,
    "every_minutes": 1
   },
@@ -41,10 +41,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-08T01:08:39Z",
+   "last_try": "2026-12-08T01:09:31Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-08T01:08:39Z",
-   "seconds": 1.9,
+   "last_ok": "2026-12-08T01:09:31Z",
+   "seconds": 1.7,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -69,17 +69,17 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-08T01:08:39Z",
+   "last_try": "2026-12-08T01:09:31Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-12-08T01:08:39Z",
-   "seconds": 3.2,
+   "last_ok": "2026-12-08T01:09:31Z",
+   "seconds": 2.2,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-08T01:07:45Z",
+   "last_try": "2026-12-08T01:09:31Z",
    "result": "39 new filings (0 with a red flag)",
-   "last_ok": "2026-12-08T01:07:45Z",
-   "seconds": 5.4,
+   "last_ok": "2026-12-08T01:09:31Z",
+   "seconds": 2.7,
    "every_minutes": 2
   },
   "options": {
@@ -126,9 +126,9 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-08T01:08:39Z",
-   "result": "BTC 46938.77, ETH 1434.05, SOL 58.91 from 3 exchanges",
-   "last_ok": "2026-12-08T01:08:39Z",
+   "last_try": "2026-12-08T01:09:31Z",
+   "result": "BTC 46961.01, ETH 1435.41, SOL 58.98 from 3 exchanges",
+   "last_ok": "2026-12-08T01:09:31Z",
    "seconds": 0.9,
    "every_minutes": 1
   }
