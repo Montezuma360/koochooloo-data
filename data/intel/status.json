@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:29:43Z",
+ "updated": "2026-12-09T18:31:09Z",
  "market_open": true,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
@@ -13,9 +13,9 @@
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-09T18:29:43Z",
+   "last_try": "2026-12-09T18:31:09Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-09T18:29:43Z",
+   "last_ok": "2026-12-09T18:31:09Z",
    "seconds": 0.3,
    "every_minutes": 1
   },
@@ -27,10 +27,10 @@
    "every_minutes": 60
   },
   "onchain": {
-   "last_try": "2026-12-09T18:28:42Z",
+   "last_try": "2026-12-09T18:31:09Z",
    "result": "block 979455, 5 sat/vB",
-   "last_ok": "2026-12-09T18:28:42Z",
-   "seconds": 1.8,
+   "last_ok": "2026-12-09T18:31:09Z",
+   "seconds": 1.2,
    "every_minutes": 2
   },
   "onchain_daily": {
@@ -41,10 +41,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-09T18:29:43Z",
+   "last_try": "2026-12-09T18:31:09Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-09T18:29:43Z",
-   "seconds": 1.7,
+   "last_ok": "2026-12-09T18:31:09Z",
+   "seconds": 1.6,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -69,17 +69,17 @@
    "every_minutes": 15
   },
   "news": {
-   "last_try": "2026-12-09T18:29:43Z",
+   "last_try": "2026-12-09T18:31:09Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-12-09T18:29:43Z",
-   "seconds": 2.5,
+   "last_ok": "2026-12-09T18:31:09Z",
+   "seconds": 2.6,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-09T18:29:43Z",
+   "last_try": "2026-12-09T18:31:09Z",
    "result": "0 new filings (0 with a red flag)",
-   "last_ok": "2026-12-09T18:29:43Z",
-   "seconds": 12.5,
+   "last_ok": "2026-12-09T18:31:09Z",
+   "seconds": 8.3,
    "every_minutes": 1
   },
   "options": {
@@ -126,10 +126,10 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-09T18:29:43Z",
-   "result": "BTC 50785.7, ETH 1509.26, SOL 62.25 from 3 exchanges",
-   "last_ok": "2026-12-09T18:29:43Z",
-   "seconds": 0.7,
+   "last_try": "2026-12-09T18:31:09Z",
+   "result": "BTC 50850.1, ETH 1510.91, SOL 62.24 from 3 exchanges",
+   "last_ok": "2026-12-09T18:31:09Z",
+   "seconds": 0.8,
    "every_minutes": 1
   }
  }
