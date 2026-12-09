@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-09T14:39:29Z",
+ "updated": "2026-12-09T14:40:10Z",
  "healthy": false,
  "problems": [
   "intelligence: 1 part(s) failed"
  ],
- "market_open": false,
+ "market_open": true,
  "warnings": [],
  "repo_size_mb": 168.2,
  "feeds": {
   "prices": {
-   "updated": "2026-12-09T14:37:32Z",
-   "age_hours": 0.03,
+   "updated": "2026-12-09T14:39:44Z",
+   "age_hours": 0.01,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
    "ok": true,
    "target_minutes_when_market_open": 3,
-   "on_target": null
+   "on_target": true
   },
   "sec_insiders": {
-   "updated": "2026-12-09T14:38:59Z",
+   "updated": "2026-12-09T14:39:52Z",
    "age_hours": 0.01,
    "stale_after_hours": 1,
    "stale": false,
    "failed_parts": {},
    "ok": true,
    "target_minutes_when_market_open": 3,
-   "on_target": null
+   "on_target": true
   },
   "signals": {
-   "updated": "2026-12-09T14:39:29Z",
+   "updated": "2026-12-09T14:40:09Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
    "failed_parts": {},
    "ok": true,
    "target_minutes_when_market_open": 3,
-   "on_target": null
+   "on_target": true
   },
   "treasury_rates": {
-   "updated": "2026-12-09T13:42:35Z",
-   "age_hours": 0.95,
+   "updated": "2026-12-09T14:39:44Z",
+   "age_hours": 0.01,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -48,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2026-12-09T07:49:08Z",
-   "age_hours": 6.84,
+   "age_hours": 6.85,
    "stale_after_hours": 30,
    "stale": false,
    "failed_parts": {},
@@ -56,15 +56,15 @@
   },
   "paper_trading": {
    "updated": "2026-12-09T07:41:11+00:00",
-   "age_hours": 6.97,
+   "age_hours": 6.98,
    "stale_after_hours": 30,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-09T14:37:39Z",
-   "age_hours": 0.03,
+   "updated": "2026-12-09T14:39:54Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
@@ -72,7 +72,7 @@
    },
    "ok": false,
    "target_minutes_when_market_open": 3,
-   "on_target": null
+   "on_target": true
   }
  },
  "workflows": {
@@ -84,15 +84,27 @@
   },
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-09T14:37:57Z",
+   "at": "2026-12-09T14:39:41Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 48
+   "runs_in_last_100": 49
+  },
+  "Refresh signals and dashboard": {
+   "last": "success",
+   "at": "2026-12-09T14:40:02Z",
+   "failures_in_last_100": 0,
+   "runs_in_last_100": 1
+  },
+  "Refresh SEC insider data": {
+   "last": "success",
+   "at": "2026-12-09T14:39:09Z",
+   "failures_in_last_100": 0,
+   "runs_in_last_100": 1
   },
   "Live market refresh": {
    "last": "success",
-   "at": "2026-12-09T14:37:51Z",
+   "at": "2026-12-09T14:39:28Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 48
+   "runs_in_last_100": 47
   }
  }
 }
