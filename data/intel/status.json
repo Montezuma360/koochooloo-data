@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:55:49Z",
+ "updated": "2026-12-09T19:56:47Z",
  "market_open": true,
  "failed": {
   "crypto": "HTTPError: HTTP Error 400: Bad Request",
@@ -15,9 +15,9 @@
    "error": "HTTPError: HTTP Error 400: Bad Request"
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-09T19:55:49Z",
+   "last_try": "2026-12-09T19:56:47Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-09T19:55:49Z",
+   "last_ok": "2026-12-09T19:56:47Z",
    "seconds": 0.3,
    "every_minutes": 1
   },
@@ -29,10 +29,10 @@
    "every_minutes": 60
   },
   "onchain": {
-   "last_try": "2026-12-09T19:54:38Z",
+   "last_try": "2026-12-09T19:56:47Z",
    "result": "block 979464, 1 sat/vB",
-   "last_ok": "2026-12-09T19:54:38Z",
-   "seconds": 1.5,
+   "last_ok": "2026-12-09T19:56:47Z",
+   "seconds": 1.0,
    "every_minutes": 2
   },
   "onchain_daily": {
@@ -43,9 +43,9 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-09T19:55:49Z",
+   "last_try": "2026-12-09T19:56:47Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-09T19:55:49Z",
+   "last_ok": "2026-12-09T19:56:47Z",
    "seconds": 2.0,
    "every_minutes": 1
   },
@@ -71,17 +71,17 @@
    "every_minutes": 15
   },
   "news": {
-   "last_try": "2026-12-09T19:55:49Z",
-   "result": "1 new headlines from 15 feeds",
-   "last_ok": "2026-12-09T19:55:49Z",
-   "seconds": 3.6,
+   "last_try": "2026-12-09T19:56:47Z",
+   "result": "0 new headlines from 15 feeds",
+   "last_ok": "2026-12-09T19:56:47Z",
+   "seconds": 6.7,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-09T19:55:49Z",
+   "last_try": "2026-12-09T19:56:47Z",
    "result": "0 new filings (0 with a red flag)",
-   "last_ok": "2026-12-09T19:55:49Z",
-   "seconds": 3.6,
+   "last_ok": "2026-12-09T19:56:47Z",
+   "seconds": 6.7,
    "every_minutes": 1
   },
   "options": {
@@ -128,10 +128,10 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-09T19:55:49Z",
-   "result": "BTC 50001.16, ETH 1496.92, SOL 61.66 from 3 exchanges",
-   "last_ok": "2026-12-09T19:55:49Z",
-   "seconds": 0.8,
+   "last_try": "2026-12-09T19:56:47Z",
+   "result": "BTC 50016.2, ETH 1495.88, SOL 61.71 from 3 exchanges",
+   "last_ok": "2026-12-09T19:56:47Z",
+   "seconds": 1.0,
    "every_minutes": 1
   }
  }
