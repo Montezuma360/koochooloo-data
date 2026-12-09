@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-09T06:15:49Z",
+  "updated": "2026-12-09T06:16:40Z",
   "ok": {
-    "quotes": 55,
-    "intraday_5m": 4133,
-    "gainers": 100,
-    "losers": 100,
-    "most_active": 100
+    "quotes": 0,
+    "intraday_5m": 0
   },
-  "failed": {},
+  "failed": {
+    "gainers": "YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+    "losers": "YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+    "most_active": "YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+  },
   "slow_last": "2026-12-09T06:04:25Z"
 }
