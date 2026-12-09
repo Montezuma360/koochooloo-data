@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-09T13:17:24Z",
+  "updated": "2026-12-09T13:18:26Z",
   "ok": {
     "quotes": 55,
-    "intraday_5m": 4720,
-    "gainers": 100,
-    "losers": 100,
-    "most_active": 100
+    "intraday_5m": 4798
   },
-  "failed": {},
+  "failed": {
+    "gainers": "ConnectionError: Failed to perform, curl: (7) Failed to connect to query1.finance.yahoo.com:443 after 37 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "losers": "ConnectionError: Failed to perform, curl: (7) Failed to connect to query1.finance.yahoo.com:443 after 8 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "most_active": "ConnectionError: Failed to perform, curl: (7) Failed to connect to query1.finance.yahoo.com:443 after 23 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  },
   "slow_last": "2026-12-09T12:46:35Z"
 }
