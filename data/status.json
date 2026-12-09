@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-09T11:38:34Z",
+  "updated": "2026-12-09T11:50:13Z",
   "ok": {
     "quotes": 55,
-    "intraday_5m": 4538,
+    "intraday_5m": 4577,
     "gainers": 100,
     "losers": 100,
-    "most_active": 100
+    "most_active": 100,
+    "prices_daily": 21707,
+    "sector_board": 11,
+    "treasury_rates": 260
   },
-  "failed": {
-    "gainers": "SSLError: Failed to perform, curl: (35) Recv failure: Connection reset by peer. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-  },
-  "slow_last": "2026-12-09T10:48:39Z"
+  "failed": {},
+  "slow_last": "2026-12-09T11:50:13Z"
 }
