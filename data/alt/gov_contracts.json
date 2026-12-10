@@ -1,25 +1,52 @@
 {
- "updated": "2026-12-09T07:49:08Z",
+ "updated": "2026-12-10T11:26:53Z",
  "window_days": 7,
  "note": "Largest federal contract awards with activity in the last 7 days (USAspending.gov). Amount is the award's total value, not this week's payment.",
  "awards": [
   {
-   "award_id": "70B01C26C00000006",
-   "recipient": "AMI METALS, INC",
-   "ticker": null,
-   "amount": 2022176160.58,
-   "agency": "Department of Homeland Security",
-   "start": "2026-02-11",
-   "description": "BULK STEEL FOR SOUTHWEST BORDER BARRIER CONSTRUCTION PROJECTS"
+   "award_id": "NNM07AB03C",
+   "recipient": "THE BOEING COMPANY",
+   "ticker": "BA",
+   "amount": 10518178993.0,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2007-09-01",
+   "description": "PROVIDE DEVELOPMENTAL HARDWARE AND TEST ARTICLES, AND MANUFACTURE AND ASSEMBLE ARES I UPPER STAGES. THE UPPER STAGE (US) ELEMENT IS AN INTEGRAL PART OF THE ARES"
   },
   {
-   "award_id": "NNH15CN76C",
-   "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+   "award_id": "DENA0003624",
+   "recipient": "MISSION SUPPORT & TEST SERVICES LLC",
    "ticker": null,
-   "amount": 1780030031.31,
+   "amount": 7953671773.86,
+   "agency": "Department of Energy",
+   "start": "2017-08-01",
+   "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003624 TO THE MISSION SUPPORT AND TEST SERVICES LLC (MSTS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY NAT"
+  },
+  {
+   "award_id": "80MSFC20C0052",
+   "recipient": "THE BOEING COMPANY",
+   "ticker": "BA",
+   "amount": 3012749081.0,
    "agency": "National Aeronautics and Space Administration",
-   "start": "2015-09-03",
-   "description": "IGF::OT::IGF NEXTSTEP NRA AWARD.  THIS NEXTSTEP CONTRACT BUILDS UPON THE SUCCESS OF COMMERCIAL ORBITAL TRANSPORTATION SERVICES SPACE ACT AGREEMENT DEVELOPMENT P"
+   "start": "2019-10-16",
+   "description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)"
+  },
+  {
+   "award_id": "80MSFC23CA014",
+   "recipient": "BLUE ORIGIN MANUFACTURING, LLC",
+   "ticker": null,
+   "amount": 2422016083.8,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2023-05-18",
+   "description": "RAPID DDT&E AND DEMONSTRATION OF S SUSTAINABLE HUMAN LANDING SYSTEM INTEGRATED LANDER."
+  },
+  {
+   "award_id": "70B01C26F00000292",
+   "recipient": "BARNARD CONSTRUCTION COMPANY, INCORPORATED",
+   "ticker": null,
+   "amount": 1801013671.0,
+   "agency": "Department of Homeland Security",
+   "start": "2026-04-24",
+   "description": "BORDER WALL CONSTRUCTION FOR EL PASO SECTOR - EPT-5"
   },
   {
    "award_id": "89304223FEM400000",
@@ -52,7 +79,7 @@
    "award_id": "80GSFC19C0063",
    "recipient": "PERATON INC.",
    "ticker": null,
-   "amount": 1533288042.82,
+   "amount": 1540820894.99,
    "agency": "National Aeronautics and Space Administration",
    "start": "2019-10-01",
    "description": "THE EXPLORATION AND SPACE COMMUNICATIONS PROJECTS DIVISION (ESC) IS A NATIONAL RESOURCE LOCATED AT GODDARD SPACE FLIGHT CENTER (GSFC) WHICH ENABLES SCIENTIFIC D"
@@ -67,64 +94,109 @@
    "description": "EXTRAVEHICULAR SPACE OPERATIONS CONTRACT (ESOC)"
   },
   {
-   "award_id": "47QFCA22F0047",
-   "recipient": "BOOZ ALLEN HAMILTON INC",
-   "ticker": "BAH",
-   "amount": 1305451407.53,
-   "agency": "General Services Administration",
-   "start": "2022-09-06",
-   "description": "TASK ORDER AWARD"
+   "award_id": "80MSFC22F0048",
+   "recipient": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+   "ticker": null,
+   "amount": 1430270199.0,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2022-03-04",
+   "description": "DRAGONFLY EXTENDED PHASE B MISSION UNDER 80MSFC20D0004 AEROSPACE RESEARCH, DEVELOPMENT AND ENGINEERING SUPPORT (ARDES) II."
   },
   {
-   "award_id": "693KA826F00088",
-   "recipient": "ROHDE & SCHWARZ USA, INC.",
+   "award_id": "70CDCR27FC0000001",
+   "recipient": "CSI AVIATION, INC",
    "ticker": null,
-   "amount": 773481529.32,
+   "amount": 1346151688.0,
+   "agency": "Department of Homeland Security",
+   "start": "2026-11-01",
+   "description": "THIS CALL ORDER OBTAINS DEDICATED AND ON-DEMAND CHARTERED FLIGHT SERVICES FOR ENFORCEMENT AND REMOVAL OPERATIONS UNDER THE ICE AIR PROGRAM. ICE AIR FACILITATES "
+  },
+  {
+   "award_id": "89303924FEM400054",
+   "recipient": "CENTRAL PLATEAU CLEANUP COMPANY, LLC",
+   "ticker": null,
+   "amount": 1216944560.98,
+   "agency": "Department of Energy",
+   "start": "2024-10-01",
+   "description": "HANFORD CENTRAL PLATEAU CLEANUP CONTRACT - TASK ORDER 7 - END STATES & BASE OPS. THIS TASK ORDER IS ISSUED AS AN UNDEFINITIZED TASK ORDER PURSUANT TO CLAUSE H.4"
+  },
+  {
+   "award_id": "89243318CFE000003",
+   "recipient": "LEIDOS, INC.",
+   "ticker": "LDOS",
+   "amount": 1084317072.0,
+   "agency": "Department of Energy",
+   "start": "2018-12-31",
+   "description": "RESEARCH SUPPORT SERVICES (RSS)"
+  },
+  {
+   "award_id": "47QFRA24F0005",
+   "recipient": "CACI, INC. - FEDERAL",
+   "ticker": null,
+   "amount": 988748680.14,
+   "agency": "General Services Administration",
+   "start": "2024-05-01",
+   "description": "CDM DEFEND GROUP A  BRIDGE TASK ORDER"
+  },
+  {
+   "award_id": "DEAC0504OR22860",
+   "recipient": "ISOTEK SYSTEMS, LLC",
+   "ticker": null,
+   "amount": 930174733.99,
+   "agency": "Department of Energy",
+   "start": "2003-10-09",
+   "description": "U-233 DISPOSITION AND BUILDING 3019-PLANNING AND DESIGN (PHASE I) FOR PROCESSING OF MATERIAL, BUILDING SHUTDOWN (PHASES II AND III)"
+  },
+  {
+   "award_id": "693KA822C00001",
+   "recipient": "THE MITRE CORPORATION",
+   "ticker": null,
+   "amount": 819425857.03,
    "agency": "Department of Transportation",
-   "start": "2026-03-19",
-   "description": "DELIVERY ORDER FOR SUPPLIES AND SERVICES FOR VOICE COMMUNICATION SYSTEMS (VCS'). THIS DELIVERY ORDER DEFINITIZES LETTER CONTRACT 693KA8-25-C-00010 IN ACCORDANCE"
+   "start": "2021-10-20",
+   "description": "CAASD MUST PROVIDE ESSENTIAL ENGINEERING, RESEARCH, AND ANALYSIS CAPABILITIES TO SUPPORT THE FAA IN THE PERFORMANCE OF ITS MISSION THROUGH A SYSTEMS APPROACH TH"
   },
   {
-   "award_id": "36C10B21N10150057",
-   "recipient": "BOOZ ALLEN HAMILTON INC",
-   "ticker": "BAH",
-   "amount": 757010092.85,
-   "agency": "Department of Veterans Affairs",
-   "start": "2021-09-30",
-   "description": "THE CONTRACTOR SHALL PROVIDE SHIPPABLE PRODUCTS, OPERATIONS SUPPORT, AND SECURITY COMPLIANCE FOR THE HEALTH SERVICES PORTFOLIO."
-  },
-  {
-   "award_id": "47QFCA20F0015",
-   "recipient": "PERATON ENTERPRISE SOLUTIONS LLC",
+   "award_id": "36C10B18F0278",
+   "recipient": "CGI FEDERAL INC.",
    "ticker": null,
-   "amount": 741552080.79,
+   "amount": 781603576.88,
+   "agency": "Department of Veterans Affairs",
+   "start": "2018-04-25",
+   "description": "AWARD - TO RE-OBLIGATE FUNDS USDA DE-OBLIGATED TO"
+  },
+  {
+   "award_id": "47QFCA25F0009",
+   "recipient": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "ticker": "SAIC",
+   "amount": 750636711.91,
    "agency": "General Services Administration",
-   "start": "2019-12-18",
-   "description": "THE PURPOSE OF THIS TASK ORDER AWARD IS TO OBLIGATE $25,500,000.00 TO THE CONSULAR AFFAIRS ENTERPRISE INFRASTRUCTURE OPERATIONS REQUIREMENT."
+   "start": "2025-03-13",
+   "description": "SYSTEM SOFTWARE LIFECYCLE ENGINEERING SSLE"
   },
   {
    "award_id": "693KA923F00076",
    "recipient": "PTSI MANAGED SERVICES INC",
    "ticker": null,
-   "amount": 736275051.91,
+   "amount": 735295922.72,
    "agency": "Department of Transportation",
    "start": "2023-03-30",
    "description": "THE T5 CONTRACT WILL SUPPORT IMPLEMENTATION OF THE FEDERAL AVIATION ADMINISTRATION AVIATION CIP AND CERTAIN REIMBURSABLE PROGRAMS INCLUDING THOSE ARISING FROM A"
   },
   {
-   "award_id": "15A00020FAQA00189",
+   "award_id": "DTFA0101CA0065CALL0001",
    "recipient": "LEIDOS, INC.",
    "ticker": "LDOS",
-   "amount": 640145188.57,
-   "agency": "Department of Justice",
-   "start": "2020-05-01",
-   "description": "ESA V MANAGED SERVICES (ATF AND FCS)"
+   "amount": 687884600.02,
+   "agency": "Department of Transportation",
+   "start": "2001-06-18",
+   "description": "ADVANCED TECHNOLOGIES AND OCEANIC PROCEDURES (ATOP)"
   },
   {
    "award_id": "47PM0024C0001",
    "recipient": "CLARK CONSTRUCTION GROUP LLC",
    "ticker": null,
-   "amount": 617333356.58,
+   "amount": 618647042.58,
    "agency": "General Services Administration",
    "start": "2024-08-16",
    "description": "IRA: PROVIDE LABOR, MATERIALS, SUPERVISION, AND EQUIPMENT TO CONSTRUCT THE NEW CISA HQ BUILDING. SERVICES INCLUDE, BUT ARE NOT LIMITED: CIVIL AND SITE WORK CONS"
@@ -133,19 +205,19 @@
    "award_id": "DTFAWA16C00021",
    "recipient": "LEIDOS, INC.",
    "ticker": "LDOS",
-   "amount": 595814120.33,
+   "amount": 599690566.42,
    "agency": "Department of Transportation",
    "start": "2016-06-28",
    "description": "TERMINAL FLIGHT DATA MANAGER IGF::OT::IGF"
   },
   {
-   "award_id": "89303320CEM000075",
-   "recipient": "HANFORD LABORATORY MANAGEMENT AND INTEGRATION LLC",
+   "award_id": "47QFMA24F0013",
+   "recipient": "DELOITTE CONSULTING LLP",
    "ticker": null,
-   "amount": 583406977.14,
-   "agency": "Department of Energy",
-   "start": "2020-09-29",
-   "description": "SERVICES DESCRIBED IN SECTION C.2 TO OPERATE AND MAINTAIN THE 222-S LABORATORY COMPLEX."
+   "amount": 508965914.95,
+   "agency": "General Services Administration",
+   "start": "2024-02-17",
+   "description": "AWARD OF INFORMATION TECHNOLOGY GLOBAL ENTERPRISE MANAGEMENT SERVICES IT GEMS REQUIREMENT"
   },
   {
    "award_id": "80GSFC24CA001",
@@ -157,22 +229,67 @@
    "description": "DESIGN BUILD AND DELIVER 3 GEOXO SPACECRAFT"
   },
   {
-   "award_id": "NNG10XA01C",
-   "recipient": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
-   "ticker": null,
-   "amount": 485892042.65,
-   "agency": "National Aeronautics and Space Administration",
-   "start": "2010-09-10",
-   "description": "ENGINEERING SERVICES AND DEVELOPMENT LEADING TO THE DELIVERY OF THE OMPS PROTOFLIGHT MODEL AND SUPPORT."
+   "award_id": "1305M224C0039",
+   "recipient": "LOCKHEED MARTIN CORPORATION",
+   "ticker": "LMT",
+   "amount": 501819468.0,
+   "agency": "Department of Commerce",
+   "start": "2024-09-30",
+   "description": "NOAA/OMAO_PRODUCTION OF UP TO FOUR (4) FULLY MODIFIED C130J AIRCRAFT"
   },
   {
-   "award_id": "NNG04EB99C",
-   "recipient": "SOUTHWEST RESEARCH INSTITUTE",
+   "award_id": "89303125FEM400428",
+   "recipient": "SOUTHERN OHIO CLEANUP COMPANY LLC",
    "ticker": null,
-   "amount": 391847559.39,
+   "amount": 471905154.32,
+   "agency": "Department of Energy",
+   "start": "2025-09-19",
+   "description": "PORTSMOUTH (PORTS) DECONTAMINATION & DECOMMISSIONING (D&D) - TASK ORDER 3 FISCAL YEARS 2026 THROUGH 2031"
+  },
+  {
+   "award_id": "80GSFC23CA044",
+   "recipient": "L3HARRIS TECHNOLOGIES, INC.",
+   "ticker": null,
+   "amount": 453047761.0,
    "agency": "National Aeronautics and Space Administration",
-   "start": "2004-04-21",
-   "description": "TAS::80 0120::TAS AS THE PRINCIPAL INVESTIGATOR (PI) INSTITUTION FOR THE MAGNETOSPHERIC MULTISCALE  (MMS) INSTRUMENT SUITE SCIENCE TEAM (ISST), THE CONTRACTOR I"
+   "start": "2023-03-23",
+   "description": "GEOXO IMAGER (GXI) INSTRUMENT IMPLEMENTATION"
+  },
+  {
+   "award_id": "19AQMM22F3446",
+   "recipient": "GARDAWORLD FEDERAL SERVICES LLC",
+   "ticker": null,
+   "amount": 406666998.53,
+   "agency": "Department of State",
+   "start": "2022-10-17",
+   "description": "REVISE AWARD TASK ORDER NUMBER FROM 19AQMM22F1759 TO 19AQMM22F3446 AND CORRECT COMPANY DBA NAME.  WORLDWIDE  PROTECTIVE SERVICES III. TASK ORDER - 05 BAGHDAD EM"
+  },
+  {
+   "award_id": "80GSFC17C0010",
+   "recipient": "TRAX INTERNATIONAL CORPORATION",
+   "ticker": null,
+   "amount": 405575277.18,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2017-08-01",
+   "description": "IGF::OT::IGF  GODDARD LOGISTICS AND TECHNICAL INFORMATION SERVICES PLACE OF PERF:  GSFC, WFF AND NASA HQ *THIS CONTRACT IS REISSUED FROM NNG17AZ11C*"
+  },
+  {
+   "award_id": "80NM0018F0652",
+   "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+   "ticker": null,
+   "amount": 403406835.0,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2018-10-01",
+   "description": "WIDE FIELD INFRARED SURVEY TELESCOPE (WFIRST) CORONAGRAPH  THE CONTRACT IS THE SPONSORING AGREEMENT BETWEEN THE NATIONAL AERONAUTICS AND SPACE ADMINISTRATION (N"
+  },
+  {
+   "award_id": "47QFCA20C0019",
+   "recipient": "KRATOS S2, INC",
+   "ticker": null,
+   "amount": 373003573.39,
+   "agency": "General Services Administration",
+   "start": "2020-06-11",
+   "description": "COSMIC AES SBIR III CONTRACT 47QFCA20C0019. THIS CONTRACT IS FOR OTHER FUNCTIONS."
   },
   {
    "award_id": "80GSFC19C0021",
@@ -184,55 +301,73 @@
    "description": "OPTICAL TELESCOPE ASSEMBLY (OTA) THIS CONTRACT PROVIDES FOR ALL EFFORTS AND RESPONSIBILITIES FOR THE PERSONNEL, SERVICES, MATERIALS, EQUIPMENT, AND FACILITIES N"
   },
   {
-   "award_id": "47QFCA25F0033",
-   "recipient": "BOOZ ALLEN HAMILTON INC",
-   "ticker": "BAH",
-   "amount": 348615523.0,
-   "agency": "General Services Administration",
-   "start": "2025-09-12",
-   "description": "AFRL SHADOW RAPTOR"
+   "award_id": "19AQMM20F1777",
+   "recipient": "PERATON INC.",
+   "ticker": null,
+   "amount": 360517359.28,
+   "agency": "Department of State",
+   "start": "2020-07-10",
+   "description": "INCREMENTAL FUNDING"
   },
   {
-   "award_id": "80GSFC23CA044",
-   "recipient": "L3HARRIS TECHNOLOGIES, INC.",
+   "award_id": "1332KP23CNEEJ0001",
+   "recipient": "PERATON INC.",
    "ticker": null,
-   "amount": 343955638.0,
-   "agency": "National Aeronautics and Space Administration",
-   "start": "2023-03-23",
-   "description": "GEOXO IMAGER (GXI) INSTRUMENT IMPLEMENTATION"
+   "amount": 353255040.72,
+   "agency": "Department of Commerce",
+   "start": "2023-03-01",
+   "description": "LOW-EARTH ORBIT (LEO) GROUND SUSTAINMENT SERVICES (LGSS)"
+  },
+  {
+   "award_id": "47QFCA22F0026",
+   "recipient": "SALIENT CRGT, INC.",
+   "ticker": null,
+   "amount": 351666050.87,
+   "agency": "General Services Administration",
+   "start": "2022-06-03",
+   "description": "ENTERPRISE SUPPORT SERVICES AND ENDPOINT TECHNOLOGY (ESSET) TASK ORDER (47QFCA22F0026) AWARD FROM TASK ORDER REQUEST (47QFCA21F0072) IN SUPPORT OF THE US EPA."
   },
   {
    "award_id": "47PK0122C0005",
    "recipient": "HENSEL PHELPS CONSTRUCTION CO.",
    "ticker": null,
-   "amount": 343376509.0,
+   "amount": 343776509.0,
    "agency": "General Services Administration",
    "start": "2022-09-21",
    "description": "DESIGN-BUILD SERVICES FOR THE EXPANSION & MODERNIZATION PROJECT AT THE SAN LUIS I LAND PORT OF ENTRY IN SAN LUIS, AZ"
   },
   {
+   "award_id": "19AQMM24C0122",
+   "recipient": "CADDELL CONSTRUCTION CO. (DE), LLC",
+   "ticker": null,
+   "amount": 329313470.98,
+   "agency": "Department of State",
+   "start": "2024-09-30",
+   "description": "DESIGN AND CONSTRUCTION SERVICES FOR A NEW EMBASSY COMPOUND IN PRAIA, CAPO VERDE."
+  },
+  {
+   "award_id": "91003125C0011",
+   "recipient": "MAXIMUS FEDERAL SERVICES, INC.",
+   "ticker": null,
+   "amount": 327711283.98,
+   "agency": "Department of Education",
+   "start": "2025-02-01",
+   "description": "THE PURPOSE OF DMCS IS TO MANAGE THE DEFAULT LOAN PORTFOLIO, AND STORE, MANAGE, PROTECT, AND PROVIDE STUDENT LOAN DEBTORS IN DEFAULT AVAILABLE INFORMATION UNDER"
+  },
+  {
    "award_id": "NNG07HW20C",
    "recipient": "LOCKHEED MARTIN CORPORATION",
    "ticker": "LMT",
-   "amount": 325901215.0,
+   "amount": 326088215.0,
    "agency": "National Aeronautics and Space Administration",
    "start": "2007-09-24",
    "description": "TAS::80 0114::TAS SOLAR ULTRAVIOLET IMAGER (SUVI) INSTRUMENT.  THIS CONTRACT IS FOR THE DESIGN, ANALYZE, DEVELOP, FABRICATE, INTEGRATE, TEST, EVALUATE AND SUPPO"
   },
   {
-   "award_id": "75FCMC22C0018",
-   "recipient": "FIRST COAST SERVICE OPTIONS, INC.",
-   "ticker": null,
-   "amount": 319833361.0,
-   "agency": "Department of Health and Human Services",
-   "start": "2022-05-01",
-   "description": "PART A/PART B MEDICARE ADMINISTRATIVE CONTRACTOR (MAC) JURISDICTION N (JN). JURISDICTION N INCLUDES THE FOLLOWING STATES AND AREAS:  FLORIDA AND THE U.S. TERRIT"
-  },
-  {
    "award_id": "12314421F0279",
    "recipient": "SYNERGY BUSINESS INNOVATION & SOLUTIONS INC.",
    "ticker": null,
-   "amount": 311944339.5,
+   "amount": 324906248.07,
    "agency": "Department of Agriculture",
    "start": "2021-04-23",
    "description": "ENTERPRISE APPLICATION SERVICES"
@@ -256,6 +391,15 @@
    "description": "ICON TASK ORDER AWARD"
   },
   {
+   "award_id": "NNM16AA12C",
+   "recipient": "AEROJET ROCKETDYNE, INC.",
+   "ticker": null,
+   "amount": 296690507.05,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2016-04-01",
+   "description": "EXPLORATION UPPER STAGE ENGINES  MSFC WILL PROCURE TEN (10) RL10 FLIGHT ENGINES FROM AEROJET ROCKETDYNE, INC. TO SUPPORT THE SPACE LAUNCH SYSTEM (SLS) EXPLORATI"
+  },
+  {
    "award_id": "80MSFC22CA016",
    "recipient": "TELEDYNE BROWN ENGINEERING, INC.",
    "ticker": null,
@@ -265,13 +409,49 @@
    "description": "MARSHALL OPERATIONS SYSTEMS, SERVICES, AND INTEGRATION II (MOSSI II)"
   },
   {
-   "award_id": "80GSFC24CA038",
-   "recipient": "RAYTHEON COMPANY",
+   "award_id": "80GSFC23CA052",
+   "recipient": "ASRC FEDERAL FACILITIES LOGISTICS LLC",
    "ticker": null,
-   "amount": 267000000.0,
+   "amount": 267889165.45,
    "agency": "National Aeronautics and Space Administration",
-   "start": "2024-06-27",
-   "description": "PROVIDE THREE LANDIS FLIGHT INSTRUMENT UNITS AND RELATED SERVICES, INCLUDING THE DESIGN, ENGINEERING ANALYSES, DEVELOPMENT, FABRICATION, INTEGRATION, ALGORITHM "
+   "start": "2023-09-15",
+   "description": "THE PURPOSE OF THIS CONTRACT IS TO ACQUIRE REPAIRS, OPERATIONS & MAINTENANCE, AND ENGINEERING (ROME) AND RELATED SERVICES FOR THE GODDARD SPACE FLIGHT CENTER (G"
+  },
+  {
+   "award_id": "75FCMC20C0025",
+   "recipient": "CGS ADMINISTRATORS, LLC",
+   "ticker": null,
+   "amount": 265871352.0,
+   "agency": "Department of Health and Human Services",
+   "start": "2020-09-01",
+   "description": "DURABLE MEDICAL EQUIPMENT (DME) MEDICARE ADMINISTRATIVE CONTRACTOR (MAC) FOR JURISDICTION C (JC)"
+  },
+  {
+   "award_id": "80GSFC23CA072",
+   "recipient": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
+   "ticker": null,
+   "amount": 259000000.0,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2023-09-12",
+   "description": "GEOXO SOUNDER INSTRUMENT"
+  },
+  {
+   "award_id": "47QFCA26F0018",
+   "recipient": "BOOZ ALLEN HAMILTON INC",
+   "ticker": "BAH",
+   "amount": 255715269.0,
+   "agency": "General Services Administration",
+   "start": "2026-06-15",
+   "description": "THE PURPOSE OF THIS CONTRACT ACTION IS TO AWARD AND INCREMENTALLY FUND THE ENTERPRISE MACHINE LEARNING ANALYTICS AND PERSISTENT SERVICES 3 (EMAPS 3) TASK ORDER."
+  },
+  {
+   "award_id": "1331L520C13OS0005",
+   "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+   "ticker": null,
+   "amount": 248535161.78,
+   "agency": "Department of Commerce",
+   "start": "2020-04-24",
+   "description": "BUSINESS APPLICATIONS SOLUTION (BAS)"
   },
   {
    "award_id": "19AQMM24F0983",
@@ -283,6 +463,15 @@
    "description": "WORLDWIDE AVIATION SUPPORT SERVICES OY6"
   },
   {
+   "award_id": "80GSFC21C0011",
+   "recipient": "LOCKHEED MARTIN CORPORATION",
+   "ticker": "LMT",
+   "amount": 230845548.28,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2021-04-26",
+   "description": "MULTI-SLIT SOLAR EXPLORER (MUSE) MISSION PHASE A"
+  },
+  {
    "award_id": "80JSC025F0042",
    "recipient": "KBR WYLE SERVICES, LLC",
    "ticker": null,
@@ -290,15 +479,6 @@
    "agency": "National Aeronautics and Space Administration",
    "start": "2025-09-02",
    "description": "HHPC2 TO"
-  },
-  {
-   "award_id": "140P2025C0038",
-   "recipient": "KIEWIT INFRASTRUCTURE WEST CO.",
-   "ticker": null,
-   "amount": 217968196.99,
-   "agency": "Department of the Interior",
-   "start": "2025-05-16",
-   "description": "YOSE 196416 REHABILITATE EL PORTAL WASTEWATER TREATMENT FACILITY AND ADMINISTRATIVE CAMP  THE WORK OF THIS CONTRACT IS FOR THE CONSTRUCTION OF: YOSE 196416 REHA"
   },
   {
    "award_id": "47PK0124C0007",
@@ -310,6 +490,33 @@
    "description": "DESIGN BUILD SERVICES MODERNIZATION AND EXPANSION OF THE CALEXICO LAND PORT OF ENTRY PHASE 2B LOCATED IN CALEXICO, CALIFORNIA"
   },
   {
+   "award_id": "19AQMM21F4397",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "ticker": null,
+   "amount": 211482721.57,
+   "agency": "Department of State",
+   "start": "2021-09-24",
+   "description": "THIS IS A TASK ORDER FOR PROVIDING IT BUSINESS, PLANNING, AND TECHNICAL ADVISORY SUPPORT SERVICES."
+  },
+  {
+   "award_id": "91003126F0022",
+   "recipient": "NELNET SERVICING LLC",
+   "ticker": null,
+   "amount": 210736700.26,
+   "agency": "Department of Education",
+   "start": "2026-04-01",
+   "description": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVI"
+  },
+  {
+   "award_id": "2032H521F00136",
+   "recipient": "THE CBE GROUP, INC.",
+   "ticker": null,
+   "amount": 195940368.33,
+   "agency": "Department of the Treasury",
+   "start": "2021-09-23",
+   "description": "THE PURPOSE OF THIS EFFORT IS TO ENLIST THE SERVICES OF PRIVATE COLLECTION AGENCIES (PCAS OR CONTRACTORS) TO COLLECT CERTAIN OUTSTANDING INACTIVE IRS TAX RECEIV"
+  },
+  {
    "award_id": "70CTD022FR0000018",
    "recipient": "INSERSO CORPORATION",
    "ticker": null,
@@ -319,31 +526,76 @@
    "description": "INFORMATION TECHNOLOGY SUPPORT SERVICES (ITSS)"
   },
   {
-   "award_id": "70SBUR22F00000113",
-   "recipient": "DV UNITED LLC",
+   "award_id": "19AQMM19F0009",
+   "recipient": "PAE GOVERNMENT SERVICES, INC.",
    "ticker": null,
-   "amount": 190191035.12,
-   "agency": "Department of Homeland Security",
-   "start": "2022-09-25",
-   "description": "OUTCOME-BASED DELIVERY AND DEVSECOPS SERVICES (ODOS) III"
+   "amount": 193866204.87,
+   "agency": "Department of State",
+   "start": "2018-11-14",
+   "description": "LOGISTICAL SUPPORT, PROCESS, PHYSICAL DISTRIBUTION, AND LOGISTICS CONSULTING SERVICES/AMISON SOMALIA"
   },
   {
-   "award_id": "GSFC0200210DNAS502139",
-   "recipient": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+   "award_id": "NNL14AA42T",
+   "recipient": "AMENTUM TECHNOLOGY, INC.",
    "ticker": null,
-   "amount": 182819613.0,
+   "amount": 191244508.0,
    "agency": "National Aeronautics and Space Administration",
-   "start": "2002-10-15",
-   "description": "SOLAR DYNAMICS OBSERVATORY PROJECT HELIOSEISMIC AND MAGNETIC IMAGER INVESTIGATION (HMI) PHASE B/C/D/E THE CONTRACTOR SHALL PROVIDE PERSONNEL, MATERIALS, EQUIPME"
+   "start": "2014-02-01",
+   "description": "IGF::CT::IGF THIS \"TASK ORDER\" HAS BEEN CREATED IN THE CONTRACT MANAGEMENT MODULE (CMM) SYSTEM FOR FUNDING PURPOSES ONLY AND IS NOT AN ACTUAL TASK ORDER WITH A "
   },
   {
-   "award_id": "47QMCB25C0001",
-   "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
-   "ticker": "IBM",
-   "amount": 153035411.57,
+   "award_id": "47QDCB22F0006",
+   "recipient": "BOOZ ALLEN HAMILTON INC",
+   "ticker": "BAH",
+   "amount": 185098941.49,
    "agency": "General Services Administration",
-   "start": "2024-11-26",
-   "description": "E-GOV TRAVEL SERVICE, NEXT GENERATION (ETSNEXT) TRAVEL AND EXPENSE (T&E) TECHNOLOGY MANAGED SERVICE"
+   "start": "2022-04-01",
+   "description": "FAS CLOUD SERVICES SUPPORT"
+  },
+  {
+   "award_id": "89243323CFE000075",
+   "recipient": "KEYLOGIC, LLC",
+   "ticker": null,
+   "amount": 180555027.0,
+   "agency": "Department of Energy",
+   "start": "2023-02-01",
+   "description": "STRATEGIC ANALYSIS SUPPORT SERVICES"
+  },
+  {
+   "award_id": "47QFDA23F0016",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "ticker": null,
+   "amount": 180345295.1,
+   "agency": "General Services Administration",
+   "start": "2023-03-01",
+   "description": "MBSOA RECOMPETE FY23"
+  },
+  {
+   "award_id": "89243323CFE000074",
+   "recipient": "KBC ENERGY SOLUTIONS LLC",
+   "ticker": null,
+   "amount": 172726468.45,
+   "agency": "Department of Energy",
+   "start": "2023-04-01",
+   "description": "MISSION EXECUTION SUPPORT SERVICES"
+  },
+  {
+   "award_id": "86615424C00013",
+   "recipient": "SALIENT CRGT, INC.",
+   "ticker": null,
+   "amount": 159150745.7,
+   "agency": "Department of Housing and Urban Development",
+   "start": "2024-09-30",
+   "description": "PROVIDE, MAINTAIN, IMPROVE, AND SECURE HUDS VIRTUAL AND PHYSICAL ENTERPRISE IT INFRASTRUCTURE, IT ENTERPRISE SERVICES, AND IT ENTERPRISE OPERATIONAL SUPPORT RES"
+  },
+  {
+   "award_id": "91003125F0044",
+   "recipient": "NELNET SERVICING LLC",
+   "ticker": null,
+   "amount": 154873108.26,
+   "agency": "Department of Education",
+   "start": "2025-10-01",
+   "description": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT."
   },
   {
    "award_id": "47QFMA24F0023",
@@ -355,6 +607,15 @@
    "description": "DIGITAL BLOODHOUND"
   },
   {
+   "award_id": "0004",
+   "recipient": "NOBLIS, INC.",
+   "ticker": null,
+   "amount": 148575538.22,
+   "agency": "Department of Transportation",
+   "start": "2017-03-24",
+   "description": "IGF::OT::IGF   EPICS UNRESTRICTED CONTRACT NOBLIS # DTFAWA-17-D-00014 FOR TASK ORDER # 0004 NAS VOICE SYSTEMS (NVS) PMO) SUPPORT"
+  },
+  {
    "award_id": "693KA726C00059",
    "recipient": "L3HARRIS TECHNOLOGIES, INC.",
    "ticker": null,
@@ -364,13 +625,13 @@
    "description": "THE SURVEILLANCE AND BROADCAST SERVICES (SBS II) PROGRAM IS THE FOLLOW-ON TO SBS I WHICH WAS CREATED IN 2005 AND TASKED TO DEPLOY NEW SURVEILLANCE SERVICES ENAB"
   },
   {
-   "award_id": "47QFHA24F0011",
-   "recipient": "KEARNEY & COMPANY, P.C.",
-   "ticker": null,
-   "amount": 145415330.72,
-   "agency": "General Services Administration",
-   "start": "2024-12-01",
-   "description": "PRISM DEAMS FMO SUPPORT TASK ORDER"
+   "award_id": "36C10B25F0043",
+   "recipient": "BOOZ ALLEN HAMILTON INC",
+   "ticker": "BAH",
+   "amount": 145099145.25,
+   "agency": "Department of Veterans Affairs",
+   "start": "2025-01-23",
+   "description": "TRANSFORMATION SUPPORT SERVICES 2.0 - BASE PERIOD FFP AND ONE MONTH T&M"
   },
   {
    "award_id": "75N99024F00002",
@@ -382,10 +643,19 @@
    "description": "THIS AWARD INCLUDES ALL DOCUMENTS INCLUDED IN THE TASK ORDER REQUEST FOR PROPOSAL #C103969, TO INCLUDE ALL AMENDMENTS (1-2) AND AMENDMENT INCORPORATED DOCUMENTA"
   },
   {
+   "award_id": "2032H521F00138",
+   "recipient": "CONTINENTAL SERVICE GROUP, LLC",
+   "ticker": null,
+   "amount": 144344758.94,
+   "agency": "Department of the Treasury",
+   "start": "2021-09-23",
+   "description": "DEBT COLLECTION SERVICES"
+  },
+  {
    "award_id": "205AE926F00106",
    "recipient": "ACCENTURE FEDERAL SERVICES LLC",
    "ticker": null,
-   "amount": 142914294.5,
+   "amount": 143429164.34,
    "agency": "Department of the Treasury",
    "start": "2026-08-15",
    "description": "INTEGRATED ENTERPRISE PORTALS (IEP) 1.5 BRIDGE"
@@ -400,6 +670,15 @@
    "description": "LOW ENERGY NON-INTRUSIVE INSPECTION SYSTEMS, WITH TRAINING, AND MAINTENANCE."
   },
   {
+   "award_id": "2032H521F00137",
+   "recipient": "COAST PROFESSIONAL, INC.",
+   "ticker": null,
+   "amount": 140115260.37,
+   "agency": "Department of the Treasury",
+   "start": "2021-09-23",
+   "description": "DEBT COLLECTION SERVICES"
+  },
+  {
    "award_id": "31310018F0052",
    "recipient": "TEKSYNAP CORPORATION",
    "ticker": null,
@@ -409,22 +688,13 @@
    "description": "GLINDA SNCC BPA CALL"
   },
   {
-   "award_id": "75N94022F00002",
-   "recipient": "HIGHRISE CONSULTING INC",
+   "award_id": "73351023F0009",
+   "recipient": "ADVANCED TECHNOLOGY LEADERS, INC.",
    "ticker": null,
-   "amount": 134741992.6,
-   "agency": "Department of Health and Human Services",
-   "start": "2022-09-16",
-   "description": "THE GOALS OF THIS PROCUREMENT ARE TWO-FOLD: (1) TO PROVIDE ERA SYSTEM ENGINEERING SUPPORT SERVICES FOR THE ERA CLOUD COMPUTING PLATFORM AND ON-PREMISE ENVIRONME"
-  },
-  {
-   "award_id": "NNG06HX01C",
-   "recipient": "ASSURANCE TECHNOLOGY CORP",
-   "ticker": null,
-   "amount": 133471390.0,
-   "agency": "National Aeronautics and Space Administration",
-   "start": "2006-08-24",
-   "description": "TAS::80 0122::TAS SPACE ENVIRONMENT IN-SITU (SEISS) INSTRUMENTS FOR WEATHER SATELLITES"
+   "amount": 135638164.84,
+   "agency": "General Services Administration",
+   "start": "2022-12-15",
+   "description": "SBA OFFICE OF CAPITAL ACCESS (OCA) UNIFIED LENDING PLATFORM (ULP)/DISASTER LENDING PLATFORM TRANSITION"
   },
   {
    "award_id": "89303324FEM400420",
@@ -436,31 +706,40 @@
    "description": "THE GOAL OF THE ENVIRONMENTAL MANAGEMENT CONSOLIDATED BUSINESS CENTER NEW YORK EMCBC-NY NAVAL REACTORS NR DEACTIVATION, DECOMMISSIONING AND REMOVAL DD&R PROJECT"
   },
   {
-   "award_id": "140R6018C0015",
-   "recipient": "KREW HEAVY CIVIL LLC",
+   "award_id": "693KA825F00199",
+   "recipient": "FREQUENTIS USA, INC",
    "ticker": null,
-   "amount": 131340413.19,
-   "agency": "Department of the Interior",
-   "start": "2018-09-20",
-   "description": "IGF::CT::IGF - BULL LAKE DAM SPILLWAY MODIFICATIONS, RIVERTON UNIT, PICK-SLOAN MISSOURI BASIN PROGRAM, WYOMING"
+   "amount": 126415467.0,
+   "agency": "Department of Transportation",
+   "start": "2025-03-01",
+   "description": "PRODUCTION OF APC UNITS AND APCMS'."
   },
   {
-   "award_id": "SAQMMA15C0268",
-   "recipient": "FRAMACO INTERNATIONAL INC.",
+   "award_id": "1605JW22C0015",
+   "recipient": "MANAGEMENT & TRAINING CORPORATION",
    "ticker": null,
-   "amount": 128830300.31,
-   "agency": "Department of State",
-   "start": "2015-09-30",
-   "description": "CONSTRUCTION OF NEW EMBASSY COMPOUND IN PORT MORESBY, PAPUA NEW GUINEA. IGF::OT::IGF"
+   "amount": 125447752.57,
+   "agency": "Department of Labor",
+   "start": "2022-11-01",
+   "description": "BASE AWARD FOR THE OPERATION OF THE CLEARFIELD JOB CORPS CENTER"
   },
   {
-   "award_id": "70SBUR21F00000121",
-   "recipient": "ALETHIX, LLC",
+   "award_id": "70B06C24F00000767",
+   "recipient": "STEAMPUNK, INC.",
    "ticker": null,
-   "amount": 127778420.72,
+   "amount": 120975326.39,
    "agency": "Department of Homeland Security",
-   "start": "2021-07-19",
-   "description": "SERVICES FOR PRODUCT ENGINEERING AND ENTERPRISE DELIVERY (SPEED)"
+   "start": "2024-09-30",
+   "description": "TASK ORDER FOR HR IT SERVICES OFF OF CIO SP3 SB"
+  },
+  {
+   "award_id": "12314424F0350",
+   "recipient": "MICROSOFT CORPORATION",
+   "ticker": "MSFT",
+   "amount": 120708916.22,
+   "agency": "Department of Agriculture",
+   "start": "2024-07-17",
+   "description": "MICROSOFT AZURE STRATUS HSTXXX0000002144 93A34F"
   },
   {
    "award_id": "70B01C26F00000581",
@@ -472,49 +751,40 @@
    "description": "CONSTRUCTION MANAGEMENT AS ADVISOR (CMA)SERVICES FOR 11 DESIGN-BUILD CONSTRUCTION PROJECTS IMPACTING BORDER PATROL STATIONS IN ARIZONA, CALIFORNIA, NEW MEXICO, "
   },
   {
-   "award_id": "36C10B25F0196",
-   "recipient": "V3GATE, LLC",
-   "ticker": null,
-   "amount": 118004189.28,
-   "agency": "Department of Veterans Affairs",
-   "start": "2025-09-11",
-   "description": "ENDPOINTS 2.0 - PERSONAL COMPUTERS (PC) (I.E. LAPTOPS AND DESKTOPS), DOCKING STATIONS, KEYBOARDS AND MICE, INCIDENTAL SOFTWARE, SERVICES FOR PROJECT/ACCOUNT MAN"
-  },
-  {
-   "award_id": "47QFWA18P0009",
-   "recipient": "KORD TECHNOLOGIES, LLC",
-   "ticker": null,
-   "amount": 114564129.2,
-   "agency": "General Services Administration",
-   "start": "2018-07-13",
-   "description": "IGF::OT::IGF  120TH MFTB TRAINING SUPPORT SERVICES. POP ONE BASE YEAR AND FOUR OPTION YEARS"
-  },
-  {
-   "award_id": "80GSFC22CA049",
-   "recipient": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-   "ticker": "SAIC",
-   "amount": 111441707.1,
-   "agency": "National Aeronautics and Space Administration",
-   "start": "2022-10-01",
-   "description": "SYSTEMS AND SOFTWARE ASSURANCE SERVICES 2 (SAS2) THE PRINCIPLE PURPOSE OF THIS CONTRACT IS TO ACQUIRE SYSTEMS AND SOFTWARE ASSURANCE SERVICES, INCLUDING IV&V AN"
-  },
-  {
-   "award_id": "80NM0018F0585",
+   "award_id": "80NM0018F0560",
    "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
    "ticker": null,
-   "amount": 110605519.82,
+   "amount": 119094064.54,
    "agency": "National Aeronautics and Space Administration",
    "start": "2018-10-01",
-   "description": "RESEARCH AND ANALYSIS (R&A), EARTH SCIENCE, CLIMATE VARIABILITY AND CHANGE"
+   "description": "PLANETARY SCIENCE PROGRAM SUPPORT 40-15961"
   },
   {
-   "award_id": "47QFWA21F0008",
-   "recipient": "BOOZ ALLEN HAMILTON INC",
-   "ticker": "BAH",
-   "amount": 109688502.88,
-   "agency": "General Services Administration",
-   "start": "2021-02-22",
-   "description": "KC135 TANKER SUPPORT SYSTEMS PROGRAM OFFICE, WRIGHT PATTERSON AFB, DAYTON OHIO"
+   "award_id": "PBGC01CT160020",
+   "recipient": "PACIFIC INVESTMENT MANAGEMENT COMPANY LLC",
+   "ticker": null,
+   "amount": 111784478.26,
+   "agency": "Pension Benefit Guaranty Corporation",
+   "start": "2016-04-01",
+   "description": "IGF::CT::IGF PORTFOLIO MANAGEMENT SERVICES"
+  },
+  {
+   "award_id": "80HQTR21F0045",
+   "recipient": "AGILE DECISION SCIENCES, LLC",
+   "ticker": null,
+   "amount": 111143418.87,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2021-02-01",
+   "description": "SCIENCE MISSION DIRECTORATE (SMD) SOLICITATION PEER REVIEW PROGRAM PORTFOLIO SUPPORT"
+  },
+  {
+   "award_id": "91990025C0008",
+   "recipient": "WESTAT, INC.",
+   "ticker": null,
+   "amount": 110498864.0,
+   "agency": "Department of Education",
+   "start": "2024-12-06",
+   "description": "THIS AWARD IS FOR NATIONAL ASSESSMENT OF EDUCATIONAL PROGRESS DATA COLLECTION."
   },
   {
    "award_id": "140P2026C0017",
@@ -526,33 +796,6 @@
    "description": "YELL 310402 GRANT WASTEWATER TREATMENT PLANT AND COLLECTIONS AND CANYON COLLECTIONS"
   },
   {
-   "award_id": "49100420F0014",
-   "recipient": "BY LIGHT PROFESSIONAL IT SERVICES LLC",
-   "ticker": null,
-   "amount": 107070624.55,
-   "agency": "National Science Foundation",
-   "start": "2020-01-01",
-   "description": "IT INFRASTRUCTURE SUPPORT (ITIS)"
-  },
-  {
-   "award_id": "75P00124F37001",
-   "recipient": "DELOITTE & TOUCHE LLP",
-   "ticker": null,
-   "amount": 106309597.91,
-   "agency": "Department of Health and Human Services",
-   "start": "2024-01-01",
-   "description": "HHS HSPD-12 SIS BPA TASK ORDER 1 OPERATIONS & MAINTENANCE"
-  },
-  {
-   "award_id": "80HQTR21CA005",
-   "recipient": "OAK RIDGE ASSOCIATED UNIVERSITIES, INCORPORATED",
-   "ticker": null,
-   "amount": 103842214.03,
-   "agency": "National Aeronautics and Space Administration",
-   "start": "2022-01-30",
-   "description": "PROGRAM MANAGEMENT OF THE NASA POSTDOCTORAL PROGRAM 2"
-  },
-  {
    "award_id": "70FA3021F00000470",
    "recipient": "AT&T ENTERPRISES, LLC",
    "ticker": null,
@@ -562,381 +805,156 @@
    "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE VOICE AND DATA (V&D) SERVICES FOR FEMA.  THIS IS A FIRM FIXED PRICE TASK ORDER"
   },
   {
-   "award_id": "47QFWA24C0005",
-   "recipient": "KBR WYLE SERVICES, LLC",
+   "award_id": "DTFA0102D03006CALL0006",
+   "recipient": "HARRIS CORPORATION",
    "ticker": null,
-   "amount": 98389725.67,
-   "agency": "General Services Administration",
-   "start": "2024-01-13",
-   "description": "166TH AVIATION BRIGADE TRAINING SUPPORT FOREIGN MILITARY SALES TRAINING SUPPORT SERVICES MAINTENANCE/LOGISTICS"
+   "amount": 102723507.32,
+   "agency": "Department of Transportation",
+   "start": "2008-06-13",
+   "description": "SUMMARIZED LEGACY LINES FROM ACQUIRE"
   },
   {
-   "award_id": "75N99022F00026",
-   "recipient": "POTOMAC ELECTRIC POWER CO",
+   "award_id": "70Z04726FPCNI0006",
+   "recipient": "BRASFIELD & GORRIE LLC",
    "ticker": null,
-   "amount": 98050113.92,
-   "agency": "Department of Health and Human Services",
-   "start": "2022-01-27",
-   "description": "PEPCO CAMPUS & NON CAMPUS CONSOLIDATED BILLING METERS 1 & 2 CONTRACT# 75N99022F00026"
+   "amount": 102293582.0,
+   "agency": "Department of Homeland Security",
+   "start": "2026-04-20",
+   "description": "DESIGN-BUILD UTILITY INFRASTRUCTURE, ROADS & CLINIC AT UNITED STATES COAST GUARD (USCG) BASE CHARLESTON CHARLESTON, SC"
+  },
+  {
+   "award_id": "47PF0021C0003",
+   "recipient": "WHITING-TURNER CONTRACTING COMPANY, THE",
+   "ticker": null,
+   "amount": 99623024.17,
+   "agency": "General Services Administration",
+   "start": "2020-10-26",
+   "description": "CONTRACTOR TO PROVIDE BRIDGING DESIGN BUILD SERVICES FOR THE ASHLEY U.S. COURTHOUSE MODERNIZATION AND NEW ANNEX PROJECT IN TOLEDO, OHIO."
+  },
+  {
+   "award_id": "1605JE24C0010",
+   "recipient": "MANAGEMENT & TRAINING CORPORATION",
+   "ticker": null,
+   "amount": 98058759.55,
+   "agency": "Department of Labor",
+   "start": "2024-01-31",
+   "description": "EARLE CLEMENTS /AWARD/NEW CONTRACT"
+  },
+  {
+   "award_id": "1605JE21C0013",
+   "recipient": "ODLE MANAGEMENT GROUP, L.L.C.",
+   "ticker": null,
+   "amount": 97713955.79,
+   "agency": "Department of Labor",
+   "start": "2021-06-01",
+   "description": "PITTSBURGH JCC"
   },
   {
    "award_id": "29FTC121F0002",
    "recipient": "LEIDOS, INC.",
    "ticker": "LDOS",
-   "amount": 95724888.01,
+   "amount": 97039376.01,
    "agency": "Federal Trade Commission",
-   "start": "2020-11-30",
+   "start": "2020-12-01",
    "description": "SENTINEL NETWORK SERVICES"
   },
   {
-   "award_id": "47PB5227C0001",
-   "recipient": "CHRISTMAN COMPANY, THE",
+   "award_id": "75N91020F00025",
+   "recipient": "LEIDOS BIOMEDICAL RESEARCH INC",
    "ticker": null,
-   "amount": 89806545.0,
+   "amount": 96831436.0,
+   "agency": "Department of Health and Human Services",
+   "start": "2020-09-28",
+   "description": "DCR IS REQUESTING THE SERVICES OF LEIDOS BIOMEDICAL RESEARCH, INC. TO INITIATE MANAGEMENT, OVERSIGHT, EXECUTION, CLOSEOUT AND PUBLICATION OF FINDINGS OF A PROSP"
+  },
+  {
+   "award_id": "47QFMA23F0019",
+   "recipient": "PERATON TECHNOLOGY SERVICES INC.",
+   "ticker": null,
+   "amount": 96416280.59,
    "agency": "General Services Administration",
-   "start": "2026-12-03",
-   "description": "CONSTRUCTION SERVICES FOR THE ARMED FORCES RETIREMENT HOME SHERIDAN HALL BUILDING RENOVATION LOCATED AT 3700 NORTH CAPITOL STREET NW, WASHINGTON, DISTRICT OF CO"
+   "start": "2023-08-01",
+   "description": "CYBERSPACE OPERATIONS SUPPORT SERVICES COSS"
   },
   {
-   "award_id": "15F06720F0001843",
-   "recipient": "CELERITY GOVERNMENT SOLUTIONS LLC",
+   "award_id": "70SBUR21F00000194",
+   "recipient": "OCTO METRIC LLC",
    "ticker": null,
-   "amount": 80825740.34,
-   "agency": "Department of Justice",
-   "start": "2020-09-30",
-   "description": "ADMINISTRATIVE ANALYSIS SUPPORT"
-  },
-  {
-   "award_id": "EDIES13C0056",
-   "recipient": "RESEARCH TRIANGLE INSTITUTE",
-   "ticker": null,
-   "amount": 80235524.93,
-   "agency": "Department of Education",
-   "start": "2013-09-30",
-   "description": "IGF::OT::IGF THE IPEDS CONTRACT IS THE DEPARTMENTS CORE POSTSECONDARY EDUCATION DATA COLLECTION PROGRAM.  THE IPEDS IS COMPRISED OF INSTITUTION-LEVEL DATA USED "
-  },
-  {
-   "award_id": "70FA3125F00000984",
-   "recipient": "MANHATTAN ASSOCIATES, INC.",
-   "ticker": "MANH",
-   "amount": 78282456.31,
+   "amount": 96267326.09,
    "agency": "Department of Homeland Security",
-   "start": "2024-10-01",
-   "description": "ISSUE TASK ORDER AGAINST FOR LOGISTICS SUPPLY CHAIN MANAGEMENT SYSTEM CLOUD (LSCMS-C)"
+   "start": "2021-09-24",
+   "description": "PROFESSIONAL IT AGILE SERVICES FOR PREDICTIVE LAKE ANALYTICS NEXTGEN EXCHANGE SERVICES (PLANXS)."
   },
   {
-   "award_id": "47QSWC25F0022",
-   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "award_id": "140D0422F0528",
+   "recipient": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
    "ticker": null,
-   "amount": 77628524.52,
-   "agency": "General Services Administration",
-   "start": "2024-11-28",
-   "description": "BPA CALL ORDER ESAP 1A 1B INSTALLATION KITS"
-  },
-  {
-   "award_id": "80NSSC24CA188",
-   "recipient": "ADVANCED SPACE LLC",
-   "ticker": null,
-   "amount": 76985659.0,
-   "agency": "National Aeronautics and Space Administration",
-   "start": "2024-09-12",
-   "description": "PHASE III - CAPSTONE EXTENDED MISSION"
-  },
-  {
-   "award_id": "70RSAT23FR0000022",
-   "recipient": "NOBLIS, INC.",
-   "ticker": null,
-   "amount": 76434546.27,
-   "agency": "Department of Homeland Security",
-   "start": "2023-04-01",
-   "description": "SETA SUPPORT SERVICES FOR S&T MCS"
-  },
-  {
-   "award_id": "1605JW22C0008",
-   "recipient": "EDUCATION & TRAINING RESOURCES LLC",
-   "ticker": null,
-   "amount": 74623305.8,
-   "agency": "Department of Labor",
-   "start": "2022-06-01",
-   "description": "EXCELSIOR SPRINGS JOB CORPS CENTER WITH OA/CTS"
-  },
-  {
-   "award_id": "70FA3024F00000100",
-   "recipient": "WIDEPOINT INTEGRATED SOLUTIONS CORP",
-   "ticker": null,
-   "amount": 67089603.19,
-   "agency": "Department of Homeland Security",
-   "start": "2023-10-11",
-   "description": "THIS TASK ORDER 70FA3024F000000100 REPLACED TASK ORDER 70FA3024F0000001."
-  },
-  {
-   "award_id": "89243325CFE000098",
-   "recipient": "WASEYABEK FEDERAL SERVICES, L.L.C.",
-   "ticker": null,
-   "amount": 65544938.0,
-   "agency": "Department of Energy",
-   "start": "2025-05-23",
-   "description": "SITE OPERATIONS SUPPORT SERVICES 5 (SOS5) FOR THE NATIONAL ENERGY TECHNOLOGY LABORATORY  SBA REQUIREMENT NUMBER UN1702402831I"
-  },
-  {
-   "award_id": "36C77026F0008",
-   "recipient": "FEDERAL EXPRESS CORPORATION",
-   "ticker": null,
-   "amount": 64754989.06,
-   "agency": "Department of Veterans Affairs",
-   "start": "2025-10-01",
-   "description": "FED EX NGDS SHIPPING"
-  },
-  {
-   "award_id": "91003126F0019",
-   "recipient": "CENTRAL RESEARCH INC",
-   "ticker": null,
-   "amount": 62358927.18,
-   "agency": "Department of Education",
-   "start": "2026-04-01",
-   "description": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT."
-  },
-  {
-   "award_id": "70B01C26F00000594",
-   "recipient": "AECOM TECHNICAL SERVICES, INC.",
-   "ticker": null,
-   "amount": 61971411.97,
-   "agency": "Department of Homeland Security",
-   "start": "2026-08-07",
-   "description": "CONSTRUCTION MANAGEMENT AS ADVISOR (CMA)SERVICES FOR 15 DESIGN-BUILD CONSTRUCTION PROJECTS IMPACTING BORDER PATROL CHECKPOINTS IN ARIZONA, CALIFORNIA, NEW MEXIC"
-  },
-  {
-   "award_id": "IND15PD00353",
-   "recipient": "AMERESCO INC",
-   "ticker": "AMRC",
-   "amount": 61369131.69,
+   "amount": 96168374.86,
    "agency": "Department of the Interior",
-   "start": "2015-03-20",
-   "description": "IGF::OT::IGF UPGRADE AND RETROFIT MAIN INTERIOR BUILDING TO PROVIDE ENERGY SAVINGS AND WORK TOWARD BEING A NET ZERO BUILDING."
+   "start": "2022-07-07",
+   "description": "IHS SOFTWARE ENGINEERING SUPPORT SERVICES"
   },
   {
-   "award_id": "75FCMC24F0189",
-   "recipient": "COFORMA LLC",
+   "award_id": "75FCMC23C0013",
+   "recipient": "CGS ADMINISTRATORS, LLC",
    "ticker": null,
-   "amount": 60363368.15,
+   "amount": 93921107.0,
    "agency": "Department of Health and Human Services",
-   "start": "2024-09-06",
-   "description": "MDP CONTRACT"
-  },
-  {
-   "award_id": "DEAD5208NA28790",
-   "recipient": "SES-TECH GLOBAL SOLUTIONS",
-   "ticker": null,
-   "amount": 59663398.23,
-   "agency": "Department of Energy",
-   "start": "2008-08-22",
-   "description": "KAZAKHSTAN FOR NA-25"
-  },
-  {
-   "award_id": "47QFPA22F0006",
-   "recipient": "LINQUEST CORPORATION",
-   "ticker": null,
-   "amount": 57448298.19,
-   "agency": "General Services Administration",
-   "start": "2021-12-27",
-   "description": "SPECIAL PROGRAMS (SP) SPECIAL PROGRAMS DIRECTORATE TECHNICAL, ADVISORY, RESEARCH & DEVELOPMENT SUPPORT TASK (STAR DST)"
-  },
-  {
-   "award_id": "15F06722F0001132",
-   "recipient": "GUIDEHOUSE INC.",
-   "ticker": null,
-   "amount": 56136966.84,
-   "agency": "Department of Justice",
-   "start": "2022-09-01",
-   "description": "FACILITIES PROFESSIONAL SERVICES SUPPORT FOR RFSS"
-  },
-  {
-   "award_id": "1605JW21C0015",
-   "recipient": "SERRATO CORPORATION",
-   "ticker": null,
-   "amount": 54652541.1,
-   "agency": "Department of Labor",
-   "start": "2021-04-16",
-   "description": "FLINT HILLS JOB CORPS CENTER WITH OA/CTS"
-  },
-  {
-   "award_id": "697DCK26F00057",
-   "recipient": "RUSS BASSETT CORP",
-   "ticker": null,
-   "amount": 53818679.98,
-   "agency": "Department of Transportation",
-   "start": "2025-12-11",
-   "description": "BASE TASK FOR ALL ENROUTE CONSOLE SOLUTION SYSTEM DESIGNER/FABRICATOR SERVICES WITH INITIAL PROJECT FOR TRANSFORMER SLATWALL CONVERSION CONCEPT PER QUOTATION# A"
-  },
-  {
-   "award_id": "1333BJ25C00280001",
-   "recipient": "PERATON INC.",
-   "ticker": null,
-   "amount": 52500789.49,
-   "agency": "Department of Commerce",
-   "start": "2024-12-07",
-   "description": "STORAGE INFRASTRUCTURE MANAGED SERVICES (SIMS)"
-  },
-  {
-   "award_id": "2099AC26F00075",
-   "recipient": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-   "ticker": "SAIC",
-   "amount": 52071153.49,
-   "agency": "Department of the Treasury",
-   "start": "2026-09-30",
-   "description": "TCLOUD TASK ORDER 07: THE INTERNAL REVENUE SERVICE (IRS) INTENDS TO ISSUE A TASK ORDER FOR THE EXERCISE OF AN OPTION PERIOD UNDER SINGLE-AWARD BLANKET PURCHASE "
-  },
-  {
-   "award_id": "693KA922F00134",
-   "recipient": "CSSI, LLC",
-   "ticker": null,
-   "amount": 50746309.48,
-   "agency": "Department of Transportation",
-   "start": "2022-06-22",
-   "description": "EFAST PA 22-004-CS SAFETY SERVICES SUPPORT (S3)"
-  },
-  {
-   "award_id": "75FCMC22C0008",
-   "recipient": "PERFORMANT RECOVERY, INC.",
-   "ticker": null,
-   "amount": 50500487.0,
-   "agency": "Department of Health and Human Services",
-   "start": "2022-03-24",
-   "description": "RECOVERY AUDIT CONTRACTOR REGION 2"
-  },
-  {
-   "award_id": "70RTAC24FC0000022",
-   "recipient": "DIGNARI, LLC",
-   "ticker": null,
-   "amount": 49032698.18,
-   "agency": "Department of Homeland Security",
-   "start": "2024-07-01",
-   "description": "IDENTITY SERVICES BRANCH (ISB) IDENTITY, CREDENTIAL, AND ACCESS MANAGEMENT (ICAM) PROFESSIONAL SERVICES"
-  },
-  {
-   "award_id": "NNM07AB07C",
-   "recipient": "SMITHSONIAN INSTITUTION",
-   "ticker": null,
-   "amount": 47729836.26,
-   "agency": "National Aeronautics and Space Administration",
-   "start": "2006-12-01",
-   "description": "SOLAR B X RAY TELESCOPE PHASE E"
-  },
-  {
-   "award_id": "89233125FNA400697",
-   "recipient": "THE AEROSPACE CORPORATION",
-   "ticker": null,
-   "amount": 47522736.47,
-   "agency": "Department of Energy",
-   "start": "2025-06-01",
-   "description": "SYSTEM ENGINEERING AND INTEGRATION (SE&I) SUPPORT AND INDEPENDENT TECHNICAL AND PROGRAMMATIC ANALYSIS FOR THE OFFICES OF DEFENSE NUCLEAR NONPROLIFERATION AND DE"
-  },
-  {
-   "award_id": "70B01C26F00000597",
-   "recipient": "JACOBS ENGINEERING GROUP INC.",
-   "ticker": null,
-   "amount": 44953139.81,
-   "agency": "Department of Homeland Security",
-   "start": "2026-08-07",
-   "description": "CONSTRUCTION MANAGEMENT AS ADVISOR(CMA)SERVICES FOR 10 DESIGN-BUILD CONSTRUCTION PROJECTS IMPACTING FACILITIES IN ARIZONA, CALIFORNIA, FLORIDA, NEW YORK, TEXAS,"
-  },
-  {
-   "award_id": "75FCMC25FJ011",
-   "recipient": "COMAGINE HEALTH",
-   "ticker": null,
-   "amount": 44589393.0,
-   "agency": "Department of Health and Human Services",
-   "start": "2025-01-06",
-   "description": "C.1 STATEMENT OF WORK  INDEPENDENTLY AND NOT AS AN AGENT OF THE GOVERNMENT, THE CONTRACTOR SHALL FURNISH ALL THE NECESSARY PERSONNEL, MATERIALS, SERVICES, EQUIP"
-  },
-  {
-   "award_id": "89303019FET000003",
-   "recipient": "BOOZ ALLEN HAMILTON INC",
-   "ticker": "BAH",
-   "amount": 44495065.78,
-   "agency": "Department of Energy",
-   "start": "2019-09-27",
-   "description": "THIS CALL PROVIDES INCREMENTAL FUNDING FOR NON-IT CYSOC SUPPORT"
-  },
-  {
-   "award_id": "50310226F0023",
-   "recipient": "LEIDOS, INC.",
-   "ticker": "LDOS",
-   "amount": 44440750.09,
-   "agency": "Securities and Exchange Commission",
-   "start": "2026-04-04",
-   "description": "ENTERPRISE INFRASTRUCTURE INCLUDING CUSTOMER SUPPORT, ENDPOINT MANAGEMENT, AND NETWORK AND INFRASTRUCTURE OPERATIONS."
-  },
-  {
-   "award_id": "1605JW23C0008",
-   "recipient": "CHUGACH TRAINING AND EDUCATIONAL SOLUTIONS, LLC",
-   "ticker": null,
-   "amount": 44215040.15,
-   "agency": "Department of Labor",
-   "start": "2023-09-28",
-   "description": "CLEVELAND JCC WITH OA/CTS"
-  },
-  {
-   "award_id": "91003125F0041",
-   "recipient": "CENTRAL RESEARCH INC",
-   "ticker": null,
-   "amount": 43151012.95,
-   "agency": "Department of Education",
-   "start": "2025-10-01",
-   "description": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT."
-  },
-  {
-   "award_id": "19AQMM21C0185",
-   "recipient": "CLEARSHARK LLC",
-   "ticker": null,
-   "amount": 41948822.9,
-   "agency": "Department of State",
-   "start": "2021-09-30",
-   "description": "ENTERPRISE VULNERABILITY SCANNING SOLUTION"
-  },
-  {
-   "award_id": "15M40026FA3500006",
-   "recipient": "GEO SECURE SERVICES, LLC",
-   "ticker": null,
-   "amount": 41376659.58,
-   "agency": "Department of Justice",
-   "start": "2025-11-01",
-   "description": "DETENTION SERVICES CONTRACT FOR GOVERNMENT OWNED CONTRACTOR OPERATED FACILITY IN EL CENTRO, CA. PROVIDE FUNDING AS INDICATED FOR THE SPECIFIED PERIOD OF PERFORM"
+   "start": "2023-04-01",
+   "description": "JB DME MAC SERVICES"
   }
  ],
  "public_company_awards": [
   {
-   "award_id": "47QFCA22F0047",
-   "recipient": "BOOZ ALLEN HAMILTON INC",
-   "ticker": "BAH",
-   "amount": 1305451407.53,
-   "agency": "General Services Administration",
-   "start": "2022-09-06",
-   "description": "TASK ORDER AWARD"
+   "award_id": "NNM07AB03C",
+   "recipient": "THE BOEING COMPANY",
+   "ticker": "BA",
+   "amount": 10518178993.0,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2007-09-01",
+   "description": "PROVIDE DEVELOPMENTAL HARDWARE AND TEST ARTICLES, AND MANUFACTURE AND ASSEMBLE ARES I UPPER STAGES. THE UPPER STAGE (US) ELEMENT IS AN INTEGRAL PART OF THE ARES"
   },
   {
-   "award_id": "36C10B21N10150057",
-   "recipient": "BOOZ ALLEN HAMILTON INC",
-   "ticker": "BAH",
-   "amount": 757010092.85,
-   "agency": "Department of Veterans Affairs",
-   "start": "2021-09-30",
-   "description": "THE CONTRACTOR SHALL PROVIDE SHIPPABLE PRODUCTS, OPERATIONS SUPPORT, AND SECURITY COMPLIANCE FOR THE HEALTH SERVICES PORTFOLIO."
+   "award_id": "80MSFC20C0052",
+   "recipient": "THE BOEING COMPANY",
+   "ticker": "BA",
+   "amount": 3012749081.0,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2019-10-16",
+   "description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)"
   },
   {
-   "award_id": "15A00020FAQA00189",
+   "award_id": "89243318CFE000003",
    "recipient": "LEIDOS, INC.",
    "ticker": "LDOS",
-   "amount": 640145188.57,
-   "agency": "Department of Justice",
-   "start": "2020-05-01",
-   "description": "ESA V MANAGED SERVICES (ATF AND FCS)"
+   "amount": 1084317072.0,
+   "agency": "Department of Energy",
+   "start": "2018-12-31",
+   "description": "RESEARCH SUPPORT SERVICES (RSS)"
+  },
+  {
+   "award_id": "47QFCA25F0009",
+   "recipient": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "ticker": "SAIC",
+   "amount": 750636711.91,
+   "agency": "General Services Administration",
+   "start": "2025-03-13",
+   "description": "SYSTEM SOFTWARE LIFECYCLE ENGINEERING SSLE"
+  },
+  {
+   "award_id": "DTFA0101CA0065CALL0001",
+   "recipient": "LEIDOS, INC.",
+   "ticker": "LDOS",
+   "amount": 687884600.02,
+   "agency": "Department of Transportation",
+   "start": "2001-06-18",
+   "description": "ADVANCED TECHNOLOGIES AND OCEANIC PROCEDURES (ATOP)"
   },
   {
    "award_id": "DTFAWA16C00021",
    "recipient": "LEIDOS, INC.",
    "ticker": "LDOS",
-   "amount": 595814120.33,
+   "amount": 599690566.42,
    "agency": "Department of Transportation",
    "start": "2016-06-28",
    "description": "TERMINAL FLIGHT DATA MANAGER IGF::OT::IGF"
@@ -951,103 +969,76 @@
    "description": "DESIGN BUILD AND DELIVER 3 GEOXO SPACECRAFT"
   },
   {
-   "award_id": "47QFCA25F0033",
-   "recipient": "BOOZ ALLEN HAMILTON INC",
-   "ticker": "BAH",
-   "amount": 348615523.0,
-   "agency": "General Services Administration",
-   "start": "2025-09-12",
-   "description": "AFRL SHADOW RAPTOR"
+   "award_id": "1305M224C0039",
+   "recipient": "LOCKHEED MARTIN CORPORATION",
+   "ticker": "LMT",
+   "amount": 501819468.0,
+   "agency": "Department of Commerce",
+   "start": "2024-09-30",
+   "description": "NOAA/OMAO_PRODUCTION OF UP TO FOUR (4) FULLY MODIFIED C130J AIRCRAFT"
   },
   {
    "award_id": "NNG07HW20C",
    "recipient": "LOCKHEED MARTIN CORPORATION",
    "ticker": "LMT",
-   "amount": 325901215.0,
+   "amount": 326088215.0,
    "agency": "National Aeronautics and Space Administration",
    "start": "2007-09-24",
    "description": "TAS::80 0114::TAS SOLAR ULTRAVIOLET IMAGER (SUVI) INSTRUMENT.  THIS CONTRACT IS FOR THE DESIGN, ANALYZE, DEVELOP, FABRICATE, INTEGRATE, TEST, EVALUATE AND SUPPO"
   },
   {
-   "award_id": "47QMCB25C0001",
-   "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
-   "ticker": "IBM",
-   "amount": 153035411.57,
-   "agency": "General Services Administration",
-   "start": "2024-11-26",
-   "description": "E-GOV TRAVEL SERVICE, NEXT GENERATION (ETSNEXT) TRAVEL AND EXPENSE (T&E) TECHNOLOGY MANAGED SERVICE"
-  },
-  {
-   "award_id": "80GSFC22CA049",
-   "recipient": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-   "ticker": "SAIC",
-   "amount": 111441707.1,
-   "agency": "National Aeronautics and Space Administration",
-   "start": "2022-10-01",
-   "description": "SYSTEMS AND SOFTWARE ASSURANCE SERVICES 2 (SAS2) THE PRINCIPLE PURPOSE OF THIS CONTRACT IS TO ACQUIRE SYSTEMS AND SOFTWARE ASSURANCE SERVICES, INCLUDING IV&V AN"
-  },
-  {
-   "award_id": "47QFWA21F0008",
+   "award_id": "47QFCA26F0018",
    "recipient": "BOOZ ALLEN HAMILTON INC",
    "ticker": "BAH",
-   "amount": 109688502.88,
+   "amount": 255715269.0,
    "agency": "General Services Administration",
-   "start": "2021-02-22",
-   "description": "KC135 TANKER SUPPORT SYSTEMS PROGRAM OFFICE, WRIGHT PATTERSON AFB, DAYTON OHIO"
+   "start": "2026-06-15",
+   "description": "THE PURPOSE OF THIS CONTRACT ACTION IS TO AWARD AND INCREMENTALLY FUND THE ENTERPRISE MACHINE LEARNING ANALYTICS AND PERSISTENT SERVICES 3 (EMAPS 3) TASK ORDER."
+  },
+  {
+   "award_id": "80GSFC21C0011",
+   "recipient": "LOCKHEED MARTIN CORPORATION",
+   "ticker": "LMT",
+   "amount": 230845548.28,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2021-04-26",
+   "description": "MULTI-SLIT SOLAR EXPLORER (MUSE) MISSION PHASE A"
+  },
+  {
+   "award_id": "47QDCB22F0006",
+   "recipient": "BOOZ ALLEN HAMILTON INC",
+   "ticker": "BAH",
+   "amount": 185098941.49,
+   "agency": "General Services Administration",
+   "start": "2022-04-01",
+   "description": "FAS CLOUD SERVICES SUPPORT"
+  },
+  {
+   "award_id": "36C10B25F0043",
+   "recipient": "BOOZ ALLEN HAMILTON INC",
+   "ticker": "BAH",
+   "amount": 145099145.25,
+   "agency": "Department of Veterans Affairs",
+   "start": "2025-01-23",
+   "description": "TRANSFORMATION SUPPORT SERVICES 2.0 - BASE PERIOD FFP AND ONE MONTH T&M"
+  },
+  {
+   "award_id": "12314424F0350",
+   "recipient": "MICROSOFT CORPORATION",
+   "ticker": "MSFT",
+   "amount": 120708916.22,
+   "agency": "Department of Agriculture",
+   "start": "2024-07-17",
+   "description": "MICROSOFT AZURE STRATUS HSTXXX0000002144 93A34F"
   },
   {
    "award_id": "29FTC121F0002",
    "recipient": "LEIDOS, INC.",
    "ticker": "LDOS",
-   "amount": 95724888.01,
+   "amount": 97039376.01,
    "agency": "Federal Trade Commission",
-   "start": "2020-11-30",
+   "start": "2020-12-01",
    "description": "SENTINEL NETWORK SERVICES"
-  },
-  {
-   "award_id": "70FA3125F00000984",
-   "recipient": "MANHATTAN ASSOCIATES, INC.",
-   "ticker": "MANH",
-   "amount": 78282456.31,
-   "agency": "Department of Homeland Security",
-   "start": "2024-10-01",
-   "description": "ISSUE TASK ORDER AGAINST FOR LOGISTICS SUPPLY CHAIN MANAGEMENT SYSTEM CLOUD (LSCMS-C)"
-  },
-  {
-   "award_id": "IND15PD00353",
-   "recipient": "AMERESCO INC",
-   "ticker": "AMRC",
-   "amount": 61369131.69,
-   "agency": "Department of the Interior",
-   "start": "2015-03-20",
-   "description": "IGF::OT::IGF UPGRADE AND RETROFIT MAIN INTERIOR BUILDING TO PROVIDE ENERGY SAVINGS AND WORK TOWARD BEING A NET ZERO BUILDING."
-  },
-  {
-   "award_id": "2099AC26F00075",
-   "recipient": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-   "ticker": "SAIC",
-   "amount": 52071153.49,
-   "agency": "Department of the Treasury",
-   "start": "2026-09-30",
-   "description": "TCLOUD TASK ORDER 07: THE INTERNAL REVENUE SERVICE (IRS) INTENDS TO ISSUE A TASK ORDER FOR THE EXERCISE OF AN OPTION PERIOD UNDER SINGLE-AWARD BLANKET PURCHASE "
-  },
-  {
-   "award_id": "89303019FET000003",
-   "recipient": "BOOZ ALLEN HAMILTON INC",
-   "ticker": "BAH",
-   "amount": 44495065.78,
-   "agency": "Department of Energy",
-   "start": "2019-09-27",
-   "description": "THIS CALL PROVIDES INCREMENTAL FUNDING FOR NON-IT CYSOC SUPPORT"
-  },
-  {
-   "award_id": "50310226F0023",
-   "recipient": "LEIDOS, INC.",
-   "ticker": "LDOS",
-   "amount": 44440750.09,
-   "agency": "Securities and Exchange Commission",
-   "start": "2026-04-04",
-   "description": "ENTERPRISE INFRASTRUCTURE INCLUDING CUSTOMER SUPPORT, ENDPOINT MANAGEMENT, AND NETWORK AND INFRASTRUCTURE OPERATIONS."
   }
  ]
 }
