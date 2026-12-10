@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 60,
+ "runs": 61,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -2377,6 +2377,12 @@
      "signal": "2026-12-10",
      "event": "2026-12-08",
      "note": "WELCH M SCOTT (Director) bought $278,000"
+    },
+    {
+     "sym": "ECX",
+     "signal": "2026-12-10",
+     "event": "2026-12-09",
+     "note": "Shen Ziyu (Chief Executive Officer) bought $413,959"
     }
    ],
    "closed": [],
@@ -2659,7 +2665,8 @@
     "AVTR": "2026-12-10",
     "DEI": "2026-12-10",
     "CVM": "2026-12-10",
-    "LKFN": "2026-12-10"
+    "LKFN": "2026-12-10",
+    "ECX": "2026-12-10"
    },
    "events": [
     {
@@ -6988,7 +6995,7 @@
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -4.51,
+   "drawdown_pct": -4.59,
    "paused": false
   },
   "spy_benchmark": {
@@ -10371,7 +10378,7 @@
    "paused": false
   }
  },
- "updated": "2026-12-10T09:57:29+00:00",
+ "updated": "2026-12-10T11:17:21+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
@@ -11908,6 +11915,10 @@
   "HTLM": {
    "sic": "57",
    "name": "Retail-Furniture Stores"
+  },
+  "ECX": {
+   "sic": "73",
+   "name": "Services-Computer Integrated Systems Design"
   }
  }
 }
