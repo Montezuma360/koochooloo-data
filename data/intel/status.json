@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:36:42Z",
+ "updated": "2026-12-10T14:37:40Z",
  "market_open": true,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
@@ -13,10 +13,10 @@
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-10T14:36:42Z",
+   "last_try": "2026-12-10T14:37:40Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-10T14:36:42Z",
-   "seconds": 0.4,
+   "last_ok": "2026-12-10T14:37:40Z",
+   "seconds": 0.3,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
@@ -41,10 +41,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-10T14:36:42Z",
+   "last_try": "2026-12-10T14:37:40Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-10T14:36:42Z",
-   "seconds": 2.0,
+   "last_ok": "2026-12-10T14:37:40Z",
+   "seconds": 2.1,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -69,17 +69,17 @@
    "every_minutes": 15
   },
   "news": {
-   "last_try": "2026-12-10T14:36:42Z",
+   "last_try": "2026-12-10T14:37:40Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-12-10T14:36:42Z",
-   "seconds": 3.9,
+   "last_ok": "2026-12-10T14:37:40Z",
+   "seconds": 4.4,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-10T14:36:42Z",
+   "last_try": "2026-12-10T14:37:40Z",
    "result": "0 new filings (0 with a red flag)",
-   "last_ok": "2026-12-10T14:36:42Z",
-   "seconds": 12.4,
+   "last_ok": "2026-12-10T14:37:40Z",
+   "seconds": 3.6,
    "every_minutes": 1
   },
   "options": {
@@ -126,9 +126,9 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-10T14:36:42Z",
-   "result": "BTC 48172.01, ETH 1469.35, SOL 60.2 from 3 exchanges",
-   "last_ok": "2026-12-10T14:36:42Z",
+   "last_try": "2026-12-10T14:37:40Z",
+   "result": "BTC 48123.9, ETH 1470.53, SOL 60.23 from 3 exchanges",
+   "last_ok": "2026-12-10T14:37:40Z",
    "seconds": 0.8,
    "every_minutes": 1
   }
