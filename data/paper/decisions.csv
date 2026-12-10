@@ -770,3 +770,15 @@ date,strategy,symbol,decision,rsi,reason
 2026-12-08,research_setup_trend,ABTC,NO_TRADE,45.2,"trend brake: the S&P 500 (728) is below its 200-day average (732), so no new entries"
 2026-12-08,research_setup_trend,BHR,NO_TRADE,64.4,"trend brake: the S&P 500 (728) is below its 200-day average (732), so no new entries"
 2026-12-09,insider_big_250k,SFUNY,NO_TRADE,84.6,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-10,insider_cluster3,REI,NO_TRADE,35.8,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-10,insider_cluster3,BWFG,NO_TRADE,46.0,all 50 slots are full
+2026-12-10,insider_cluster3,TMC,NO_TRADE,49.4,all 50 slots are full
+2026-12-10,insider_big_250k,BHVN,NO_TRADE,50.1,all 50 slots are full
+2026-12-10,insider_big_250k,CUBI,NO_TRADE,30.9,all 50 slots are full
+2026-12-10,insider_big_250k,FRME,NO_TRADE,25.2,all 50 slots are full
+2026-12-10,insider_big_250k,AMPX,NO_TRADE,46.7,all 50 slots are full
+2026-12-10,terminal_top_signals,BWFG,TRADE,46.0,"score 15: 5 insiders bought $275,475 in 30 days (last 2026-12-04). Bought $1,932 (2.0% of the portfolio, the 2% cap) at the 2026-12-09 open, 67.67; RSI 46 is neutral"
+2026-12-10,terminal_top_signals,TMC,TRADE,49.4,"score 13: 3 insiders bought $953,875 in 30 days (last 2026-12-04); Director Mallon Liam M bought $115,475 on 2026-12-04. Bought $1,933 (2.0% of the portfolio, the 2% cap) at the 2026-12-09 open, 2.26; RSI 49 is neutral"
+2026-12-10,terminal_top_signals,REI,NO_TRADE,35.8,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-10,terminal_top_signals,NTRP,NO_TRADE,36.7,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-10,insider_cluster2_smallcap,BWFG,NO_TRADE,46.0,already 4 positions in the same industry (State Commercial Banks)
