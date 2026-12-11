@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 62,
+ "runs": 63,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -732,6 +732,18 @@
      "signal": "2026-12-11",
      "event": "2026-12-10",
      "note": "3 insiders bought within 30 days"
+    },
+    {
+     "sym": "PESI",
+     "signal": "2026-12-11",
+     "event": "2026-12-10",
+     "note": "3 insiders bought within 30 days"
+    },
+    {
+     "sym": "OSTX",
+     "signal": "2026-12-11",
+     "event": "2026-12-10",
+     "note": "3 insiders bought within 30 days"
     }
    ],
    "closed": [],
@@ -905,7 +917,9 @@
     "ELWT": "2026-12-10",
     "CTRN": "2026-12-10",
     "TRBG": "2026-12-11",
-    "CLF": "2026-12-11"
+    "CLF": "2026-12-11",
+    "PESI": "2026-12-11",
+    "OSTX": "2026-12-11"
    },
    "events": [
     {
@@ -7948,6 +7962,12 @@
      "signal": "2026-12-11",
      "event": "2026-12-10",
      "note": "3 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "OSTX",
+     "signal": "2026-12-11",
+     "event": "2026-12-10",
+     "note": "3 insiders each bought $25k+ within 30 days"
     }
    ],
    "closed": [],
@@ -8181,7 +8201,8 @@
     "BKV": "2026-12-11",
     "TRBG": "2026-12-11",
     "WY": "2026-12-11",
-    "CLF": "2026-12-11"
+    "CLF": "2026-12-11",
+    "OSTX": "2026-12-11"
    },
    "events": [
     {
@@ -10536,7 +10557,7 @@
    "paused": false
   }
  },
- "updated": "2026-12-11T11:09:15+00:00",
+ "updated": "2026-12-11T12:02:11+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
@@ -12117,6 +12138,14 @@
   "UTI": {
    "sic": "82",
    "name": "Services-Educational Services"
+  },
+  "OSTX": {
+   "sic": "28",
+   "name": "Pharmaceutical Preparations"
+  },
+  "PESI": {
+   "sic": "49",
+   "name": "Hazardous Waste Management"
   }
  }
 }
