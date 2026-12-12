@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-12T05:05:43Z",
+  "updated": "2026-12-12T05:10:45Z",
   "ok": {
     "quotes": 55,
-    "intraday_5m": 5432,
+    "intraday_5m": 5435,
     "gainers": 100,
-    "losers": 100,
-    "most_active": 100
+    "losers": 100
   },
-  "failed": {},
+  "failed": {
+    "most_active": "HTTPError: HTTP Error 500: "
+  },
   "slow_last": "2026-12-12T05:01:26Z"
 }
