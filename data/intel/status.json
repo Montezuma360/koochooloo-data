@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-12T07:20:50Z",
+ "updated": "2026-12-12T07:25:42Z",
  "market_open": false,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
  },
  "sources": {
   "crypto": {
-   "last_try": "2026-12-12T07:11:00Z",
+   "last_try": "2026-12-12T07:25:42Z",
    "result": "100 coins, 15 trending, 3 exchanges",
-   "last_ok": "2026-12-12T07:11:00Z",
-   "seconds": 1.0,
+   "last_ok": "2026-12-12T07:25:42Z",
+   "seconds": 1.1,
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-12T07:20:50Z",
+   "last_try": "2026-12-12T07:25:42Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-12T07:20:50Z",
+   "last_ok": "2026-12-12T07:25:42Z",
    "seconds": 0.2,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
-   "last_try": "2026-12-12T06:25:45Z",
+   "last_try": "2026-12-12T07:25:42Z",
    "result": "7 (Extreme Fear)",
-   "last_ok": "2026-12-12T06:25:45Z",
-   "seconds": 0.3,
+   "last_ok": "2026-12-12T07:25:42Z",
+   "seconds": 0.2,
    "every_minutes": 60
   },
   "onchain": {
-   "last_try": "2026-12-12T07:20:50Z",
-   "result": "block 979778, 1 sat/vB",
-   "last_ok": "2026-12-12T07:20:50Z",
-   "seconds": 2.0,
+   "last_try": "2026-12-12T07:25:42Z",
+   "result": "block 979779, 1 sat/vB",
+   "last_ok": "2026-12-12T07:25:42Z",
+   "seconds": 1.6,
    "every_minutes": 5
   },
   "onchain_daily": {
@@ -41,10 +41,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-12T07:20:50Z",
+   "last_try": "2026-12-12T07:25:42Z",
    "result": "31 quotes",
-   "last_ok": "2026-12-12T07:20:50Z",
-   "seconds": 1.5,
+   "last_ok": "2026-12-12T07:25:42Z",
+   "seconds": 1.6,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -69,17 +69,17 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-12T07:20:50Z",
-   "result": "2 new headlines from 15 feeds",
-   "last_ok": "2026-12-12T07:20:50Z",
-   "seconds": 2.1,
+   "last_try": "2026-12-12T07:25:42Z",
+   "result": "0 new headlines from 15 feeds",
+   "last_ok": "2026-12-12T07:25:42Z",
+   "seconds": 2.9,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-12T07:20:50Z",
+   "last_try": "2026-12-12T07:25:42Z",
    "result": "0 new filings (0 with a red flag)",
-   "last_ok": "2026-12-12T07:20:50Z",
-   "seconds": 8.6,
+   "last_ok": "2026-12-12T07:25:42Z",
+   "seconds": 13.9,
    "every_minutes": 2
   },
   "options": {
@@ -98,9 +98,9 @@
    "every_minutes": 60
   },
   "stocktwits": {
-   "last_try": "2026-12-12T07:11:00Z",
+   "last_try": "2026-12-12T07:25:42Z",
    "result": "30 trending",
-   "last_ok": "2026-12-12T07:11:00Z",
+   "last_ok": "2026-12-12T07:25:42Z",
    "seconds": 0.1,
    "every_minutes": 15
   },
@@ -119,17 +119,17 @@
    "every_minutes": 360
   },
   "crypto_sectors": {
-   "last_try": "2026-12-12T06:25:45Z",
-   "result": "382 sectors; best Prediction Markets +14.5%, worst Superstate Ecosystem -5.1%",
-   "last_ok": "2026-12-12T06:25:45Z",
+   "last_try": "2026-12-12T07:25:42Z",
+   "result": "382 sectors; best Prediction Markets +12.9%, worst Superstate Ecosystem -5.1%",
+   "last_ok": "2026-12-12T07:25:42Z",
    "seconds": 0.1,
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-12T07:20:50Z",
-   "result": "BTC 47658.6, ETH 1463.7, SOL 58.06 from 3 exchanges",
-   "last_ok": "2026-12-12T07:20:50Z",
-   "seconds": 0.9,
+   "last_try": "2026-12-12T07:25:42Z",
+   "result": "BTC 47576.17, ETH 1461.66, SOL 57.92 from 3 exchanges",
+   "last_ok": "2026-12-12T07:25:42Z",
+   "seconds": 0.8,
    "every_minutes": 1
   }
  }
