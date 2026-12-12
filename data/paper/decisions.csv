@@ -792,3 +792,26 @@ date,strategy,symbol,decision,rsi,reason
 2026-12-11,terminal_top_signals,XBP,NO_TRADE,53.4,penny stock or too thinly traded (under $1 or under $1M a day)
 2026-12-11,terminal_top_signals,URSB,NO_TRADE,55.1,penny stock or too thinly traded (under $1 or under $1M a day)
 2026-12-11,insider_cluster2_smallcap,AUGO,NO_TRADE,54.3,not a smaller company (trades $53M a day)
+2026-12-12,insider_cluster3,ELWT,NO_TRADE,31.9,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-12,insider_cluster3,CTRN,NO_TRADE,35.7,all 50 slots are full
+2026-12-12,insider_big_250k,BULL,NO_TRADE,34.0,all 50 slots are full
+2026-12-12,insider_big_250k,AVTR,NO_TRADE,31.8,all 50 slots are full
+2026-12-12,insider_big_250k,DEI,NO_TRADE,50.0,all 50 slots are full
+2026-12-12,insider_big_250k,CVM,NO_TRADE,43.0,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-12,insider_big_250k,LKFN,NO_TRADE,25.3,all 50 slots are full
+2026-12-12,insider_big_250k,ECX,NO_TRADE,59.4,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-12,congress_cluster3,SPGI,TRADE,50.3,"3 members bought within 60 days. Bought $1,997 (2.0% of the portfolio, the 2% cap) at the 2026-12-11 open, 458.74; RSI 50 is neutral"
+2026-12-12,terminal_top_signals,CTRN,TRADE,35.7,"score 17: 5 insiders bought $371,523 in 30 days (last 2026-12-07); Director Faw Benjamin Taylor bought $185,000 on 2026-12-04. Bought $1,893 (2.0% of the portfolio, the 2% cap) at the 2026-12-11 open, 35.52; RSI 36 is neutral"
+2026-12-12,terminal_top_signals,BULL,TRADE,34.0,"score 14: 4 insiders bought $960,476 in 30 days (last 2026-12-09); Chief Executive Officer Wang Anquan bought $777,500 on 2026-12-09. Bought $1,894 (2.0% of the portfolio, the 2% cap) at the 2026-12-11 open, 3.78; RSI 34 is neutral"
+2026-12-12,terminal_top_signals,AVTR,TRADE,31.8,"score 12: 2 insiders bought $2,964,094 in 30 days (last 2026-12-09); Director MEHRA SANJEEV K bought $1,367,424 on 2026-12-09. Bought $1,893 (2.0% of the portfolio, the 2% cap) at the 2026-12-11 open, 13.47; RSI 32 is neutral"
+2026-12-12,terminal_top_signals,DEI,TRADE,50.0,"score 10: 2 insiders bought $1,999,470 in 30 days (last 2026-12-08); Chairman and CEO Kaplan Jordan L bought $999,735 on 2026-12-08. Bought $1,893 (2.0% of the portfolio, the 2% cap) at the 2026-12-11 open, 9.55; RSI 50 is neutral"
+2026-12-12,terminal_top_signals,QTRX,TRADE,45.9,"score 10: 2 insiders bought $815,399 in 30 days (last 2026-12-08); Director Flynn Karen bought $155,927 on 2026-12-08. Bought $1,893 (2.0% of the portfolio, the 2% cap) at the 2026-12-11 open, 2.39; RSI 46 is neutral"
+2026-12-12,terminal_top_signals,HTLM,NO_TRADE,47.4,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-12,terminal_top_signals,PNNT,TRADE,44.6,"score 10: Chairman PENN ARTHUR H bought $145,460 on 2026-12-08; Chairman PENN ARTHUR H bought $172,506 on 2026-12-07. Bought $1,890 (2.0% of the portfolio, the 2% cap) at the 2026-12-11 open, 2.89; RSI 45 is neutral"
+2026-12-12,insider_cluster2_smallcap,AVTR,NO_TRADE,31.8,not a smaller company (trades $121M a day)
+2026-12-12,insider_cluster2_smallcap,QTRX,NO_TRADE,45.9,already 4 positions in the same industry (Laboratory Analytical Instruments)
+2026-12-12,insider_cluster2_smallcap,HTLM,NO_TRADE,47.4,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-12,insider_cluster2_smallcap,ETD,TRADE,31.9,"2 insiders each bought $25k+ within 30 days. Bought $1,925 (2.0% of the portfolio, the 2% cap) at the 2026-12-11 open, 14.20; RSI 32 is neutral"
+2026-12-12,insider_cluster2_smallcap,DEI,NO_TRADE,50.0,not a smaller company (trades $24M a day)
+2026-12-12,research_setup,QTRX,NO_TRADE,45.9,already 4 positions in the same industry (Laboratory Analytical Instruments)
+2026-12-12,research_setup_trend,QTRX,NO_TRADE,45.9,"trend brake: the S&P 500 (704) is below its 200-day average (733), so no new entries"
