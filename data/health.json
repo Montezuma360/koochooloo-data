@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:16:03Z",
+ "updated": "2026-12-12T18:22:30Z",
  "healthy": false,
  "problems": [
   "intelligence: 1 part(s) failed"
@@ -9,8 +9,8 @@
  "repo_size_mb": 236.3,
  "feeds": {
   "prices": {
-   "updated": "2026-12-12T18:15:46Z",
-   "age_hours": 0.0,
+   "updated": "2026-12-12T18:21:01Z",
+   "age_hours": 0.02,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
@@ -19,8 +19,8 @@
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2026-12-12T18:15:50Z",
-   "age_hours": 0.0,
+   "updated": "2026-12-12T18:21:05Z",
+   "age_hours": 0.02,
    "stale_after_hours": 31,
    "stale": false,
    "failed_parts": {},
@@ -29,7 +29,7 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2026-12-12T18:16:02Z",
+   "updated": "2026-12-12T18:22:29Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
@@ -40,7 +40,7 @@
   },
   "treasury_rates": {
    "updated": "2026-12-12T17:45:47Z",
-   "age_hours": 0.5,
+   "age_hours": 0.61,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -48,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2026-12-12T12:25:05Z",
-   "age_hours": 5.85,
+   "age_hours": 5.96,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {},
@@ -56,15 +56,15 @@
   },
   "paper_trading": {
    "updated": "2026-12-12T12:19:44+00:00",
-   "age_hours": 5.94,
+   "age_hours": 6.05,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-12T18:15:50Z",
-   "age_hours": 0.0,
+   "updated": "2026-12-12T18:21:06Z",
+   "age_hours": 0.02,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
@@ -78,15 +78,15 @@
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-12T18:14:23Z",
+   "at": "2026-12-12T18:22:18Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 51
+   "runs_in_last_100": 49
   },
   "Live market refresh": {
-   "last": "success",
-   "at": "2026-12-12T18:14:20Z",
+   "last": "cancelled",
+   "at": "2026-12-12T18:22:15Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 48
+   "runs_in_last_100": 49
   }
  }
 }
