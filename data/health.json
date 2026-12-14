@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-14T14:39:54Z",
+ "updated": "2026-12-14T14:41:12Z",
  "healthy": false,
  "problems": [
   "intelligence: 1 part(s) failed"
  ],
- "market_open": false,
+ "market_open": true,
  "warnings": [],
  "repo_size_mb": 102.4,
  "feeds": {
   "prices": {
-   "updated": "2026-12-14T14:39:32Z",
+   "updated": "2026-12-14T14:40:53Z",
    "age_hours": 0.01,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
    "ok": true,
    "target_minutes_when_market_open": 3,
-   "on_target": null
+   "on_target": true
   },
   "sec_insiders": {
-   "updated": "2026-12-14T14:39:37Z",
+   "updated": "2026-12-14T14:40:58Z",
    "age_hours": 0.0,
    "stale_after_hours": 73,
    "stale": false,
    "failed_parts": {},
    "ok": true,
    "target_minutes_when_market_open": 3,
-   "on_target": null
+   "on_target": true
   },
   "signals": {
-   "updated": "2026-12-14T14:39:54Z",
+   "updated": "2026-12-14T14:41:12Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
    "failed_parts": {},
    "ok": true,
    "target_minutes_when_market_open": 3,
-   "on_target": null
+   "on_target": true
   },
   "treasury_rates": {
    "updated": "2026-12-14T14:22:06Z",
-   "age_hours": 0.3,
+   "age_hours": 0.32,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -48,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2026-12-13T05:33:08Z",
-   "age_hours": 33.11,
+   "age_hours": 33.13,
    "stale_after_hours": 102,
    "stale": false,
    "failed_parts": {},
@@ -56,14 +56,14 @@
   },
   "paper_trading": {
    "updated": "2026-12-12T12:19:44+00:00",
-   "age_hours": 50.34,
+   "age_hours": 50.36,
    "stale_after_hours": 102,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-14T14:39:43Z",
+   "updated": "2026-12-14T14:41:03Z",
    "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
@@ -72,21 +72,21 @@
    },
    "ok": false,
    "target_minutes_when_market_open": 3,
-   "on_target": null
+   "on_target": true
   }
  },
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-14T14:38:56Z",
+   "at": "2026-12-14T14:40:06Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 50
   },
   "Live market refresh": {
    "last": "success",
-   "at": "2026-12-14T14:38:52Z",
+   "at": "2026-12-14T14:40:01Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 49
+   "runs_in_last_100": 48
   }
  }
 }
