@@ -1,3060 +1,2752 @@
 {
- "period": "202611a",
+ "period": "202611b",
  "note": "Half-month SEC file of shares sold but not delivered on settlement day. Large, persistent fails can signal heavy shorting or settlement stress.",
  "largest": [
   {
-   "symbol": "QQQ",
-   "name": "INVESCO QQQ TR",
-   "days": 9,
-   "max_qty": 10249076,
-   "max_value": 6631664626
-  },
-  {
    "symbol": "SPY",
    "name": "STATE STREET SPDR S&P 500 ETF",
-   "days": 9,
-   "max_qty": 3475198,
-   "max_value": 2615746783
+   "days": 10,
+   "max_qty": 6285687,
+   "max_value": 4589808647
   },
   {
-   "symbol": "SOXX",
-   "name": "ISHARES SEMICONDUCTOR ETF",
-   "days": 9,
-   "max_qty": 5928846,
-   "max_value": 809465344
+   "symbol": "IWM",
+   "name": "ISHARES RUSSELL 2000 ETF",
+   "days": 10,
+   "max_qty": 2855671,
+   "max_value": 768318283
   },
   {
    "symbol": "SOXL",
    "name": "DIREXION SHS ETF TR DIREXION D",
-   "days": 6,
-   "max_qty": 8207042,
-   "max_value": 537807462
+   "days": 7,
+   "max_qty": 12789345,
+   "max_value": 745874600
   },
   {
-   "symbol": "IVV",
-   "name": "ISHARES CORE S&P 500 ETF",
+   "symbol": "AMZN",
+   "name": "AMAZON COM INC;COM USD0.01",
+   "days": 8,
+   "max_qty": 2499163,
+   "max_value": 644159263
+  },
+  {
+   "symbol": "KRE",
+   "name": "SPDR SER TR STATE STREET SPDR",
+   "days": 8,
+   "max_qty": 9040064,
+   "max_value": 626114833
+  },
+  {
+   "symbol": "SOXX",
+   "name": "ISHARES SEMICONDUCTOR ETF",
+   "days": 8,
+   "max_qty": 3997240,
+   "max_value": 511566775
+  },
+  {
+   "symbol": "IEUR",
+   "name": "ISHARES TR ISHARES CORE MSCI E",
+   "days": 7,
+   "max_qty": 5947123,
+   "max_value": 433664209
+  },
+  {
+   "symbol": "QQQ",
+   "name": "INVESCO QQQ TR",
+   "days": 9,
+   "max_qty": 703629,
+   "max_value": 428123065
+  },
+  {
+   "symbol": "WPM",
+   "name": "WHEATON PRECIOUS METALS CORP C",
+   "days": 7,
+   "max_qty": 3238998,
+   "max_value": 376144838
+  },
+  {
+   "symbol": "PRMB",
+   "name": "PRIMO BRANDS CORP CL A",
    "days": 2,
-   "max_qty": 557268,
-   "max_value": 425240065
-  },
-  {
-   "symbol": "TQQQ",
-   "name": "PROSHARES ULTRAPRO QQQ",
-   "days": 6,
-   "max_qty": 7842025,
-   "max_value": 395787002
-  },
-  {
-   "symbol": "TCAF",
-   "name": "T ROWE PRICE EXCHANGE-TRADED F",
-   "days": 4,
-   "max_qty": 9011855,
-   "max_value": 389492373
-  },
-  {
-   "symbol": "DIA",
-   "name": "STATE STR SPDR DOW JONES INDL",
-   "days": 5,
-   "max_qty": 590867,
-   "max_value": 303865172
-  },
-  {
-   "symbol": "SCHO",
-   "name": "SCHWAB SHORT-TERM US TREASURY",
-   "days": 3,
-   "max_qty": 11917015,
-   "max_value": 285770020
-  },
-  {
-   "symbol": "IDEQ",
-   "name": "LAZARD ACTIVE ETF TR INTL DYNA",
-   "days": 9,
-   "max_qty": 8414050,
-   "max_value": 281618254
-  },
-  {
-   "symbol": "AMD",
-   "name": "ADVANCED MICRO DEVICES",
-   "days": 6,
-   "max_qty": 470865,
-   "max_value": 260341258
-  },
-  {
-   "symbol": "FELC",
-   "name": "FIDELITY COVINGTON TR ENHANCED",
-   "days": 7,
-   "max_qty": 5585093,
-   "max_value": 238762726
-  },
-  {
-   "symbol": "NEE",
-   "name": "NEXTERA ENERGY INC COM",
-   "days": 6,
-   "max_qty": 2682210,
-   "max_value": 230643238
-  },
-  {
-   "symbol": "EWT",
-   "name": "ISHARES INC MSCI TAIWAN ETF",
-   "days": 8,
-   "max_qty": 2189620,
-   "max_value": 219378028
-  },
-  {
-   "symbol": "XLP",
-   "name": "STATE STREET CONSUMER STAPLES",
-   "days": 8,
-   "max_qty": 2327918,
-   "max_value": 209698853
-  },
-  {
-   "symbol": "VGSH",
-   "name": "VANGUARD",
-   "days": 6,
-   "max_qty": 3264053,
-   "max_value": 188858107
-  },
-  {
-   "symbol": "CRWV",
-   "name": "COREWEAVE INC COM CL A",
-   "days": 5,
-   "max_qty": 3207360,
-   "max_value": 181536576
-  },
-  {
-   "symbol": "AME",
-   "name": "AMETEK INC NEW",
-   "days": 9,
-   "max_qty": 698823,
-   "max_value": 168500202
-  },
-  {
-   "symbol": "MIR",
-   "name": "MIRION TECHNOLOGIES INC CL A (",
-   "days": 5,
-   "max_qty": 9341000,
-   "max_value": 165335700
-  },
-  {
-   "symbol": "EMB",
-   "name": "ISHARES TR",
-   "days": 8,
-   "max_qty": 1755859,
-   "max_value": 160380161
-  },
-  {
-   "symbol": "IXUS",
-   "name": "ISHARES TR",
-   "days": 4,
-   "max_qty": 1649801,
-   "max_value": 154998804
-  },
-  {
-   "symbol": "PLTR",
-   "name": "PALANTIR TECHNOLOGIES INC CL A",
-   "days": 7,
-   "max_qty": 886880,
-   "max_value": 152898112
-  },
-  {
-   "symbol": "BKLN",
-   "name": "INVESCO ETF TR II SR LN ETF",
-   "days": 7,
-   "max_qty": 7457467,
-   "max_value": 151983177
+   "max_qty": 16323284,
+   "max_value": 374782601
   },
   {
    "symbol": "SPCX",
    "name": "SPACE EXPL TECHNOLOGIES CORP C",
+   "days": 7,
+   "max_qty": 2516950,
+   "max_value": 348421388
+  },
+  {
+   "symbol": "TAFM",
+   "name": "AB ACTIVE ETFS INC TAX-AWARE I",
+   "days": 10,
+   "max_qty": 13854180,
+   "max_value": 339704494
+  },
+  {
+   "symbol": "XOM",
+   "name": "EXXONMOBIL HLDGS CORPORATION",
    "days": 8,
-   "max_qty": 1116481,
-   "max_value": 149909904
+   "max_qty": 1761669,
+   "max_value": 278484636
+  },
+  {
+   "symbol": "IQEI",
+   "name": "INVESCO ACTIVELY MANAGED ETF T",
+   "days": 9,
+   "max_qty": 10677110,
+   "max_value": 260735026
+  },
+  {
+   "symbol": "ABNB",
+   "name": "AIRBNB INC CLASS A",
+   "days": 9,
+   "max_qty": 1356666,
+   "max_value": 252597643
+  },
+  {
+   "symbol": "SLF",
+   "name": "SUN LIFE FINANCIAL INC",
+   "days": 4,
+   "max_qty": 3406331,
+   "max_value": 240044146
+  },
+  {
+   "symbol": "BBLX",
+   "name": "BONDBLOXX ETF TR CORE PLUS ETF",
+   "days": 3,
+   "max_qty": 5975017,
+   "max_value": 237686176
+  },
+  {
+   "symbol": "XLP",
+   "name": "STATE STREET CONSUMER STAPLES",
+   "days": 9,
+   "max_qty": 2620644,
+   "max_value": 235491070
+  },
+  {
+   "symbol": "GIEQ",
+   "name": "GOLDMAN SACHS ETF TR DATA ENHA",
+   "days": 6,
+   "max_qty": 5671658,
+   "max_value": 222272277
+  },
+  {
+   "symbol": "TBLL",
+   "name": "INVESCO ETF TR II INVESCO SHOR",
+   "days": 5,
+   "max_qty": 1965964,
+   "max_value": 207448521
+  },
+  {
+   "symbol": "BAI",
+   "name": "BLACKROCK ETF TR FUTURE A I &",
+   "days": 5,
+   "max_qty": 5944720,
+   "max_value": 207351834
+  },
+  {
+   "symbol": "ANT",
+   "name": "ANTHROPIC PBC CL A COM",
+   "days": 5,
+   "max_qty": 2492711,
+   "max_value": 204177958
+  },
+  {
+   "symbol": "CNEQ",
+   "name": "ALGER ETF TR CONCENTRATED EQUI",
+   "days": 2,
+   "max_qty": 6155799,
+   "max_value": 196000640
   },
   {
    "symbol": "HYG",
    "name": "ISHARES TR",
    "days": 6,
-   "max_qty": 1939167,
-   "max_value": 149277076
+   "max_qty": 2226051,
+   "max_value": 169914473
   },
   {
-   "symbol": "XTEN",
-   "name": "BONDBLOXX ETF TR BLOOMBERG 10",
-   "days": 3,
-   "max_qty": 3413158,
-   "max_value": 146868189
+   "symbol": "META",
+   "name": "META PLATFORMS, INC. CLASS A C",
+   "days": 8,
+   "max_qty": 293278,
+   "max_value": 164482034
+  },
+  {
+   "symbol": "EFA",
+   "name": "ISHARES TR MSCI EAFE ETF",
+   "days": 8,
+   "max_qty": 1650532,
+   "max_value": 163699764
+  },
+  {
+   "symbol": "SNDK",
+   "name": "SANDISK CORP COM",
+   "days": 6,
+   "max_qty": 1553426,
+   "max_value": 161231122
+  },
+  {
+   "symbol": "TSLA",
+   "name": "TESLA INC COM STK (TX)",
+   "days": 9,
+   "max_qty": 373998,
+   "max_value": 145941500
   },
   {
    "symbol": "VTEB",
    "name": "VANGUARD MUN BD FDS TAX-EXEMPT",
-   "days": 8,
-   "max_qty": 2962152,
-   "max_value": 145708257
+   "days": 9,
+   "max_qty": 2973296,
+   "max_value": 145453640
   },
   {
-   "symbol": "REGN",
-   "name": "REGENERON PHARMACEUTICALS INC",
-   "days": 4,
-   "max_qty": 154491,
-   "max_value": 143350654
-  },
-  {
-   "symbol": "AGIX",
-   "name": "KRANESHARES TRUST KRANESHARES",
-   "days": 3,
-   "max_qty": 3641224,
-   "max_value": 139604528
-  },
-  {
-   "symbol": "SPTS",
-   "name": "STATE STREET SPDR PORTFOLIO SH",
-   "days": 7,
-   "max_qty": 4839860,
-   "max_value": 139436367
+   "symbol": "CRCL",
+   "name": "CIRCLE INTERNET GROUP INC CL A",
+   "days": 6,
+   "max_qty": 2718390,
+   "max_value": 141030073
   }
  ],
  "watch": {
+  "AAOI": {
+   "symbol": "AAOI",
+   "name": "APPLIED OPTOELECTRONICS INC CO",
+   "days": 8,
+   "max_qty": 442617,
+   "max_value": 18054347
+  },
   "AAPL": {
    "symbol": "AAPL",
    "name": "APPLE INC;COM NPV",
-   "days": 6,
-   "max_qty": 134357,
-   "max_value": 47680612
+   "days": 9,
+   "max_qty": 27397,
+   "max_value": 9760729
   },
   "ABBV": {
    "symbol": "ABBV",
    "name": "ABBVIE INC COM STK (DE)",
-   "days": 4,
-   "max_qty": 25350,
-   "max_value": 7464308
+   "days": 7,
+   "max_qty": 16183,
+   "max_value": 4738706
   },
   "ABT": {
    "symbol": "ABT",
    "name": "ABBOTT LABS;COM NPV",
-   "days": 7,
-   "max_qty": 93356,
-   "max_value": 10783552
+   "days": 6,
+   "max_qty": 8790,
+   "max_value": 953891
+  },
+  "ABTC": {
+   "symbol": "ABTC",
+   "name": "AMERICAN BITCOIN CORP CL A NEW",
+   "days": 5,
+   "max_qty": 34829,
+   "max_value": 133743
   },
   "ACN": {
    "symbol": "ACN",
    "name": "ACCENTURE PLC CL-A ORDINARY SH",
    "days": 8,
-   "max_qty": 243113,
-   "max_value": 64247473
-  },
-  "ACON": {
-   "symbol": "ACON",
-   "name": "ACLARION INC COM PAR $0.00001",
-   "days": 2,
-   "max_qty": 4346,
-   "max_value": 7214
+   "max_qty": 90084,
+   "max_value": 22565141
   },
   "ADBE": {
    "symbol": "ADBE",
    "name": "ADOBE INC COM (DE)",
    "days": 4,
-   "max_qty": 379901,
-   "max_value": 90264478
-  },
-  "ADI": {
-   "symbol": "ADI",
-   "name": "ANALOG DEVICES INC",
-   "days": 4,
-   "max_qty": 3068,
-   "max_value": 1287916
+   "max_qty": 556,
+   "max_value": 121047
   },
   "ADIG": {
    "symbol": "ADIG",
    "name": "ADI GLOBAL DISTR INC COM",
-   "days": 4,
-   "max_qty": 64698,
-   "max_value": 635334
+   "days": 5,
+   "max_qty": 6962,
+   "max_value": 69550
   },
-  "ADMQ": {
-   "symbol": "ADMQ",
-   "name": "ADM ENDEAVORS INC COM",
+  "ADPT": {
+   "symbol": "ADPT",
+   "name": "ADAPTIVE BIOTECHNOLOGIES CORP",
    "days": 1,
-   "max_qty": 8087,
-   "max_value": 323
+   "max_qty": 325,
+   "max_value": 9116
   },
   "ADTN": {
    "symbol": "ADTN",
    "name": "ADTRAN HLDGS INC COM",
-   "days": 2,
-   "max_qty": 97419,
-   "max_value": 473456
+   "days": 4,
+   "max_qty": 68546,
+   "max_value": 331077
   },
-  "AFCG": {
-   "symbol": "AFCG",
-   "name": "ADVANCED FLOWER CAPITAL INC. C",
-   "days": 2,
-   "max_qty": 1024,
-   "max_value": 3164
-  },
-  "AGL": {
-   "symbol": "AGL",
-   "name": "AGILON HEALTH INC COM",
+  "AFL": {
+   "symbol": "AFL",
+   "name": "AFLAC INC",
    "days": 3,
-   "max_qty": 3709,
-   "max_value": 356917
+   "max_qty": 162621,
+   "max_value": 20765075
+  },
+  "AGMB": {
+   "symbol": "AGMB",
+   "name": "AGOMAB THERAPEUTICS NV",
+   "days": 1,
+   "max_qty": 95434,
+   "max_value": 610778
+  },
+  "AIM": {
+   "symbol": "AIM",
+   "name": "AIM IMMUNOTECH INC COM NEW",
+   "days": 2,
+   "max_qty": 1777,
+   "max_value": 213
   },
   "AKAM": {
    "symbol": "AKAM",
    "name": "AKAMAI TECHNOLOGIES INC",
    "days": 6,
-   "max_qty": 321783,
-   "max_value": 27892150
+   "max_qty": 151170,
+   "max_value": 12866079
   },
-  "ALDX": {
-   "symbol": "ALDX",
-   "name": "ALDEYRA THERAPEUTICS, INC. COM",
-   "days": 9,
-   "max_qty": 3851,
-   "max_value": 2387
+  "AKBA": {
+   "symbol": "AKBA",
+   "name": "AKEBIA THERAPEUTICS INC COM",
+   "days": 10,
+   "max_qty": 215884,
+   "max_value": 97148
+  },
+  "ALLT": {
+   "symbol": "ALLT",
+   "name": "ALLOT LTD ORD SHS",
+   "days": 2,
+   "max_qty": 18813,
+   "max_value": 149563
   },
   "ALNY": {
    "symbol": "ALNY",
    "name": "ALYNLAM PHARMACEUTICALS INC",
-   "days": 4,
-   "max_qty": 5063,
-   "max_value": 799954
+   "days": 1,
+   "max_qty": 7,
+   "max_value": 1139
   },
   "ALT": {
    "symbol": "ALT",
    "name": "ALTIMMUNE INC COM NEW",
-   "days": 2,
-   "max_qty": 881,
-   "max_value": 1780
+   "days": 4,
+   "max_qty": 62605,
+   "max_value": 90777
+  },
+  "AMAL": {
+   "symbol": "AMAL",
+   "name": "AMALGAMATED FINL CORP",
+   "days": 3,
+   "max_qty": 304,
+   "max_value": 15306
   },
   "AMD": {
    "symbol": "AMD",
    "name": "ADVANCED MICRO DEVICES",
-   "days": 6,
-   "max_qty": 470865,
-   "max_value": 260341258
+   "days": 10,
+   "max_qty": 30627,
+   "max_value": 12997793
+  },
+  "AMS": {
+   "symbol": "AMS",
+   "name": "AMERICAN SHARED HOSPITAL",
+   "days": 1,
+   "max_qty": 1,
+   "max_value": 1
   },
   "AMZN": {
    "symbol": "AMZN",
    "name": "AMAZON COM INC;COM USD0.01",
-   "days": 9,
-   "max_qty": 75527,
-   "max_value": 20103022
+   "days": 8,
+   "max_qty": 2499163,
+   "max_value": 644159263
   },
   "AN": {
    "symbol": "AN",
    "name": "AUTONATION INC",
    "days": 3,
-   "max_qty": 4527,
-   "max_value": 830569
+   "max_qty": 323,
+   "max_value": 56680
   },
-  "AOMR": {
-   "symbol": "AOMR",
-   "name": "ANGEL OAK MORTGAGE REIT INC",
-   "days": 5,
-   "max_qty": 34428,
-   "max_value": 212765
+  "ANIP": {
+   "symbol": "ANIP",
+   "name": "ANI PHARMACEUTICALS INC",
+   "days": 1,
+   "max_qty": 2053,
+   "max_value": 146666
   },
   "APC": {
    "symbol": "APC",
    "name": "ARKO PETE CORP CL A COM",
-   "days": 2,
-   "max_qty": 2573,
-   "max_value": 39624
+   "days": 1,
+   "max_qty": 163,
+   "max_value": 2140
   },
-  "APD": {
-   "symbol": "APD",
-   "name": "AIR PROD&CHEM INC",
-   "days": 3,
-   "max_qty": 21686,
-   "max_value": 6834993
+  "API": {
+   "symbol": "API",
+   "name": "AGORA INC ADS",
+   "days": 2,
+   "max_qty": 2731,
+   "max_value": 8767
   },
   "APLD": {
    "symbol": "APLD",
    "name": "APPLIED DIGITAL CORP COM NEW",
    "days": 7,
-   "max_qty": 1746522,
-   "max_value": 31280209
+   "max_qty": 771132,
+   "max_value": 9477212
   },
-  "APP": {
-   "symbol": "APP",
-   "name": "APPLOVIN CORP COM CL A (DE)",
-   "days": 6,
-   "max_qty": 29470,
-   "max_value": 11928572
+  "APPF": {
+   "symbol": "APPF",
+   "name": "APPFOLIO INC COM CL A",
+   "days": 3,
+   "max_qty": 7139,
+   "max_value": 1539525
   },
   "ARE": {
    "symbol": "ARE",
    "name": "ALEXANDRIA REAL EST EQ INC",
    "days": 4,
-   "max_qty": 131102,
-   "max_value": 6030692
+   "max_qty": 37438,
+   "max_value": 1629676
   },
   "ARR": {
    "symbol": "ARR",
    "name": "ARMOUR RESIDENTIAL REIT INC CO",
    "days": 6,
-   "max_qty": 285199,
-   "max_value": 3465168
+   "max_qty": 148841,
+   "max_value": 1608971
   },
-  "ASML": {
-   "symbol": "ASML",
-   "name": "ASML HOLDING NV NY REG SHS NEW",
-   "days": 3,
-   "max_qty": 48645,
-   "max_value": 74239080
-  },
-  "ASPE": {
-   "symbol": "ASPE",
-   "name": "ASPEN NEUROSCIENCE INC COM",
-   "days": 4,
-   "max_qty": 55395,
-   "max_value": 824832
+  "ASB": {
+   "symbol": "ASB",
+   "name": "ASSOCIATED BANC CORP",
+   "days": 5,
+   "max_qty": 230463,
+   "max_value": 6697255
   },
   "ATEC": {
    "symbol": "ATEC",
    "name": "ALPHATEC HOLDINGS INC COM NEW",
    "days": 2,
-   "max_qty": 127767,
-   "max_value": 939087
+   "max_qty": 6590,
+   "max_value": 47712
   },
-  "AUGO": {
-   "symbol": "AUGO",
-   "name": "AURA MINERALS INC CAD SHS NEW",
-   "days": 5,
-   "max_qty": 165518,
-   "max_value": 11796468
+  "ATLO": {
+   "symbol": "ATLO",
+   "name": "AMES NATIONAL CORPORATION",
+   "days": 1,
+   "max_qty": 140,
+   "max_value": 4633
+  },
+  "ATRC": {
+   "symbol": "ATRC",
+   "name": "ATRICURE, INC.",
+   "days": 2,
+   "max_qty": 6466,
+   "max_value": 367527
   },
   "AVGO": {
    "symbol": "AVGO",
    "name": "BROADCOM INC COM (DE)",
    "days": 7,
-   "max_qty": 17215,
-   "max_value": 5942962
+   "max_qty": 32038,
+   "max_value": 9752688
   },
-  "AVX": {
-   "symbol": "AVX",
-   "name": "AVAX ONE TECHNOLOGY LTD COM NE",
-   "days": 9,
-   "max_qty": 35590,
-   "max_value": 156240
+  "AVTR": {
+   "symbol": "AVTR",
+   "name": "AVANTOR INC COM",
+   "days": 5,
+   "max_qty": 176359,
+   "max_value": 2633040
   },
   "AXP": {
    "symbol": "AXP",
    "name": "AMERICAN EXPRESS COMPANY",
-   "days": 6,
-   "max_qty": 135447,
-   "max_value": 45048318
+   "days": 5,
+   "max_qty": 341,
+   "max_value": 107892
   },
   "AZTR": {
    "symbol": "AZTR",
    "name": "AZITRA INC COM PAR $0.0001 202",
-   "days": 7,
-   "max_qty": 1155,
-   "max_value": 843
+   "days": 8,
+   "max_qty": 1647,
+   "max_value": 988
   },
   "BA": {
    "symbol": "BA",
    "name": "BOEING CO;COM USD5",
-   "days": 9,
-   "max_qty": 49990,
-   "max_value": 8617276
+   "days": 10,
+   "max_qty": 9835,
+   "max_value": 1578616
   },
-  "BBCI": {
-   "symbol": "BBCI",
-   "name": "BRADBURY CAP INC ORD SHS",
-   "days": 3,
-   "max_qty": 3507,
-   "max_value": 4033
-  },
-  "BBIO": {
-   "symbol": "BBIO",
-   "name": "BRIDGEBIO PHARMA INC COM",
-   "days": 3,
-   "max_qty": 16145,
-   "max_value": 1258180
+  "BBT": {
+   "symbol": "BBT",
+   "name": "BEACON FINANCIAL CORPORATION",
+   "days": 4,
+   "max_qty": 150000,
+   "max_value": 4515000
   },
   "BCML": {
    "symbol": "BCML",
    "name": "BAYCOM CORP COM STK",
-   "days": 2,
-   "max_qty": 155,
-   "max_value": 4780
-  },
-  "BFH": {
-   "symbol": "BFH",
-   "name": "BREAD FINANCIAL HOLDINGS INC.",
-   "days": 2,
-   "max_qty": 21733,
-   "max_value": 2122227
+   "days": 3,
+   "max_qty": 959,
+   "max_value": 29480
   },
   "BG": {
    "symbol": "BG",
    "name": "BUNGE GLOBAL SA SHS (CHE)",
-   "days": 9,
-   "max_qty": 327257,
-   "max_value": 32817332
-  },
-  "BHE": {
-   "symbol": "BHE",
-   "name": "BENCHMARK ELECTRONICS INC",
-   "days": 1,
-   "max_qty": 12467,
-   "max_value": 810106
-  },
-  "BIIB": {
-   "symbol": "BIIB",
-   "name": "BIOGEN INC",
-   "days": 3,
-   "max_qty": 53220,
-   "max_value": 13542361
-  },
-  "BIO": {
-   "symbol": "BIO",
-   "name": "BIO-RAD LABS CL A",
    "days": 5,
-   "max_qty": 66559,
-   "max_value": 24560271
+   "max_qty": 783,
+   "max_value": 79592
   },
-  "BJ": {
-   "symbol": "BJ",
-   "name": "BJS WHSL CLUB HLDGS INC COM",
+  "BHR": {
+   "symbol": "BHR",
+   "name": "BRAEMAR HOTELS & RESORTS INC C",
    "days": 2,
-   "max_qty": 9432,
-   "max_value": 1045820
-  },
-  "BKD": {
-   "symbol": "BKD",
-   "name": "BROOKDALE SENIOR LIVING INC CO",
-   "days": 4,
-   "max_qty": 235848,
-   "max_value": 2174519
+   "max_qty": 10742,
+   "max_value": 15254
   },
   "BKR": {
    "symbol": "BKR",
    "name": "BAKER HUGHES COMPANY",
-   "days": 2,
-   "max_qty": 37476,
-   "max_value": 1731391
+   "days": 3,
+   "max_qty": 282149,
+   "max_value": 13949447
+  },
+  "BKV": {
+   "symbol": "BKV",
+   "name": "BKV CORP COM",
+   "days": 1,
+   "max_qty": 362,
+   "max_value": 6473
+  },
+  "BLBD": {
+   "symbol": "BLBD",
+   "name": "BLUE BIRD CORP COM STK COM (DE",
+   "days": 4,
+   "max_qty": 5501,
+   "max_value": 312567
+  },
+  "BLLN": {
+   "symbol": "BLLN",
+   "name": "BILLIONTOONE INC CL A",
+   "days": 5,
+   "max_qty": 12559,
+   "max_value": 1182430
   },
   "BLMN": {
    "symbol": "BLMN",
    "name": "BLOOMIN BRANDS INC COM STK (DE",
-   "days": 3,
-   "max_qty": 229385,
-   "max_value": 2346609
-  },
-  "BLX": {
-   "symbol": "BLX",
-   "name": "BLADEX, INC. CLASS E COMMON ST",
    "days": 1,
-   "max_qty": 1116,
-   "max_value": 56369
+   "max_qty": 1304,
+   "max_value": 14161
+  },
+  "BMRN": {
+   "symbol": "BMRN",
+   "name": "BIOMARIN PHARMACEUTICAL INC",
+   "days": 5,
+   "max_qty": 32848,
+   "max_value": 1921936
+  },
+  "BNGO": {
+   "symbol": "BNGO",
+   "name": "BIONANO GENOMICS INC COM PAR $",
+   "days": 3,
+   "max_qty": 39,
+   "max_value": 35
   },
   "BOOT": {
    "symbol": "BOOT",
    "name": "BOOT BARN HLDGS INC COM STK (D",
-   "days": 3,
-   "max_qty": 1394,
-   "max_value": 188329
-  },
-  "BORR": {
-   "symbol": "BORR",
-   "name": "BORR DRILLING LTD SHS NEW DEC",
-   "days": 9,
-   "max_qty": 1101709,
-   "max_value": 3679708
-  },
-  "BOTJ": {
-   "symbol": "BOTJ",
-   "name": "BANK OF THE JAMES FINL GROUP I",
-   "days": 2,
-   "max_qty": 135,
-   "max_value": 3344
+   "days": 4,
+   "max_qty": 8565,
+   "max_value": 1154391
   },
   "BPRE": {
    "symbol": "BPRE",
    "name": "BLUEROCK PRIVATE REAL ESTATE F",
-   "days": 2,
-   "max_qty": 26875,
-   "max_value": 323844
+   "days": 4,
+   "max_qty": 18342,
+   "max_value": 223589
   },
   "BSM": {
    "symbol": "BSM",
    "name": "BLACK STONE MINERALS L P COM U",
-   "days": 3,
-   "max_qty": 1288,
-   "max_value": 19178
+   "days": 2,
+   "max_qty": 4989,
+   "max_value": 67252
+  },
+  "BULL": {
+   "symbol": "BULL",
+   "name": "WEBULL CORP ORD SHS (CYM)",
+   "days": 8,
+   "max_qty": 599892,
+   "max_value": 2801496
+  },
+  "BVFL": {
+   "symbol": "BVFL",
+   "name": "BV FINL INC COM NEW",
+   "days": 1,
+   "max_qty": 15,
+   "max_value": 314
+  },
+  "BW": {
+   "symbol": "BW",
+   "name": "BABCOCK & WILCOX ENTERPRISES I",
+   "days": 2,
+   "max_qty": 19370,
+   "max_value": 81160
   },
   "BXMT": {
    "symbol": "BXMT",
    "name": "BLACKSTONE MORTGATE TRUST INC",
-   "days": 6,
-   "max_qty": 462635,
-   "max_value": 5093611
-  },
-  "BZUN": {
-   "symbol": "BZUN",
-   "name": "BAOZUN INC SPONSORED ADR (CYM)",
-   "days": 2,
-   "max_qty": 251,
-   "max_value": 873
+   "days": 8,
+   "max_qty": 139572,
+   "max_value": 1437592
   },
   "C": {
    "symbol": "C",
    "name": "CITIGROUP",
-   "days": 4,
-   "max_qty": 3100,
-   "max_value": 372180
+   "days": 3,
+   "max_qty": 500,
+   "max_value": 57795
   },
   "CACC": {
    "symbol": "CACC",
    "name": "CREDIT ACCEPTANCE CORP (MICH)",
-   "days": 8,
-   "max_qty": 3106,
-   "max_value": 1595801
+   "days": 3,
+   "max_qty": 3943,
+   "max_value": 1932464
   },
   "CAT": {
    "symbol": "CAT",
    "name": "CATERPILLAR INC;COM USD1",
-   "days": 5,
-   "max_qty": 76299,
-   "max_value": 45902241
-  },
-  "CATX": {
-   "symbol": "CATX",
-   "name": "PERSPECTIVE THERAPEUTICS INC C",
-   "days": 1,
-   "max_qty": 1621,
-   "max_value": 1345
+   "days": 6,
+   "max_qty": 21884,
+   "max_value": 11170688
   },
   "CCAP": {
    "symbol": "CCAP",
    "name": "CRESCENT CAP BDC INC COM STK (",
-   "days": 3,
-   "max_qty": 4683,
-   "max_value": 48001
+   "days": 8,
+   "max_qty": 6399,
+   "max_value": 63222
   },
   "CCI": {
    "symbol": "CCI",
    "name": "CROWN CASTLE INC.",
-   "days": 3,
-   "max_qty": 437,
-   "max_value": 38032
+   "days": 1,
+   "max_qty": 2,
+   "max_value": 167
   },
   "CDNS": {
    "symbol": "CDNS",
    "name": "CADENCE DESIGN SYS INC",
    "days": 3,
-   "max_qty": 4908,
-   "max_value": 1528498
+   "max_qty": 1331,
+   "max_value": 404504
   },
-  "CGON": {
-   "symbol": "CGON",
-   "name": "CG ONCOLOGY INC COM",
-   "days": 3,
-   "max_qty": 39502,
-   "max_value": 2868240
+  "CHMG": {
+   "symbol": "CHMG",
+   "name": "CHEMUNG FINL CORP",
+   "days": 1,
+   "max_qty": 132,
+   "max_value": 10572
   },
-  "CHCO": {
-   "symbol": "CHCO",
-   "name": "CITY HOLDINGS CO",
-   "days": 2,
-   "max_qty": 849,
-   "max_value": 120949
+  "CLF": {
+   "symbol": "CLF",
+   "name": "CLEVELAND-CLIFFS INC NEW COM (",
+   "days": 1,
+   "max_qty": 156,
+   "max_value": 1830
   },
-  "CHYM": {
-   "symbol": "CHYM",
-   "name": "CHIME FINL INC CL A",
-   "days": 3,
-   "max_qty": 41009,
-   "max_value": 1356578
-  },
-  "CI": {
-   "symbol": "CI",
-   "name": "THE CIGNA GROUP COM",
-   "days": 3,
-   "max_qty": 1139,
-   "max_value": 337452
-  },
-  "CINF": {
-   "symbol": "CINF",
-   "name": "CINCINNATI FINANCIAL CORP",
-   "days": 4,
-   "max_qty": 25489,
-   "max_value": 4855145
-  },
-  "CLW": {
-   "symbol": "CLW",
-   "name": "CLEARWATER PAPER CORP COM STK",
-   "days": 2,
-   "max_qty": 2000,
-   "max_value": 28100
+  "CMCL": {
+   "symbol": "CMCL",
+   "name": "CALEDONIA MNG CORP PLC SHS NEW",
+   "days": 7,
+   "max_qty": 8622,
+   "max_value": 146919
   },
   "CMCSA": {
    "symbol": "CMCSA",
    "name": "COMCAST CORP CL A (NEW)",
-   "days": 7,
-   "max_qty": 592795,
-   "max_value": 14701316
+   "days": 8,
+   "max_qty": 2917587,
+   "max_value": 72531213
   },
   "CME": {
    "symbol": "CME",
    "name": "CME GROUP, INC",
-   "days": 3,
-   "max_qty": 18426,
-   "max_value": 5820221
+   "days": 5,
+   "max_qty": 12418,
+   "max_value": 3840266
   },
   "CMS": {
    "symbol": "CMS",
    "name": "CMS ENERGY CORP",
+   "days": 5,
+   "max_qty": 131819,
+   "max_value": 9438240
+  },
+  "COFS": {
+   "symbol": "COFS",
+   "name": "CHOICEONE FINANCIAL SVCS INC",
    "days": 4,
-   "max_qty": 307538,
-   "max_value": 21389268
+   "max_qty": 6576,
+   "max_value": 228253
   },
   "COHR": {
    "symbol": "COHR",
    "name": "COHERENT CORP COM",
-   "days": 6,
-   "max_qty": 135973,
-   "max_value": 31887028
-  },
-  "COIN": {
-   "symbol": "COIN",
-   "name": "COINBASE GLOBAL INC COM CL A (",
-   "days": 7,
-   "max_qty": 13908,
-   "max_value": 2107062
-  },
-  "COO": {
-   "symbol": "COO",
-   "name": "COOPER COS INC COM PAR",
-   "days": 2,
-   "max_qty": 4743,
-   "max_value": 294967
-  },
-  "COR": {
-   "symbol": "COR",
-   "name": "CENCORA, INC.",
    "days": 5,
-   "max_qty": 17997,
-   "max_value": 6296790
+   "max_qty": 71033,
+   "max_value": 13939516
   },
   "COST": {
    "symbol": "COST",
    "name": "COSTCO WHOLESALE CORP-NEW",
-   "days": 6,
-   "max_qty": 34584,
-   "max_value": 37613904
+   "days": 5,
+   "max_qty": 21968,
+   "max_value": 24212031
   },
-  "CRBG": {
-   "symbol": "CRBG",
-   "name": "COREBRIDGE FINL INC COM",
+  "CRAI": {
+   "symbol": "CRAI",
+   "name": "CRA INTERNATIONAL, INC",
+   "days": 2,
+   "max_qty": 552,
+   "max_value": 118923
+  },
+  "CREX": {
+   "symbol": "CREX",
+   "name": "CREATIVE REALITIES INC COM PAR",
    "days": 1,
-   "max_qty": 46332,
-   "max_value": 1666562
-  },
-  "CRCL": {
-   "symbol": "CRCL",
-   "name": "CIRCLE INTERNET GROUP INC CL A",
-   "days": 5,
-   "max_qty": 213307,
-   "max_value": 14317166
-  },
-  "CRCT": {
-   "symbol": "CRCT",
-   "name": "CRICUT INC CL A COM",
-   "days": 5,
-   "max_qty": 35107,
-   "max_value": 311750
+   "max_qty": 8,
+   "max_value": 16
   },
   "CRH": {
    "symbol": "CRH",
    "name": "CRH PLC SHS (IRL)",
-   "days": 4,
-   "max_qty": 29568,
-   "max_value": 2803342
+   "days": 5,
+   "max_qty": 4902,
+   "max_value": 443827
   },
   "CRM": {
    "symbol": "CRM",
    "name": "SALESFORCE,INC",
-   "days": 3,
-   "max_qty": 1974,
-   "max_value": 429483
+   "days": 8,
+   "max_qty": 73935,
+   "max_value": 14077224
   },
   "CRMD": {
    "symbol": "CRMD",
    "name": "CORMEDIX INC COM NEW",
-   "days": 3,
-   "max_qty": 283802,
-   "max_value": 1504151
-  },
-  "CRWD": {
-   "symbol": "CRWD",
-   "name": "CROWDSTRIKE HLDGS INC CL A",
-   "days": 7,
-   "max_qty": 39807,
-   "max_value": 8646080
-  },
-  "CSAI": {
-   "symbol": "CSAI",
-   "name": "CLOUDASTRUCTURE INC COM PAR $0",
-   "days": 1,
-   "max_qty": 601,
-   "max_value": 1370
+   "days": 4,
+   "max_qty": 48433,
+   "max_value": 255242
   },
   "CSCO": {
    "symbol": "CSCO",
    "name": "CISCO SYSTEMS;COM USD0.001 (DE",
-   "days": 5,
-   "max_qty": 678031,
-   "max_value": 68318404
+   "days": 7,
+   "max_qty": 73228,
+   "max_value": 7003526
   },
   "CSQR": {
    "symbol": "CSQR",
    "name": "CSQUARE INC COM",
-   "days": 7,
-   "max_qty": 631745,
-   "max_value": 10764935
+   "days": 6,
+   "max_qty": 9358,
+   "max_value": 139528
   },
   "CTGO": {
    "symbol": "CTGO",
    "name": "CONTANGO SILVER & GOLD INC.COM",
-   "days": 6,
-   "max_qty": 49013,
-   "max_value": 707258
+   "days": 5,
+   "max_qty": 250149,
+   "max_value": 2486481
   },
-  "CTRI": {
-   "symbol": "CTRI",
-   "name": "CENTURI HLDGS INC COM",
-   "days": 1,
-   "max_qty": 195,
-   "max_value": 4399
-  },
-  "CTSH": {
-   "symbol": "CTSH",
-   "name": "COGNIZANT TECH SOLUTIONS CORP",
-   "days": 3,
-   "max_qty": 302816,
-   "max_value": 19510435
+  "CTRN": {
+   "symbol": "CTRN",
+   "name": "CITI TRENDS, INC.",
+   "days": 2,
+   "max_qty": 7094,
+   "max_value": 293904
   },
   "CTSO": {
    "symbol": "CTSO",
    "name": "CYTOSORBENTS CORP",
-   "days": 2,
-   "max_qty": 2443,
-   "max_value": 13046
+   "days": 3,
+   "max_qty": 1781,
+   "max_value": 8638
   },
   "CVS": {
    "symbol": "CVS",
    "name": "CVS HEALTH CORPORATION (DE)",
-   "days": 3,
-   "max_qty": 534829,
-   "max_value": 47877892
+   "days": 5,
+   "max_qty": 34567,
+   "max_value": 2966194
   },
   "CVX": {
    "symbol": "CVX",
    "name": "CHEVRON CORPORATION",
-   "days": 3,
-   "max_qty": 22493,
-   "max_value": 4797307
+   "days": 5,
+   "max_qty": 2500,
+   "max_value": 540325
   },
   "CWBC": {
    "symbol": "CWBC",
    "name": "COMMUNITY WEST BANCSHARES COMM",
-   "days": 2,
-   "max_qty": 3647,
-   "max_value": 94384
+   "days": 4,
+   "max_qty": 1004,
+   "max_value": 24598
   },
   "CWGL": {
    "symbol": "CWGL",
    "name": "CRIMSON WINE GROUP LTD. COM",
-   "days": 9,
+   "days": 10,
    "max_qty": 45,
-   "max_value": 179
+   "max_value": 171
+  },
+  "CZR": {
+   "symbol": "CZR",
+   "name": "CAESARS ENTMT INC NEW COM",
+   "days": 3,
+   "max_qty": 68,
+   "max_value": 1994
+  },
+  "DAIC": {
+   "symbol": "DAIC",
+   "name": "CID HOLDCO INC COM NEW",
+   "days": 6,
+   "max_qty": 8664,
+   "max_value": 7364
+  },
+  "DAKT": {
+   "symbol": "DAKT",
+   "name": "DAKTRONICS INC COM (SD)",
+   "days": 2,
+   "max_qty": 2129,
+   "max_value": 38961
   },
   "DCGO": {
    "symbol": "DCGO",
    "name": "DOCGO INC COM",
    "days": 2,
-   "max_qty": 57298,
-   "max_value": 13179
+   "max_qty": 18273,
+   "max_value": 3106
   },
   "DDD": {
    "symbol": "DDD",
    "name": "3 D SYSTEMS CORP NEW",
    "days": 3,
-   "max_qty": 115791,
-   "max_value": 209582
+   "max_qty": 11774,
+   "max_value": 16248
+  },
+  "DEI": {
+   "symbol": "DEI",
+   "name": "DOUGLAS EMMETT, INC. COM",
+   "days": 7,
+   "max_qty": 4905,
+   "max_value": 45469
+  },
+  "DELL": {
+   "symbol": "DELL",
+   "name": "DELL TECHNOLOGIES INC COM CL C",
+   "days": 7,
+   "max_qty": 301607,
+   "max_value": 89595375
+  },
+  "DGICA": {
+   "symbol": "DGICA",
+   "name": "DONEGAL GROUP INC. CL-A",
+   "days": 2,
+   "max_qty": 15,
+   "max_value": 285
   },
   "DIA": {
    "symbol": "DIA",
    "name": "STATE STR SPDR DOW JONES INDL",
-   "days": 5,
-   "max_qty": 590867,
-   "max_value": 303865172
+   "days": 7,
+   "max_qty": 114416,
+   "max_value": 59002043
   },
   "DINO": {
    "symbol": "DINO",
    "name": "HF SINCLAIR CORPORATION COM (D",
-   "days": 4,
-   "max_qty": 16682,
-   "max_value": 1697060
-  },
-  "DIS": {
-   "symbol": "DIS",
-   "name": "WALT DISNEY CO-DISNEY COMMON",
-   "days": 8,
-   "max_qty": 143141,
-   "max_value": 17126821
+   "days": 3,
+   "max_qty": 1410,
+   "max_value": 144074
   },
   "DKNG": {
    "symbol": "DKNG",
    "name": "DRAFTKINGS INC NEW CL A(NV)",
-   "days": 6,
-   "max_qty": 560000,
-   "max_value": 12213600
-  },
-  "DOLE": {
-   "symbol": "DOLE",
-   "name": "DOLE PLC SHS (IRL)",
-   "days": 2,
-   "max_qty": 93,
-   "max_value": 1331
+   "days": 7,
+   "max_qty": 6226,
+   "max_value": 98122
   },
   "DOX": {
    "symbol": "DOX",
    "name": "AMDOCS LTD ORD",
-   "days": 3,
-   "max_qty": 128695,
-   "max_value": 8034429
-  },
-  "DSM": {
-   "symbol": "DSM",
-   "name": "BNY MELLON STRATEGIC MUN BD FD",
    "days": 4,
-   "max_qty": 15776,
-   "max_value": 87399
+   "max_qty": 482,
+   "max_value": 20186
   },
   "DTI": {
    "symbol": "DTI",
    "name": "DRILLING TOOLS INTERNATIONAL C",
    "days": 1,
-   "max_qty": 1144,
-   "max_value": 1842
-  },
-  "DUK": {
-   "symbol": "DUK",
-   "name": "DUKE ENERGY CORPORATION NEW CO",
-   "days": 4,
-   "max_qty": 460871,
-   "max_value": 59037575
-  },
-  "DX": {
-   "symbol": "DX",
-   "name": "DYNEX CAPITAL INC COM PAR $",
-   "days": 8,
-   "max_qty": 505956,
-   "max_value": 5388431
+   "max_qty": 17,
+   "max_value": 30
   },
   "DXYZ": {
    "symbol": "DXYZ",
    "name": "DESTINY TECH 100 INC COM",
-   "days": 2,
-   "max_qty": 13815,
-   "max_value": 358776
+   "days": 4,
+   "max_qty": 2000,
+   "max_value": 49580
   },
   "ECC": {
    "symbol": "ECC",
    "name": "EAGLE POINT CREDIT CO. COM SHS",
    "days": 8,
-   "max_qty": 84244,
-   "max_value": 194604
+   "max_qty": 33051,
+   "max_value": 81364
   },
-  "EDU": {
-   "symbol": "EDU",
-   "name": "NEW ORIENTAL EDUCATION & TECH",
+  "ECF": {
+   "symbol": "ECF",
+   "name": "ELLSWORTH GROWTH & INCOME FD",
    "days": 3,
-   "max_qty": 112,
-   "max_value": 5882
-  },
-  "EFC": {
-   "symbol": "EFC",
-   "name": "ELLINGTON FINL INC COM",
-   "days": 5,
-   "max_qty": 388797,
-   "max_value": 4342862
+   "max_qty": 3337,
+   "max_value": 35973
   },
   "EGBN": {
    "symbol": "EGBN",
    "name": "EAGLE BANCORP INC (MD)",
-   "days": 6,
-   "max_qty": 8127,
-   "max_value": 279406
-  },
-  "EL": {
-   "symbol": "EL",
-   "name": "ESTEE LAUDER CO'S INC CL-A",
    "days": 2,
-   "max_qty": 92,
-   "max_value": 10167
+   "max_qty": 9130,
+   "max_value": 301107
+  },
+  "ELWT": {
+   "symbol": "ELWT",
+   "name": "ELAUWIT CONNECTION INC COM",
+   "days": 4,
+   "max_qty": 661,
+   "max_value": 1996
   },
   "ENPH": {
    "symbol": "ENPH",
    "name": "ENPHASE ENERGY, INC COM STK",
    "days": 4,
-   "max_qty": 159915,
-   "max_value": 4864614
+   "max_qty": 10741,
+   "max_value": 267988
+  },
+  "EONR": {
+   "symbol": "EONR",
+   "name": "EON RESOURCES INC.",
+   "days": 6,
+   "max_qty": 52152,
+   "max_value": 12216
+  },
+  "EPAM": {
+   "symbol": "EPAM",
+   "name": "EPAM SYS INC COM STK (DE)",
+   "days": 3,
+   "max_qty": 133,
+   "max_value": 21477
   },
   "EQBK": {
    "symbol": "EQBK",
    "name": "EQUITY BANCSHARES INC COM",
-   "days": 2,
-   "max_qty": 1010,
-   "max_value": 49692
-  },
-  "EQH": {
-   "symbol": "EQH",
-   "name": "EQUITABLE HLDGS INC COM (DE)",
    "days": 4,
-   "max_qty": 7670,
-   "max_value": 430440
+   "max_qty": 8174,
+   "max_value": 381481
   },
   "EQPT": {
    "symbol": "EQPT",
    "name": "EQUIPMENTSHARECOM INC CL A",
-   "days": 4,
-   "max_qty": 1035364,
-   "max_value": 16555470
+   "days": 5,
+   "max_qty": 17505,
+   "max_value": 261175
   },
-  "ET": {
-   "symbol": "ET",
-   "name": "ENERGY TRANSFER LP",
-   "days": 4,
-   "max_qty": 162885,
-   "max_value": 3125763
+  "ETD": {
+   "symbol": "ETD",
+   "name": "ETHAN ALLEN INTERIORS INC",
+   "days": 6,
+   "max_qty": 16384,
+   "max_value": 245596
   },
   "ETN": {
    "symbol": "ETN",
    "name": "EATON CORP PLC (IRL)",
-   "days": 5,
-   "max_qty": 18227,
-   "max_value": 7139516
+   "days": 6,
+   "max_qty": 43651,
+   "max_value": 13872724
   },
-  "ETRA": {
-   "symbol": "ETRA",
-   "name": "ELECTRA THERAPEUTICS INC COM",
-   "days": 7,
-   "max_qty": 43553,
-   "max_value": 320115
+  "EVLV": {
+   "symbol": "EVLV",
+   "name": "EVOLV TECHNOLOGIES HLDGS INC C",
+   "days": 1,
+   "max_qty": 1579,
+   "max_value": 6853
   },
-  "FBIO": {
-   "symbol": "FBIO",
-   "name": "FORTRESS BIOTECH INC COM NEW",
-   "days": 5,
-   "max_qty": 2932,
-   "max_value": 5893
+  "EXTR": {
+   "symbol": "EXTR",
+   "name": "EXTREME NETWORKS INC",
+   "days": 3,
+   "max_qty": 1494,
+   "max_value": 39964
   },
   "FBRT": {
    "symbol": "FBRT",
    "name": "FRANKLIN BSP RLTY TR INC COM (",
-   "days": 3,
-   "max_qty": 58429,
-   "max_value": 368103
+   "days": 5,
+   "max_qty": 78235,
+   "max_value": 485839
   },
   "FF": {
    "symbol": "FF",
    "name": "FUTUREFUEL CORP COM STK",
-   "days": 2,
-   "max_qty": 1415,
-   "max_value": 7641
+   "days": 1,
+   "max_qty": 4369,
+   "max_value": 12670
   },
   "FFIN": {
    "symbol": "FFIN",
    "name": "FIRST FINL BANKSHARES INC",
-   "days": 3,
-   "max_qty": 25514,
-   "max_value": 774095
+   "days": 4,
+   "max_qty": 4302,
+   "max_value": 125317
   },
   "FIS": {
    "symbol": "FIS",
    "name": "FIDELITY NATIONAL INFORMATION",
-   "days": 7,
-   "max_qty": 15748,
-   "max_value": 462834
+   "days": 6,
+   "max_qty": 1600,
+   "max_value": 42768
   },
   "FISN": {
    "symbol": "FISN",
    "name": "DEEP FISSION INC COM",
-   "days": 9,
-   "max_qty": 271604,
-   "max_value": 768639
+   "days": 8,
+   "max_qty": 73998,
+   "max_value": 200535
   },
   "FIVN": {
    "symbol": "FIVN",
    "name": "FIVE9 INC",
-   "days": 2,
-   "max_qty": 223578,
-   "max_value": 6275834
+   "days": 4,
+   "max_qty": 214199,
+   "max_value": 5050812
+  },
+  "FIX": {
+   "symbol": "FIX",
+   "name": "COMFORT SYSTEMS USA INC",
+   "days": 4,
+   "max_qty": 528,
+   "max_value": 580283
   },
   "FLNA": {
    "symbol": "FLNA",
    "name": "FILANA THERAPEUTICS, INC. COMM",
-   "days": 3,
-   "max_qty": 47784,
-   "max_value": 21503
+   "days": 5,
+   "max_qty": 24735,
+   "max_value": 20035
   },
   "FLOC": {
    "symbol": "FLOC",
    "name": "FLOWCO HLDGS INC CL A COM",
-   "days": 3,
-   "max_qty": 8429,
-   "max_value": 169086
+   "days": 1,
+   "max_qty": 45,
+   "max_value": 935
   },
-  "FLYW": {
-   "symbol": "FLYW",
-   "name": "FLYWIRE CORP COM VTG (DE)",
-   "days": 3,
-   "max_qty": 124276,
-   "max_value": 2765141
-  },
-  "FMBM": {
-   "symbol": "FMBM",
-   "name": "F & M BANK CORP",
-   "days": 2,
-   "max_qty": 40,
-   "max_value": 1822
+  "FPF": {
+   "symbol": "FPF",
+   "name": "FIRST TR INTER DURATION PFD &",
+   "days": 6,
+   "max_qty": 490,
+   "max_value": 7634
   },
   "FPS": {
    "symbol": "FPS",
    "name": "FORGENT PWR SOLUTIONS INC CL A",
-   "days": 2,
-   "max_qty": 287025,
-   "max_value": 7052204
+   "days": 3,
+   "max_qty": 57913,
+   "max_value": 1078919
+  },
+  "FRME": {
+   "symbol": "FRME",
+   "name": "FIRST MERCHANTS CORP",
+   "days": 1,
+   "max_qty": 564,
+   "max_value": 23068
   },
   "FRPH": {
    "symbol": "FRPH",
    "name": "FRP HOLDINGS INC COM STK",
-   "days": 6,
-   "max_qty": 5844,
-   "max_value": 110452
-  },
-  "FSS": {
-   "symbol": "FSS",
-   "name": "FEDERAL SIGNAL CORP",
-   "days": 2,
-   "max_qty": 52617,
-   "max_value": 6131985
+   "days": 5,
+   "max_qty": 2240,
+   "max_value": 41195
   },
   "FUN": {
    "symbol": "FUN",
    "name": "SIX FLAGS ENTMT CORP DEL COM(D",
-   "days": 2,
-   "max_qty": 218269,
-   "max_value": 2442430
+   "days": 3,
+   "max_qty": 774,
+   "max_value": 8599
   },
   "FUNC": {
    "symbol": "FUNC",
    "name": "FIRST UNITED CORP",
-   "days": 2,
-   "max_qty": 2063,
-   "max_value": 95434
-  },
-  "FWRG": {
-   "symbol": "FWRG",
-   "name": "FIRST WATCH RESTAURANT GROUP I",
    "days": 3,
-   "max_qty": 7252,
-   "max_value": 98337
+   "max_qty": 1587,
+   "max_value": 69765
   },
-  "GABC": {
-   "symbol": "GABC",
-   "name": "GERMAN AMERICAN BANCORP INC",
-   "days": 2,
-   "max_qty": 1303,
-   "max_value": 63782
-  },
-  "GDTC": {
-   "symbol": "GDTC",
-   "name": "CYTOMED THERAPEUTICS LTD SHS(S",
-   "days": 1,
-   "max_qty": 1,
-   "max_value": 1
-  },
-  "GDYN": {
-   "symbol": "GDYN",
-   "name": "GRID DYNAMICS HOLDINGS, INC. C",
-   "days": 1,
-   "max_qty": 128,
-   "max_value": 1770
+  "GAM": {
+   "symbol": "GAM",
+   "name": "GENERAL AMERICAN INVS INC",
+   "days": 5,
+   "max_qty": 2223,
+   "max_value": 145295
   },
   "GEHC": {
    "symbol": "GEHC",
    "name": "GE HEALTHCARE TECHNOLOGIES INC",
+   "days": 10,
+   "max_qty": 7122,
+   "max_value": 595827
+  },
+  "GEVO": {
+   "symbol": "GEVO",
+   "name": "GEVO INC COM PAR $.01 NEW",
    "days": 6,
-   "max_qty": 130598,
-   "max_value": 10787395
+   "max_qty": 28087,
+   "max_value": 48871
   },
   "GF": {
    "symbol": "GF",
    "name": "NEW GERMANY FUND INC",
-   "days": 2,
-   "max_qty": 107,
-   "max_value": 1095
+   "days": 1,
+   "max_qty": 1,
+   "max_value": 10
   },
   "GFS": {
    "symbol": "GFS",
    "name": "GLOBALFOUNDRIES INC SHS (CYM)",
-   "days": 4,
-   "max_qty": 5434,
-   "max_value": 227685
+   "days": 1,
+   "max_qty": 438,
+   "max_value": 17060
   },
   "GH": {
    "symbol": "GH",
    "name": "GUARDANT HEALTH INC COM",
-   "days": 3,
-   "max_qty": 1449,
-   "max_value": 244272
-  },
-  "GIS": {
-   "symbol": "GIS",
-   "name": "GENERAL MILLS INC",
-   "days": 4,
-   "max_qty": 468836,
-   "max_value": 16038880
+   "days": 2,
+   "max_qty": 36708,
+   "max_value": 5629539
   },
   "GLD": {
    "symbol": "GLD",
    "name": "SPDR GOLD TR, SPDR GOLD SHS",
-   "days": 8,
-   "max_qty": 170106,
-   "max_value": 60368918
-  },
-  "GLOB": {
-   "symbol": "GLOB",
-   "name": "GLOBANT S A COM SHS (LUX)",
-   "days": 7,
-   "max_qty": 10284,
-   "max_value": 470699
-  },
-  "GLP": {
-   "symbol": "GLP",
-   "name": "GLOBAL PARTNERS LP COM UTS REP",
-   "days": 2,
-   "max_qty": 4557,
-   "max_value": 205111
+   "days": 10,
+   "max_qty": 121898,
+   "max_value": 39357207
   },
   "GLW": {
    "symbol": "GLW",
    "name": "CORNING INCORPORATED",
-   "days": 4,
-   "max_qty": 7025,
-   "max_value": 726596
+   "days": 5,
+   "max_qty": 58038,
+   "max_value": 5477626
   },
   "GLXY": {
    "symbol": "GLXY",
    "name": "GALAXY DIGITAL INC CL A (DE)",
-   "days": 8,
-   "max_qty": 538020,
-   "max_value": 8592179
-  },
-  "GM": {
-   "symbol": "GM",
-   "name": "GENERAL MOTORS COMPANY COM STK",
-   "days": 6,
-   "max_qty": 95212,
-   "max_value": 8464347
-  },
-  "GNL": {
-   "symbol": "GNL",
-   "name": "GLOBAL NET LEASE INC COM NEW",
-   "days": 1,
-   "max_qty": 192213,
-   "max_value": 1297438
-  },
-  "GNRC": {
-   "symbol": "GNRC",
-   "name": "GENERAC HOLDINGS INC DE",
-   "days": 4,
-   "max_qty": 12037,
-   "max_value": 2278845
+   "days": 7,
+   "max_qty": 417903,
+   "max_value": 5244683
   },
   "GOOD": {
    "symbol": "GOOD",
    "name": "GLADSTONE COMMERCIAL CORP",
-   "days": 4,
-   "max_qty": 27172,
-   "max_value": 274981
+   "days": 5,
+   "max_qty": 10222,
+   "max_value": 96291
   },
   "GOOGL": {
    "symbol": "GOOGL",
    "name": "ALPHABET INC CAP STK CL A",
-   "days": 9,
-   "max_qty": 58796,
-   "max_value": 16464644
+   "days": 10,
+   "max_qty": 30900,
+   "max_value": 8727396
   },
-  "GPI": {
-   "symbol": "GPI",
-   "name": "GROUP 1 AUTOMOTIVE,INC",
+  "GPRE": {
+   "symbol": "GPRE",
+   "name": "GREEN PLAINS INC COM STK (IA)",
+   "days": 3,
+   "max_qty": 2032,
+   "max_value": 22047
+  },
+  "GRNT": {
+   "symbol": "GRNT",
+   "name": "GRANITE RIDGE RES INC COM",
+   "days": 3,
+   "max_qty": 2025,
+   "max_value": 11279
+  },
+  "GROV": {
+   "symbol": "GROV",
+   "name": "GROVE COLLABORATIVE HLDGS INC",
    "days": 2,
-   "max_qty": 6216,
-   "max_value": 1679998
+   "max_qty": 2641,
+   "max_value": 2245
   },
-  "GRX": {
-   "symbol": "GRX",
-   "name": "THE GABELLI HEALTHCARE & WELLN",
-   "days": 1,
-   "max_qty": 100,
-   "max_value": 1044
-  },
-  "GS": {
-   "symbol": "GS",
-   "name": "GOLDMAN SACHS GROUP INC",
+  "GWRE": {
+   "symbol": "GWRE",
+   "name": "GUIDEWIRE SOFTWARE INC COM STK",
    "days": 4,
-   "max_qty": 18122,
-   "max_value": 16422519
-  },
-  "GSM": {
-   "symbol": "GSM",
-   "name": "FERROGLOBE PLC ORD SHS (GBR)",
-   "days": 1,
-   "max_qty": 162206,
-   "max_value": 465531
+   "max_qty": 10750,
+   "max_value": 1436415
   },
   "HAWK": {
    "symbol": "HAWK",
    "name": "HAWKEYE 360 INC CL A",
-   "days": 9,
-   "max_qty": 657175,
-   "max_value": 9640757
-  },
-  "HAYW": {
-   "symbol": "HAYW",
-   "name": "HAYWARD HLDGS INC",
-   "days": 2,
-   "max_qty": 96982,
-   "max_value": 1600203
-  },
-  "HBAN": {
-   "symbol": "HBAN",
-   "name": "HUNTINGTON BANCSHARES INC",
-   "days": 7,
-   "max_qty": 129787,
-   "max_value": 2084379
+   "days": 10,
+   "max_qty": 1399771,
+   "max_value": 25419841
   },
   "HBCP": {
    "symbol": "HBCP",
    "name": "HOME BANCORP, INC. COM",
-   "days": 3,
-   "max_qty": 2661,
-   "max_value": 164370
+   "days": 4,
+   "max_qty": 5456,
+   "max_value": 333580
   },
   "HD": {
    "symbol": "HD",
    "name": "HOME DEPOT INC",
-   "days": 9,
-   "max_qty": 11062,
-   "max_value": 3852452
-  },
-  "HEI": {
-   "symbol": "HEI",
-   "name": "HEICO CORP",
-   "days": 3,
-   "max_qty": 19281,
-   "max_value": 6735817
+   "days": 7,
+   "max_qty": 34409,
+   "max_value": 11957472
   },
   "HMH": {
    "symbol": "HMH",
    "name": "HMH HLDG INC CL A COMMON STOCK",
    "days": 1,
-   "max_qty": 8573,
-   "max_value": 102447
+   "max_qty": 511,
+   "max_value": 5611
   },
-  "HOS": {
-   "symbol": "HOS",
-   "name": "HORNBECK OFFSHORE SERVICES INC",
-   "days": 4,
-   "max_qty": 188414,
-   "max_value": 1098454
+  "HPE": {
+   "symbol": "HPE",
+   "name": "HEWLETT PACKARD ENTERPRISE CO",
+   "days": 6,
+   "max_qty": 13671,
+   "max_value": 656481
   },
   "HPP": {
    "symbol": "HPP",
    "name": "HUDSON PAC PPTYS INC COM NEW",
    "days": 1,
-   "max_qty": 590,
-   "max_value": 5823
+   "max_qty": 15,
+   "max_value": 133
+  },
+  "HR": {
+   "symbol": "HR",
+   "name": "HEALTHCARE REALTY TRUST INCORP",
+   "days": 1,
+   "max_qty": 256817,
+   "max_value": 4971977
   },
   "HYG": {
    "symbol": "HYG",
    "name": "ISHARES TR",
    "days": 6,
-   "max_qty": 1939167,
-   "max_value": 149277076
+   "max_qty": 2226051,
+   "max_value": 169914473
   },
-  "IBM": {
-   "symbol": "IBM",
-   "name": "INTL BUSINESS MACHINES CORP",
-   "days": 8,
-   "max_qty": 33950,
-   "max_value": 8634164
+  "IBEX": {
+   "symbol": "IBEX",
+   "name": "IBEX LTD SHS",
+   "days": 1,
+   "max_qty": 100,
+   "max_value": 5401
   },
   "IESC": {
    "symbol": "IESC",
    "name": "IES HLDGS INC COM",
-   "days": 2,
-   "max_qty": 3698,
-   "max_value": 585948
-  },
-  "IMSR": {
-   "symbol": "IMSR",
-   "name": "TERRESTRIAL ENERGY INC COM",
-   "days": 7,
-   "max_qty": 43382,
-   "max_value": 135729
-  },
-  "IMVT": {
-   "symbol": "IMVT",
-   "name": "IMMUNOVANT INC",
-   "days": 4,
-   "max_qty": 209783,
-   "max_value": 7373872
+   "days": 1,
+   "max_qty": 5,
+   "max_value": 860
   },
   "INR": {
    "symbol": "INR",
    "name": "INFINITY NAT RES INC CL A COM",
-   "days": 3,
-   "max_qty": 13238,
-   "max_value": 177919
-  },
-  "INSM": {
-   "symbol": "INSM",
-   "name": "INSMED INC-NEW",
-   "days": 4,
-   "max_qty": 59804,
-   "max_value": 6578440
+   "days": 2,
+   "max_qty": 743,
+   "max_value": 8158
   },
   "INTA": {
    "symbol": "INTA",
    "name": "INTAPP INC COM",
-   "days": 3,
-   "max_qty": 2666,
-   "max_value": 123836
+   "days": 4,
+   "max_qty": 60029,
+   "max_value": 2631671
   },
   "INTC": {
    "symbol": "INTC",
    "name": "INTEL CORP;COM USD0.001",
-   "days": 7,
-   "max_qty": 59947,
-   "max_value": 3668756
-  },
-  "IOT": {
-   "symbol": "IOT",
-   "name": "SAMSARA INC CL A (NV)",
-   "days": 3,
-   "max_qty": 334759,
-   "max_value": 14140220
-  },
-  "IPWR": {
-   "symbol": "IPWR",
-   "name": "IDEAL POWER INC COM NEW",
-   "days": 3,
-   "max_qty": 3334,
-   "max_value": 7568
+   "days": 6,
+   "max_qty": 15186,
+   "max_value": 905997
   },
   "ISRG": {
    "symbol": "ISRG",
    "name": "INTUITIVE SURGICAL INC",
-   "days": 5,
-   "max_qty": 232599,
-   "max_value": 107125795
+   "days": 3,
+   "max_qty": 399,
+   "max_value": 176992
   },
   "ITG": {
    "symbol": "ITG",
    "name": "ITG INC CL A",
-   "days": 4,
-   "max_qty": 11035,
-   "max_value": 56610
+   "days": 6,
+   "max_qty": 54601,
+   "max_value": 310134
   },
   "IWM": {
    "symbol": "IWM",
    "name": "ISHARES RUSSELL 2000 ETF",
-   "days": 8,
-   "max_qty": 424921,
-   "max_value": 118693183
+   "days": 10,
+   "max_qty": 2855671,
+   "max_value": 768318283
+  },
+  "JAZZ": {
+   "symbol": "JAZZ",
+   "name": "JAZZ PHARMACEUTICALS PLC COM S",
+   "days": 3,
+   "max_qty": 944,
+   "max_value": 227230
   },
   "JBLU": {
    "symbol": "JBLU",
    "name": "JETBLUE AIRWAYS CORPORATION",
    "days": 9,
-   "max_qty": 3058703,
-   "max_value": 8717304
+   "max_qty": 18927,
+   "max_value": 70976
   },
-  "JCTC": {
-   "symbol": "JCTC",
-   "name": "JEWETT-CAMERON TRADING LTD",
-   "days": 2,
-   "max_qty": 21,
-   "max_value": 60
+  "JBS": {
+   "symbol": "JBS",
+   "name": "JBS N V CL A SHS(NLD)",
+   "days": 4,
+   "max_qty": 1053070,
+   "max_value": 12879046
   },
   "JNJ": {
    "symbol": "JNJ",
    "name": "JOHNSON AND JOHNSON",
-   "days": 5,
-   "max_qty": 12538,
-   "max_value": 3554774
-  },
-  "JOBY": {
-   "symbol": "JOBY",
-   "name": "JOBY AVIATION INC (CYM)",
-   "days": 8,
-   "max_qty": 1057624,
-   "max_value": 6218829
+   "days": 7,
+   "max_qty": 1217,
+   "max_value": 325109
   },
   "JPM": {
    "symbol": "JPM",
    "name": "JPMORGAN CHASE & CO COM STK",
-   "days": 6,
-   "max_qty": 98631,
-   "max_value": 33739692
-  },
-  "JUSH": {
-   "symbol": "JUSH",
-   "name": "JUSHI HLDGS INC COM",
-   "days": 4,
-   "max_qty": 468695,
-   "max_value": 182791
+   "days": 7,
+   "max_qty": 4038,
+   "max_value": 1397915
   },
   "KEEL": {
    "symbol": "KEEL",
    "name": "KEEL INFRASTRUCTURE CORP COM",
-   "days": 7,
-   "max_qty": 9816083,
-   "max_value": 18356075
-  },
-  "KEYS": {
-   "symbol": "KEYS",
-   "name": "KEYSIGHT TECHNOLOGIES INC COM",
-   "days": 4,
-   "max_qty": 36982,
-   "max_value": 11303178
+   "days": 9,
+   "max_qty": 1554302,
+   "max_value": 2425401
   },
   "KGS": {
    "symbol": "KGS",
    "name": "KODIAK GAS SVCS INC COM",
-   "days": 7,
-   "max_qty": 220734,
-   "max_value": 9681393
+   "days": 1,
+   "max_qty": 9490,
+   "max_value": 405128
   },
   "KLAC": {
    "symbol": "KLAC",
    "name": "KLA CORPORATION COMMON STOCK",
-   "days": 6,
-   "max_qty": 53002,
-   "max_value": 6879660
+   "days": 4,
+   "max_qty": 9177,
+   "max_value": 1292672
+  },
+  "KLTR": {
+   "symbol": "KLTR",
+   "name": "KALTURA INC COM (DE)",
+   "days": 3,
+   "max_qty": 1019,
+   "max_value": 1274
   },
   "KMI": {
    "symbol": "KMI",
    "name": "KINDER MORGAN INC (DE)",
    "days": 3,
-   "max_qty": 54897,
-   "max_value": 1734196
+   "max_qty": 436,
+   "max_value": 13983
+  },
+  "KMT": {
+   "symbol": "KMT",
+   "name": "KENNAMETAL INC",
+   "days": 1,
+   "max_qty": 159,
+   "max_value": 3589
   },
   "KO": {
    "symbol": "KO",
    "name": "COCA-COLA CO",
-   "days": 8,
-   "max_qty": 434882,
-   "max_value": 41226814
+   "days": 7,
+   "max_qty": 58194,
+   "max_value": 5789139
   },
-  "KR": {
-   "symbol": "KR",
-   "name": "KROGER CO",
-   "days": 8,
-   "max_qty": 108418,
-   "max_value": 7533967
-  },
-  "KWR": {
-   "symbol": "KWR",
-   "name": "QUAKER HOUGHTON",
+  "KRT": {
+   "symbol": "KRT",
+   "name": "KARAT PACKAGING INC COM",
    "days": 3,
-   "max_qty": 3923,
-   "max_value": 592177
+   "max_qty": 1047,
+   "max_value": 33556
   },
   "KYN": {
    "symbol": "KYN",
    "name": "KAYNE ANDERSON ENERGY INFRASTR",
    "days": 2,
-   "max_qty": 11787,
-   "max_value": 163486
-  },
-  "KYNB": {
-   "symbol": "KYNB",
-   "name": "KYNTRA BIO COM NEW",
-   "days": 1,
-   "max_qty": 4,
-   "max_value": 15
+   "max_qty": 535,
+   "max_value": 6939
   },
   "LAB": {
    "symbol": "LAB",
    "name": "STANDARD BIOTOOLS INC. COMMON",
-   "days": 2,
-   "max_qty": 75171,
-   "max_value": 48109
+   "days": 3,
+   "max_qty": 81922,
+   "max_value": 49972
   },
-  "LBRT": {
-   "symbol": "LBRT",
-   "name": "LIBERTY ENERGY INC. CL A COM",
-   "days": 2,
-   "max_qty": 32991,
-   "max_value": 425584
+  "LAES": {
+   "symbol": "LAES",
+   "name": "SEALSQ CORP ORD SHS (VGB)",
+   "days": 9,
+   "max_qty": 1958482,
+   "max_value": 2683120
   },
   "LCTX": {
    "symbol": "LCTX",
    "name": "LINEAGE CELL THERAPEUTICS INC",
-   "days": 4,
-   "max_qty": 68066,
-   "max_value": 75553
+   "days": 3,
+   "max_qty": 29170,
+   "max_value": 23336
   },
   "LEO": {
    "symbol": "LEO",
    "name": "BNY MELLON STRATEGIC MUNS INC",
-   "days": 7,
-   "max_qty": 8680,
-   "max_value": 51733
+   "days": 9,
+   "max_qty": 58903,
+   "max_value": 349884
   },
-  "LII": {
-   "symbol": "LII",
-   "name": "LENNOX INTL INC",
+  "LFMD": {
+   "symbol": "LFMD",
+   "name": "LIFEMD INC",
+   "days": 9,
+   "max_qty": 73427,
+   "max_value": 106469
+  },
+  "LFT": {
+   "symbol": "LFT",
+   "name": "LUMENT FIN TR INC COM NEW",
+   "days": 1,
+   "max_qty": 579,
+   "max_value": 1986
+  },
+  "LILA": {
+   "symbol": "LILA",
+   "name": "LIBERTY LATIN AMER LTD CL A (B",
    "days": 4,
-   "max_qty": 3213,
-   "max_value": 1126895
-  },
-  "LIN": {
-   "symbol": "LIN",
-   "name": "LINDE PLC NEW SHS (IRL)",
-   "days": 7,
-   "max_qty": 18243,
-   "max_value": 9605852
-  },
-  "LINC": {
-   "symbol": "LINC",
-   "name": "LINCOLN EDUCATIONAL SERVICES C",
-   "days": 2,
-   "max_qty": 75291,
-   "max_value": 1770091
+   "max_qty": 11748,
+   "max_value": 111606
   },
   "LITE": {
    "symbol": "LITE",
    "name": "LUMENTUM HLGDS INC COM STK",
-   "days": 7,
-   "max_qty": 32876,
-   "max_value": 21305621
+   "days": 5,
+   "max_qty": 8221,
+   "max_value": 4004614
   },
   "LKQ": {
    "symbol": "LKQ",
    "name": "LKQ CORP",
-   "days": 3,
-   "max_qty": 23286,
-   "max_value": 465487
+   "days": 2,
+   "max_qty": 355,
+   "max_value": 6912
   },
   "LLY": {
    "symbol": "LLY",
    "name": "ELI LILLY AND CO;COM NPV",
+   "days": 3,
+   "max_qty": 23561,
+   "max_value": 31739259
+  },
+  "LMND": {
+   "symbol": "LMND",
+   "name": "LEMONADE INC COM (DE)",
    "days": 4,
-   "max_qty": 19154,
-   "max_value": 27044490
+   "max_qty": 11604,
+   "max_value": 515914
+  },
+  "LND": {
+   "symbol": "LND",
+   "name": "BRASILAGRO BRAZILIAN AGRIC REA",
+   "days": 5,
+   "max_qty": 561,
+   "max_value": 1711
   },
   "LNT": {
    "symbol": "LNT",
    "name": "ALLIANT ENERGY CORPORATION",
-   "days": 6,
-   "max_qty": 206956,
-   "max_value": 15236101
+   "days": 5,
+   "max_qty": 1278,
+   "max_value": 93844
   },
-  "LOOP": {
-   "symbol": "LOOP",
-   "name": "LOOP INDS INC",
-   "days": 3,
-   "max_qty": 18379,
-   "max_value": 4043
+  "LOVE": {
+   "symbol": "LOVE",
+   "name": "LOVESAC CO COM",
+   "days": 1,
+   "max_qty": 722,
+   "max_value": 9675
   },
   "LOW": {
    "symbol": "LOW",
    "name": "LOWES COMPANIES INC",
-   "days": 2,
-   "max_qty": 180159,
-   "max_value": 40978966
+   "days": 1,
+   "max_qty": 4076,
+   "max_value": 928227
   },
   "LPTH": {
    "symbol": "LPTH",
    "name": "LIGHTPATH TECHNOLOGIES INC",
-   "days": 1,
-   "max_qty": 28260,
-   "max_value": 212515
+   "days": 5,
+   "max_qty": 124086,
+   "max_value": 691159
   },
   "LRMR": {
    "symbol": "LRMR",
    "name": "LARIMAR THERAPEUTICS INC",
-   "days": 3,
-   "max_qty": 34495,
-   "max_value": 94171
+   "days": 2,
+   "max_qty": 2119,
+   "max_value": 6336
   },
   "LRN": {
    "symbol": "LRN",
    "name": "STRIDE INC COM",
-   "days": 3,
-   "max_qty": 32963,
-   "max_value": 2542107
+   "days": 4,
+   "max_qty": 28435,
+   "max_value": 2166747
   },
   "LSCC": {
    "symbol": "LSCC",
    "name": "LATTICE SEMICONDUCTOR CORP",
-   "days": 4,
-   "max_qty": 839711,
-   "max_value": 103091319
+   "days": 1,
+   "max_qty": 57,
+   "max_value": 5599
   },
   "LSTR": {
    "symbol": "LSTR",
    "name": "LANDSTAR SYSTEM INC",
-   "days": 4,
-   "max_qty": 5265,
-   "max_value": 775587
+   "days": 1,
+   "max_qty": 32,
+   "max_value": 4790
+  },
+  "LTRX": {
+   "symbol": "LTRX",
+   "name": "LANTRONIX INC COMMON STOCK",
+   "days": 1,
+   "max_qty": 50,
+   "max_value": 184
   },
   "LUMN": {
    "symbol": "LUMN",
    "name": "LUMEN TECHNOLOGIES, INC. COM (",
-   "days": 2,
-   "max_qty": 697658,
-   "max_value": 3104578
-  },
-  "LYFT": {
-   "symbol": "LYFT",
-   "name": "LYFT INC CL A (DE)",
-   "days": 2,
-   "max_qty": 1517864,
-   "max_value": 26243869
+   "days": 3,
+   "max_qty": 4081,
+   "max_value": 17548
   },
   "MA": {
    "symbol": "MA",
    "name": "MASTERCARD INCORPORATED CL A C",
-   "days": 6,
-   "max_qty": 2615,
-   "max_value": 1706811
+   "days": 5,
+   "max_qty": 2100,
+   "max_value": 1313739
+  },
+  "MCB": {
+   "symbol": "MCB",
+   "name": "METROPOLITAN BK HLDG CORP",
+   "days": 2,
+   "max_qty": 10003,
+   "max_value": 919876
   },
   "MCD": {
    "symbol": "MCD",
    "name": "MCDONALDS CORP",
    "days": 8,
-   "max_qty": 12892,
-   "max_value": 3564896
+   "max_qty": 12436,
+   "max_value": 3398013
   },
   "MDGL": {
    "symbol": "MDGL",
    "name": "MADRIGAL PHARMACEUTICALS INC C",
-   "days": 3,
-   "max_qty": 913,
-   "max_value": 395356
+   "days": 5,
+   "max_qty": 3700,
+   "max_value": 1590260
   },
   "META": {
    "symbol": "META",
    "name": "META PLATFORMS, INC. CLASS A C",
    "days": 8,
-   "max_qty": 2800,
-   "max_value": 1764000
+   "max_qty": 293278,
+   "max_value": 164482034
   },
   "MGM": {
    "symbol": "MGM",
    "name": "MGM RESORTS INTERNATIONAL COM",
-   "days": 7,
-   "max_qty": 263854,
-   "max_value": 8659688
+   "days": 4,
+   "max_qty": 45277,
+   "max_value": 1465164
+  },
+  "MIND": {
+   "symbol": "MIND",
+   "name": "MIND TECHNOLOGY INC COM NEW (D",
+   "days": 1,
+   "max_qty": 999,
+   "max_value": 2378
+  },
+  "MITK": {
+   "symbol": "MITK",
+   "name": "MITEK SYSTEMS INC",
+   "days": 2,
+   "max_qty": 3974,
+   "max_value": 72088
   },
   "MNR": {
    "symbol": "MNR",
    "name": "MACH NAT RES LP COM UNIT LTD P",
    "days": 2,
-   "max_qty": 1139,
-   "max_value": 10365
-  },
-  "MOBI": {
-   "symbol": "MOBI",
-   "name": "MOBIA MED INC COM",
-   "days": 1,
-   "max_qty": 723,
-   "max_value": 9739
+   "max_qty": 5567,
+   "max_value": 44258
   },
   "MP": {
    "symbol": "MP",
    "name": "MP MATLS CORP COM",
-   "days": 8,
-   "max_qty": 178582,
-   "max_value": 6741470
+   "days": 9,
+   "max_qty": 92910,
+   "max_value": 3340115
   },
-  "MRNA": {
-   "symbol": "MRNA",
-   "name": "MODERNA INC COM",
-   "days": 8,
-   "max_qty": 408357,
-   "max_value": 103800266
+  "MPB": {
+   "symbol": "MPB",
+   "name": "MID PENN BANCORP,INC",
+   "days": 2,
+   "max_qty": 10654,
+   "max_value": 361490
   },
   "MRVL": {
    "symbol": "MRVL",
    "name": "MARVELL TECHNOLOGY INC",
-   "days": 8,
-   "max_qty": 108849,
-   "max_value": 18373711
-  },
-  "MSC": {
-   "symbol": "MSC",
-   "name": "STUDIO CITY INTL HLDGS LTD",
-   "days": 1,
-   "max_qty": 394,
-   "max_value": 394
+   "days": 5,
+   "max_qty": 1468,
+   "max_value": 230124
   },
   "MSFT": {
    "symbol": "MSFT",
    "name": "MICROSOFT CORP;COM USD0.000012",
-   "days": 7,
-   "max_qty": 34013,
-   "max_value": 17676877
-  },
-  "MSI": {
-   "symbol": "MSI",
-   "name": "MOTOROLA SOLUTIONS INC COM NEW",
-   "days": 4,
-   "max_qty": 1505,
-   "max_value": 805506
-  },
-  "MSM": {
-   "symbol": "MSM",
-   "name": "MSC INDUSTRIAL DIRECT CO CL-A",
-   "days": 1,
-   "max_qty": 20,
-   "max_value": 2389
+   "days": 9,
+   "max_qty": 13311,
+   "max_value": 6973367
   },
   "MTDR": {
    "symbol": "MTDR",
    "name": "MATADOR RES CO COM STK (TX)",
-   "days": 5,
-   "max_qty": 23376,
-   "max_value": 1168099
+   "days": 6,
+   "max_qty": 18532,
+   "max_value": 990906
   },
   "MU": {
    "symbol": "MU",
    "name": "MICRON TECHNOLOGY INC",
-   "days": 6,
-   "max_qty": 88910,
-   "max_value": 70989300
-  },
-  "MX": {
-   "symbol": "MX",
-   "name": "MAGNACHIP SEMICONDUCTOR CORP N",
-   "days": 2,
-   "max_qty": 1000,
-   "max_value": 2520
+   "days": 10,
+   "max_qty": 89116,
+   "max_value": 52980353
   },
   "MXF": {
    "symbol": "MXF",
    "name": "MEXICO FUND INC",
    "days": 2,
-   "max_qty": 90,
-   "max_value": 1817
+   "max_qty": 17,
+   "max_value": 338
   },
-  "NEGG": {
-   "symbol": "NEGG",
-   "name": "NEWEGG COMM INC COM SHS NEW US",
-   "days": 4,
-   "max_qty": 25676,
-   "max_value": 217732
+  "NCV": {
+   "symbol": "NCV",
+   "name": "VIRTUS CONVERTIBLE & INCOME FU",
+   "days": 1,
+   "max_qty": 2848,
+   "max_value": 39616
+  },
+  "NCZ": {
+   "symbol": "NCZ",
+   "name": "VIRTUS CONVERTIBLE & INCOME FU",
+   "days": 2,
+   "max_qty": 439,
+   "max_value": 5676
   },
   "NFLX": {
    "symbol": "NFLX",
    "name": "NETFLIX COM INC",
-   "days": 8,
-   "max_qty": 1522930,
-   "max_value": 99843291
-  },
-  "NGS": {
-   "symbol": "NGS",
-   "name": "NATURAL GAS SERVICES GROUP",
-   "days": 1,
-   "max_qty": 147,
-   "max_value": 4273
+   "days": 10,
+   "max_qty": 667783,
+   "max_value": 39672988
   },
   "NKE": {
    "symbol": "NKE",
    "name": "NIKE INC CL-B",
-   "days": 9,
-   "max_qty": 632708,
-   "max_value": 25029928
+   "days": 8,
+   "max_qty": 91545,
+   "max_value": 3416459
+  },
+  "NKSH": {
+   "symbol": "NKSH",
+   "name": "NATL BANKSHARES INC VA",
+   "days": 2,
+   "max_qty": 79,
+   "max_value": 2932
   },
   "NLY": {
    "symbol": "NLY",
    "name": "ANNALY CAPITAL MANAGEMENT, INC",
-   "days": 2,
-   "max_qty": 24359,
-   "max_value": 446500
-  },
-  "NMAD": {
-   "symbol": "NMAD",
-   "name": "NOMAD POWER SOLUTIONS, INC. CO",
-   "days": 6,
-   "max_qty": 8467,
-   "max_value": 30481
-  },
-  "NMCO": {
-   "symbol": "NMCO",
-   "name": "NUVEEN MUN CR OPPORTUNITIES FD",
-   "days": 8,
-   "max_qty": 39040,
-   "max_value": 347456
+   "days": 4,
+   "max_qty": 223518,
+   "max_value": 3992031
   },
   "NOW": {
    "symbol": "NOW",
    "name": "SERVICENOW INC COM",
-   "days": 4,
-   "max_qty": 183323,
-   "max_value": 19270914
-  },
-  "NPB": {
-   "symbol": "NPB",
-   "name": "NORTHPOINTE BANCSHARES INC COM",
-   "days": 2,
-   "max_qty": 7016,
-   "max_value": 110642
+   "days": 7,
+   "max_qty": 139947,
+   "max_value": 12260757
   },
   "NPCE": {
    "symbol": "NPCE",
    "name": "NEUROPACE INC COM (DE)",
-   "days": 3,
-   "max_qty": 15082,
-   "max_value": 188827
+   "days": 2,
+   "max_qty": 14109,
+   "max_value": 112449
   },
   "NRG": {
    "symbol": "NRG",
    "name": "NRG ENERGY INC",
-   "days": 3,
-   "max_qty": 15309,
-   "max_value": 1492628
-  },
-  "NRGV": {
-   "symbol": "NRGV",
-   "name": "ENERGY VAULT HLDGS INC COM",
-   "days": 7,
-   "max_qty": 1099851,
-   "max_value": 4256423
-  },
-  "NRXS": {
-   "symbol": "NRXS",
-   "name": "NEURAXIS INC COM NEW",
-   "days": 4,
-   "max_qty": 20136,
-   "max_value": 115782
+   "days": 2,
+   "max_qty": 7866,
+   "max_value": 690635
   },
   "NSLR": {
    "symbol": "NSLR",
    "name": "NEOSTELLAR CAPITAL CORP. COMMO",
    "days": 1,
-   "max_qty": 6,
-   "max_value": 37
+   "max_qty": 995,
+   "max_value": 5094
   },
-  "NSPR": {
-   "symbol": "NSPR",
-   "name": "INSPIREMD INC",
-   "days": 9,
-   "max_qty": 32805,
-   "max_value": 26244
-  },
-  "NVA": {
-   "symbol": "NVA",
-   "name": "NOVA MINERALS CORP COM",
-   "days": 5,
-   "max_qty": 50124,
-   "max_value": 210521
+  "NTHI": {
+   "symbol": "NTHI",
+   "name": "NEONC TECHNOLOGIES HLDGS INC C",
+   "days": 3,
+   "max_qty": 13333,
+   "max_value": 60532
   },
   "NVDA": {
    "symbol": "NVDA",
    "name": "NVIDIA CORP",
    "days": 9,
-   "max_qty": 305593,
-   "max_value": 50786501
+   "max_qty": 70458,
+   "max_value": 11474085
   },
-  "NX": {
-   "symbol": "NX",
-   "name": "QUANEX BUILDING PRODUCTS CORP",
-   "days": 4,
-   "max_qty": 44884,
-   "max_value": 942115
-  },
-  "NXG": {
-   "symbol": "NXG",
-   "name": "NXG NEXTGEN INFRASTRUCTURE INC",
-   "days": 2,
-   "max_qty": 10436,
-   "max_value": 486213
-  },
-  "NXPI": {
-   "symbol": "NXPI",
-   "name": "NXP SEMICONDUCTORS N V",
-   "days": 4,
-   "max_qty": 113035,
-   "max_value": 29077123
+  "NWBI": {
+   "symbol": "NWBI",
+   "name": "NORTHWEST BANCSHARES, INC COM",
+   "days": 8,
+   "max_qty": 59255,
+   "max_value": 858605
   },
   "NYAX": {
    "symbol": "NYAX",
    "name": "NAYAX LTD SHS NEW(ISRAEL)",
-   "days": 4,
-   "max_qty": 2433,
-   "max_value": 118511
+   "days": 5,
+   "max_qty": 2192,
+   "max_value": 111134
   },
   "OBIO": {
    "symbol": "OBIO",
    "name": "ORCHESTRA BIOMED HOLDINGS, INC",
-   "days": 3,
-   "max_qty": 5000,
-   "max_value": 28100
+   "days": 1,
+   "max_qty": 368,
+   "max_value": 2745
   },
   "OBK": {
    "symbol": "OBK",
    "name": "ORIGIN BANCORP, INC. COMMON ST",
    "days": 1,
-   "max_qty": 18,
-   "max_value": 958
+   "max_qty": 142,
+   "max_value": 7334
   },
   "OCFC": {
    "symbol": "OCFC",
    "name": "OCEANFIRST FINC'L CORP",
-   "days": 4,
-   "max_qty": 68356,
-   "max_value": 1246813
+   "days": 1,
+   "max_qty": 247,
+   "max_value": 4298
   },
   "OFRM": {
    "symbol": "OFRM",
    "name": "ONCE UPON A FARM PBC COM",
-   "days": 7,
-   "max_qty": 623368,
-   "max_value": 5884594
+   "days": 1,
+   "max_qty": 511,
+   "max_value": 6607
   },
   "OIG": {
    "symbol": "OIG",
    "name": "ORION180 INS GROUP INC CL A",
+   "days": 1,
+   "max_qty": 13,
+   "max_value": 136
+  },
+  "OKTA": {
+   "symbol": "OKTA",
+   "name": "OKTA INC CL A (DE)",
    "days": 4,
-   "max_qty": 4891,
-   "max_value": 49301
+   "max_qty": 54683,
+   "max_value": 10469607
   },
-  "ON": {
-   "symbol": "ON",
-   "name": "ON SEMICONDUCTOR CORP",
-   "days": 6,
-   "max_qty": 73741,
-   "max_value": 4668543
+  "OMDA": {
+   "symbol": "OMDA",
+   "name": "OMADA HEALTH INC COM",
+   "days": 3,
+   "max_qty": 1544,
+   "max_value": 21740
   },
-  "ONC": {
-   "symbol": "ONC",
-   "name": "BEONE MEDICINES LTD. AMERICAN",
+  "OMER": {
+   "symbol": "OMER",
+   "name": "OMEROS CORPORATION COM STK",
    "days": 5,
-   "max_qty": 4236,
-   "max_value": 1762007
+   "max_qty": 18590,
+   "max_value": 258773
+  },
+  "ONCY": {
+   "symbol": "ONCY",
+   "name": "ONCOLYTICS BIOTECH INC NEV COM",
+   "days": 8,
+   "max_qty": 63611,
+   "max_value": 27989
+  },
+  "ONEW": {
+   "symbol": "ONEW",
+   "name": "ONEWATER MARINE INC CL AL (DE)",
+   "days": 2,
+   "max_qty": 510,
+   "max_value": 5406
+  },
+  "ONMD": {
+   "symbol": "ONMD",
+   "name": "ONEMEDNET CORP CL A NEW",
+   "days": 5,
+   "max_qty": 12761,
+   "max_value": 57680
   },
   "OPAL": {
    "symbol": "OPAL",
    "name": "OPAL FUELS INC COM CL A",
-   "days": 4,
-   "max_qty": 7655,
-   "max_value": 11482
+   "days": 7,
+   "max_qty": 159616,
+   "max_value": 105347
   },
   "ORCL": {
    "symbol": "ORCL",
    "name": "ORACLE CORPORATION",
-   "days": 9,
-   "max_qty": 707801,
-   "max_value": 90867492
+   "days": 10,
+   "max_qty": 458676,
+   "max_value": 46413424
   },
   "ORLY": {
    "symbol": "ORLY",
    "name": "O REILLY AUTOMOTIVE INC COM",
-   "days": 3,
-   "max_qty": 31443,
-   "max_value": 2876720
+   "days": 6,
+   "max_qty": 132434,
+   "max_value": 12264713
   },
   "OTF": {
    "symbol": "OTF",
    "name": "BLUE OWL TECHNOLOGY FIN CORP C",
-   "days": 2,
-   "max_qty": 107467,
-   "max_value": 1034907
+   "days": 1,
+   "max_qty": 110,
+   "max_value": 1008
+  },
+  "P": {
+   "symbol": "P",
+   "name": "EVERPURE INC CL A COM STK (DE)",
+   "days": 3,
+   "max_qty": 626,
+   "max_value": 57717
   },
   "PAL": {
    "symbol": "PAL",
    "name": "PROFICIENT AUTO LOGISTICS INC",
    "days": 8,
-   "max_qty": 48607,
-   "max_value": 154084
+   "max_qty": 76587,
+   "max_value": 232824
   },
   "PAM": {
    "symbol": "PAM",
    "name": "PAMPA ENERGIA S.A. (AR)",
-   "days": 3,
-   "max_qty": 50699,
-   "max_value": 3222428
-  },
-  "PAYS": {
-   "symbol": "PAYS",
-   "name": "PAYSIGN INC COM (NV)",
-   "days": 3,
-   "max_qty": 44199,
-   "max_value": 419007
-  },
-  "PCTY": {
-   "symbol": "PCTY",
-   "name": "PAYLOCITY HOLDING CORP COM STK",
-   "days": 2,
-   "max_qty": 11206,
-   "max_value": 1915778
-  },
-  "PDX": {
-   "symbol": "PDX",
-   "name": "PIMCO DYNAMIC INCOME STRATEGY",
-   "days": 3,
-   "max_qty": 8750,
-   "max_value": 178938
-  },
-  "PDYN": {
-   "symbol": "PDYN",
-   "name": "PALLADYNE AI CORP COM NEW",
-   "days": 6,
-   "max_qty": 69724,
-   "max_value": 241245
+   "days": 8,
+   "max_qty": 34866,
+   "max_value": 2163087
   },
   "PED": {
    "symbol": "PED",
    "name": "PEDEVCO CORP COM PAR .20",
-   "days": 4,
-   "max_qty": 212,
-   "max_value": 3155
-  },
-  "PENG": {
-   "symbol": "PENG",
-   "name": "PENGUIN SOLUTIONS, INC. ORDINA",
-   "days": 5,
-   "max_qty": 60247,
-   "max_value": 2520132
+   "days": 3,
+   "max_qty": 169,
+   "max_value": 1979
   },
   "PEP": {
    "symbol": "PEP",
    "name": "PEPSICO INC;CAP USD0.016666",
-   "days": 8,
-   "max_qty": 282922,
-   "max_value": 40248484
-  },
-  "PESI": {
-   "symbol": "PESI",
-   "name": "PERMA-FIX ENVIRONMNTL SVCS INC",
-   "days": 5,
-   "max_qty": 2668,
-   "max_value": 42501
+   "days": 7,
+   "max_qty": 20567,
+   "max_value": 2890486
   },
   "PFE": {
    "symbol": "PFE",
    "name": "PFIZER INC;COM USD0.05",
-   "days": 5,
-   "max_qty": 68735,
-   "max_value": 2053802
+   "days": 6,
+   "max_qty": 27892,
+   "max_value": 793806
+  },
+  "PFLT": {
+   "symbol": "PFLT",
+   "name": "PENNANTPARK FLOATING RATE CAP",
+   "days": 2,
+   "max_qty": 37239,
+   "max_value": 248012
   },
   "PG": {
    "symbol": "PG",
    "name": "PROCTER & GAMBLE;COM NPV",
-   "days": 9,
-   "max_qty": 209595,
-   "max_value": 35142794
+   "days": 8,
+   "max_qty": 2025,
+   "max_value": 342974
+  },
+  "PHI": {
+   "symbol": "PHI",
+   "name": "PLDT INC SPONSORED ADR (PHL)",
+   "days": 4,
+   "max_qty": 10068,
+   "max_value": 152228
   },
   "PICS": {
    "symbol": "PICS",
    "name": "PICS N V COM CL A (NLD)",
-   "days": 4,
-   "max_qty": 34734,
-   "max_value": 235844
-  },
-  "PINS": {
-   "symbol": "PINS",
-   "name": "PINTEREST INC CL A",
-   "days": 1,
-   "max_qty": 362,
-   "max_value": 6921
-  },
-  "PKOH": {
-   "symbol": "PKOH",
-   "name": "PARK OHIO HOLDING CORP",
    "days": 3,
-   "max_qty": 22143,
-   "max_value": 1042050
+   "max_qty": 43508,
+   "max_value": 211014
+  },
+  "PKBK": {
+   "symbol": "PKBK",
+   "name": "PARKE BANCORP, INC.",
+   "days": 2,
+   "max_qty": 138,
+   "max_value": 4328
   },
   "PLBY": {
    "symbol": "PLBY",
    "name": "PLAYBOY, INC. COMMON STOCK",
-   "days": 5,
-   "max_qty": 16650,
-   "max_value": 20646
+   "days": 8,
+   "max_qty": 133982,
+   "max_value": 183555
   },
   "PLD": {
    "symbol": "PLD",
    "name": "PROLOGIS, INC COM",
-   "days": 7,
-   "max_qty": 8439,
-   "max_value": 1084833
-  },
-  "PLSM": {
-   "symbol": "PLSM",
-   "name": "PULSENMORE LTD ORD SHS (ISR)",
-   "days": 4,
-   "max_qty": 6434,
-   "max_value": 10745
+   "days": 3,
+   "max_qty": 5446,
+   "max_value": 700737
   },
   "PLTR": {
    "symbol": "PLTR",
    "name": "PALANTIR TECHNOLOGIES INC CL A",
    "days": 7,
-   "max_qty": 886880,
-   "max_value": 152898112
+   "max_qty": 17280,
+   "max_value": 2975098
   },
   "PMN": {
    "symbol": "PMN",
    "name": "PROMIS NEUROSCIENCES INC COM N",
-   "days": 7,
-   "max_qty": 92229,
-   "max_value": 276687
-  },
-  "PODD": {
-   "symbol": "PODD",
-   "name": "INSULET CORP COM STK (DE)",
    "days": 3,
-   "max_qty": 3505,
-   "max_value": 578395
+   "max_qty": 22240,
+   "max_value": 70056
+  },
+  "PNNT": {
+   "symbol": "PNNT",
+   "name": "PENNANT INVESTMENT CORP COM",
+   "days": 5,
+   "max_qty": 15490,
+   "max_value": 48174
   },
   "PRE": {
    "symbol": "PRE",
    "name": "PRENETICS GLOBAL LTD SHS NEW U",
    "days": 4,
-   "max_qty": 1837,
-   "max_value": 30255
+   "max_qty": 85629,
+   "max_value": 861428
   },
   "PRFX": {
    "symbol": "PRFX",
    "name": "PRF TECHNOLOGIES LTD SHS NEW 2",
-   "days": 3,
-   "max_qty": 300,
-   "max_value": 243
+   "days": 4,
+   "max_qty": 404,
+   "max_value": 275
   },
   "PRLB": {
    "symbol": "PRLB",
    "name": "PROTO LABS INC COM STK (MN)",
-   "days": 2,
-   "max_qty": 21997,
-   "max_value": 1520213
+   "days": 1,
+   "max_qty": 21,
+   "max_value": 1230
   },
   "PSEC": {
    "symbol": "PSEC",
    "name": "PROSPECT CAPITAL CORP COM STK",
-   "days": 7,
-   "max_qty": 85484,
-   "max_value": 128226
-  },
-  "PTON": {
-   "symbol": "PTON",
-   "name": "PELOTON INTERACTIVE INC CL A C",
-   "days": 6,
-   "max_qty": 321398,
-   "max_value": 1819113
-  },
-  "QCOM": {
-   "symbol": "QCOM",
-   "name": "QUALCOMM INC",
-   "days": 4,
-   "max_qty": 287773,
-   "max_value": 50812079
-  },
-  "QLYS": {
-   "symbol": "QLYS",
-   "name": "QUALYS INC COM STK (DE)",
-   "days": 3,
-   "max_qty": 151155,
-   "max_value": 27614507
+   "days": 10,
+   "max_qty": 1281417,
+   "max_value": 1729913
   },
   "QQQ": {
    "symbol": "QQQ",
    "name": "INVESCO QQQ TR",
    "days": 9,
-   "max_qty": 10249076,
-   "max_value": 6631664626
+   "max_qty": 703629,
+   "max_value": 428123065
+  },
+  "QSI": {
+   "symbol": "QSI",
+   "name": "QUANTUM-SI INC",
+   "days": 3,
+   "max_qty": 18355,
+   "max_value": 16336
+  },
+  "QTRX": {
+   "symbol": "QTRX",
+   "name": "QUANTERIX CORP COM",
+   "days": 2,
+   "max_qty": 1108,
+   "max_value": 3147
   },
   "RAPP": {
    "symbol": "RAPP",
    "name": "RAPPORT THERAPEUTICS INC COM",
    "days": 4,
-   "max_qty": 16306,
-   "max_value": 386778
+   "max_qty": 383,
+   "max_value": 8962
   },
-  "RBLX": {
-   "symbol": "RBLX",
-   "name": "ROBLOX CORP COM CL A(NV)",
-   "days": 4,
-   "max_qty": 24249,
-   "max_value": 1275740
-  },
-  "RDDT": {
-   "symbol": "RDDT",
-   "name": "REDDIT INC CL A COM STK",
-   "days": 7,
-   "max_qty": 105723,
-   "max_value": 9697971
-  },
-  "REI": {
-   "symbol": "REI",
-   "name": "RING ENERGY, INC. COMMON STOCK",
-   "days": 1,
-   "max_qty": 3779,
-   "max_value": 4459
-  },
-  "RELY": {
-   "symbol": "RELY",
-   "name": "REMITLY GLOBAL INC COM (DE)",
-   "days": 6,
-   "max_qty": 12324,
-   "max_value": 281850
-  },
-  "RENT": {
-   "symbol": "RENT",
-   "name": "RENT THE RUNWAY INC",
-   "days": 8,
-   "max_qty": 11604,
-   "max_value": 26573
+  "RCL": {
+   "symbol": "RCL",
+   "name": "ROYAL CARIBBEAN GROUP",
+   "days": 3,
+   "max_qty": 6915,
+   "max_value": 2200837
   },
   "REPX": {
    "symbol": "REPX",
    "name": "RILEY EXPL PERMIAN INC COM",
    "days": 1,
-   "max_qty": 535,
-   "max_value": 21646
+   "max_qty": 7,
+   "max_value": 287
   },
   "RMIX": {
    "symbol": "RMIX",
    "name": "SUNCRETE INC CL A",
-   "days": 4,
-   "max_qty": 19527,
-   "max_value": 199673
+   "days": 2,
+   "max_qty": 1357,
+   "max_value": 8210
+  },
+  "RMNI": {
+   "symbol": "RMNI",
+   "name": "RIMINI STR INC COM (DE)",
+   "days": 1,
+   "max_qty": 603,
+   "max_value": 2864
   },
   "ROK": {
    "symbol": "ROK",
    "name": "ROCKWELL AUTOMATION INC.",
-   "days": 2,
-   "max_qty": 506,
-   "max_value": 204525
+   "days": 1,
+   "max_qty": 15,
+   "max_value": 5914
   },
   "ROL": {
    "symbol": "ROL",
    "name": "ROLLINS INC",
-   "days": 8,
-   "max_qty": 327893,
-   "max_value": 11364771
-  },
-  "ROOT": {
-   "symbol": "ROOT",
-   "name": "ROOT INC CL A NEW (DE)",
-   "days": 5,
-   "max_qty": 3723,
-   "max_value": 172300
-  },
-  "SBH": {
-   "symbol": "SBH",
-   "name": "SALLY BEAUTY HLDGS INC",
    "days": 3,
-   "max_qty": 60483,
-   "max_value": 1162483
+   "max_qty": 14556,
+   "max_value": 569285
+  },
+  "RYTM": {
+   "symbol": "RYTM",
+   "name": "RHYTHM PHARMACEUTICALS INC COM",
+   "days": 3,
+   "max_qty": 72,
+   "max_value": 8281
+  },
+  "SBUX": {
+   "symbol": "SBUX",
+   "name": "STARBUCKS CORPORATION",
+   "days": 3,
+   "max_qty": 46031,
+   "max_value": 4947872
   },
   "SCHW": {
    "symbol": "SCHW",
    "name": "SCHWAB CHARLES CORP",
-   "days": 3,
-   "max_qty": 83508,
-   "max_value": 7747872
+   "days": 7,
+   "max_qty": 3407,
+   "max_value": 316783
+  },
+  "SCI": {
+   "symbol": "SCI",
+   "name": "SERVICE CORP INTL",
+   "days": 7,
+   "max_qty": 9578,
+   "max_value": 707240
   },
   "SCM": {
    "symbol": "SCM",
    "name": "STELLUS CAP INVT CORP COM STK",
-   "days": 1,
-   "max_qty": 6164,
-   "max_value": 41114
+   "days": 2,
+   "max_qty": 1436,
+   "max_value": 9521
   },
   "SCWO": {
    "symbol": "SCWO",
    "name": "374WATER INC COM NEW (DE)",
    "days": 1,
-   "max_qty": 368,
-   "max_value": 839
+   "max_qty": 129,
+   "max_value": 233
+  },
+  "SE": {
+   "symbol": "SE",
+   "name": "SEA LTD ADR (CYM)",
+   "days": 3,
+   "max_qty": 4171,
+   "max_value": 275036
   },
   "SEI": {
    "symbol": "SEI",
    "name": "SOLARIS ENERGY INFRASTRUCTURE,",
    "days": 8,
-   "max_qty": 111966,
-   "max_value": 5659881
+   "max_qty": 60970,
+   "max_value": 3733193
+  },
+  "SERV": {
+   "symbol": "SERV",
+   "name": "SERVE ROBOTICS INC",
+   "days": 10,
+   "max_qty": 861171,
+   "max_value": 1756789
   },
   "SEVN": {
    "symbol": "SEVN",
    "name": "SEVEN HILLS RLTY TR COM",
-   "days": 5,
-   "max_qty": 1523,
-   "max_value": 10158
-  },
-  "SHBI": {
-   "symbol": "SHBI",
-   "name": "SHORE BANCSHARES INC",
-   "days": 1,
-   "max_qty": 100,
-   "max_value": 2289
+   "days": 4,
+   "max_qty": 1108,
+   "max_value": 7047
   },
   "SHEN": {
    "symbol": "SHEN",
    "name": "SHENANDOAH TELECOMM CO.",
-   "days": 3,
-   "max_qty": 94843,
-   "max_value": 973089
-  },
-  "SHMD": {
-   "symbol": "SHMD",
-   "name": "SCHMID GROUP N V EURO SHS CL A",
-   "days": 7,
-   "max_qty": 39353,
-   "max_value": 89259
-  },
-  "SLQT": {
-   "symbol": "SLQT",
-   "name": "SELECTQUOTE, INC.",
    "days": 1,
-   "max_qty": 131,
-   "max_value": 47
+   "max_qty": 94912,
+   "max_value": 965255
+  },
+  "SI": {
+   "symbol": "SI",
+   "name": "SHOULDER INNOVATIONS INC COM",
+   "days": 3,
+   "max_qty": 541,
+   "max_value": 11604
+  },
+  "SITM": {
+   "symbol": "SITM",
+   "name": "SITIME CORP COM (DE)",
+   "days": 2,
+   "max_qty": 977,
+   "max_value": 369589
+  },
+  "SKYD": {
+   "symbol": "SKYD",
+   "name": "SKYDANCE CORPORATION CLASS B C",
+   "days": 10,
+   "max_qty": 587330,
+   "max_value": 3893998
   },
   "SLV": {
    "symbol": "SLV",
    "name": "ISHARES SILVER TRUST",
-   "days": 7,
-   "max_qty": 30763,
-   "max_value": 1441862
+   "days": 9,
+   "max_qty": 108887,
+   "max_value": 4236793
   },
-  "SMWB": {
-   "symbol": "SMWB",
-   "name": "SIMILARWEB LTD SHS (ISR)",
-   "days": 3,
-   "max_qty": 2677,
-   "max_value": 21630
-  },
-  "SNDK": {
-   "symbol": "SNDK",
-   "name": "SANDISK CORP COM",
-   "days": 6,
-   "max_qty": 25209,
-   "max_value": 20329294
+  "SMTC": {
+   "symbol": "SMTC",
+   "name": "SEMTECH CORP",
+   "days": 4,
+   "max_qty": 5628,
+   "max_value": 523010
   },
   "SNOW": {
    "symbol": "SNOW",
    "name": "SNOWFLAKE INC COMMON STOCK (DE",
-   "days": 4,
-   "max_qty": 67278,
-   "max_value": 19587317
-  },
-  "SNPS": {
-   "symbol": "SNPS",
-   "name": "SYNOPSYS INC",
-   "days": 4,
-   "max_qty": 11379,
-   "max_value": 5267908
+   "days": 5,
+   "max_qty": 54739,
+   "max_value": 14702348
   },
   "SO": {
    "symbol": "SO",
    "name": "SOUTHERN CO",
-   "days": 6,
-   "max_qty": 440023,
-   "max_value": 41291758
+   "days": 5,
+   "max_qty": 159865,
+   "max_value": 14963364
   },
   "SOPH": {
    "symbol": "SOPH",
    "name": "SOPHIA GENETICS SA SHS (CHE)",
    "days": 4,
-   "max_qty": 179474,
-   "max_value": 1188118
+   "max_qty": 1628,
+   "max_value": 10224
   },
   "SPGI": {
    "symbol": "SPGI",
    "name": "S&P GLOBAL INC. COM",
-   "days": 2,
-   "max_qty": 25661,
-   "max_value": 12191798
+   "days": 5,
+   "max_qty": 414,
+   "max_value": 187111
   },
   "SPXC": {
    "symbol": "SPXC",
    "name": "SPX TECHNOLOGIES INC COM",
-   "days": 3,
-   "max_qty": 11354,
-   "max_value": 1746926
+   "days": 2,
+   "max_qty": 44732,
+   "max_value": 6411438
   },
   "SPY": {
    "symbol": "SPY",
    "name": "STATE STREET SPDR S&P 500 ETF",
-   "days": 9,
-   "max_qty": 3475198,
-   "max_value": 2615746783
+   "days": 10,
+   "max_qty": 6285687,
+   "max_value": 4589808647
   },
-  "SRRK": {
-   "symbol": "SRRK",
-   "name": "SCHOLAR ROCK HLDG CORP",
-   "days": 4,
-   "max_qty": 8947,
-   "max_value": 416930
+  "SRBK": {
+   "symbol": "SRBK",
+   "name": "SR BANCORP INC COM",
+   "days": 1,
+   "max_qty": 223,
+   "max_value": 3931
   },
   "SRTS": {
    "symbol": "SRTS",
    "name": "SENSUS HEALTHCARE INC COM",
-   "days": 6,
-   "max_qty": 86988,
-   "max_value": 286191
-  },
-  "STC": {
-   "symbol": "STC",
-   "name": "STEWART INFORMATION SVCS CORP",
    "days": 2,
-   "max_qty": 2414,
-   "max_value": 106506
+   "max_qty": 17321,
+   "max_value": 40531
   },
-  "STRZ": {
-   "symbol": "STRZ",
-   "name": "STARZ ENTMT CORP COM (CAN)",
-   "days": 1,
-   "max_qty": 199,
-   "max_value": 5317
+  "STKS": {
+   "symbol": "STKS",
+   "name": "THE ONE GROUP HOSPITALITY INC",
+   "days": 4,
+   "max_qty": 3082,
+   "max_value": 3174
   },
   "STVN": {
    "symbol": "STVN",
    "name": "STEVANATO GROUP S P A HS USD (",
-   "days": 5,
-   "max_qty": 3085,
-   "max_value": 40753
+   "days": 2,
+   "max_qty": 334,
+   "max_value": 5187
   },
   "STWD": {
    "symbol": "STWD",
    "name": "STARWOOD PROPERTY TRUST, INC",
-   "days": 2,
-   "max_qty": 14485,
-   "max_value": 170778
-  },
-  "SUNS": {
-   "symbol": "SUNS",
-   "name": "SUNRISE RLTY TR INC COM",
-   "days": 1,
-   "max_qty": 119,
-   "max_value": 795
-  },
-  "SYK": {
-   "symbol": "SYK",
-   "name": "STRYKER CORP",
    "days": 5,
-   "max_qty": 50245,
-   "max_value": 16017604
+   "max_qty": 8637,
+   "max_value": 99757
+  },
+  "STXS": {
+   "symbol": "STXS",
+   "name": "STEREOTAXIS INC COM STK NEW (D",
+   "days": 5,
+   "max_qty": 3977,
+   "max_value": 3778
+  },
+  "SYM": {
+   "symbol": "SYM",
+   "name": "SYMBOTIC INC CL A (DE)",
+   "days": 4,
+   "max_qty": 3595,
+   "max_value": 134417
+  },
+  "SYNA": {
+   "symbol": "SYNA",
+   "name": "SYNAPTICS INCORPORATED",
+   "days": 3,
+   "max_qty": 13184,
+   "max_value": 1537650
   },
   "T": {
    "symbol": "T",
    "name": "AT&T INC. COM",
-   "days": 3,
-   "max_qty": 99568,
-   "max_value": 2216384
+   "days": 6,
+   "max_qty": 6000,
+   "max_value": 133860
   },
   "TBBK": {
    "symbol": "TBBK",
    "name": "THE BANCORP BANK",
-   "days": 2,
-   "max_qty": 528,
-   "max_value": 25666
-  },
-  "TBI": {
-   "symbol": "TBI",
-   "name": "TRUEBLUE, INC.",
    "days": 1,
-   "max_qty": 1,
-   "max_value": 12
+   "max_qty": 297,
+   "max_value": 13095
+  },
+  "TCPC": {
+   "symbol": "TCPC",
+   "name": "BLACKROCK TCP CAP CORP COM (DE",
+   "days": 9,
+   "max_qty": 34778,
+   "max_value": 142938
   },
   "TEAM": {
    "symbol": "TEAM",
    "name": "ATLASSIAN CORP CL A(DE)",
-   "days": 3,
-   "max_qty": 111979,
-   "max_value": 21262573
-  },
-  "TEL": {
-   "symbol": "TEL",
-   "name": "TE CONNECTIVITY PLC ORD SHS",
-   "days": 3,
-   "max_qty": 793,
-   "max_value": 172731
-  },
-  "TENB": {
-   "symbol": "TENB",
-   "name": "TENABLE HLDGS INC COM (DE)",
    "days": 4,
-   "max_qty": 64064,
-   "max_value": 2797675
+   "max_qty": 227572,
+   "max_value": 34122146
   },
-  "TEX": {
-   "symbol": "TEX",
-   "name": "TEREX CORP",
-   "days": 2,
-   "max_qty": 7806,
-   "max_value": 449313
+  "TFSL": {
+   "symbol": "TFSL",
+   "name": "TFS FINANCIAL CORPORATION COM",
+   "days": 6,
+   "max_qty": 508160,
+   "max_value": 7922214
   },
   "TGEN": {
    "symbol": "TGEN",
    "name": "TECOGEN INC NEW",
-   "days": 4,
-   "max_qty": 13901,
-   "max_value": 23632
+   "days": 1,
+   "max_qty": 5009,
+   "max_value": 9367
   },
   "TH": {
    "symbol": "TH",
    "name": "TARGET HOSPITALITY CORP COM (D",
-   "days": 3,
-   "max_qty": 1301,
-   "max_value": 15352
+   "days": 1,
+   "max_qty": 279,
+   "max_value": 3234
   },
-  "THRM": {
-   "symbol": "THRM",
-   "name": "GENTHERM INC COM STK (MI)",
-   "days": 3,
-   "max_qty": 68891,
-   "max_value": 2037796
+  "TISI": {
+   "symbol": "TISI",
+   "name": "TEAM INC COM NEW",
+   "days": 1,
+   "max_qty": 2,
+   "max_value": 47
   },
   "TLSI": {
    "symbol": "TLSI",
    "name": "TRISALUS LIFE SCIENCES INC COM",
-   "days": 3,
-   "max_qty": 58532,
-   "max_value": 147501
+   "days": 5,
+   "max_qty": 4433,
+   "max_value": 10373
   },
   "TLT": {
    "symbol": "TLT",
    "name": "ISHARES BARCLAYS 20+ YEAR TREA",
-   "days": 7,
-   "max_qty": 1412944,
-   "max_value": 115748372
+   "days": 5,
+   "max_qty": 366307,
+   "max_value": 29077450
   },
   "TMC": {
    "symbol": "TMC",
    "name": "TMC THE METALS CO INC COM (CAN",
-   "days": 4,
-   "max_qty": 101885,
-   "max_value": 234335
+   "days": 5,
+   "max_qty": 9117,
+   "max_value": 19237
+  },
+  "TMO": {
+   "symbol": "TMO",
+   "name": "THERMO FISHER SCIENTIFIC INC.",
+   "days": 3,
+   "max_qty": 3929,
+   "max_value": 2721775
   },
   "TMS": {
    "symbol": "TMS",
    "name": "TEAMSHARES INC COM",
-   "days": 6,
-   "max_qty": 15054,
-   "max_value": 85356
-  },
-  "TPST": {
-   "symbol": "TPST",
-   "name": "TEMPEST THERAPEUTICS INC COM N",
-   "days": 1,
-   "max_qty": 6990,
-   "max_value": 2796
-  },
-  "TRAX": {
-   "symbol": "TRAX",
-   "name": "FIRST TRACKS BIOTHERAPEUTICS I",
-   "days": 1,
-   "max_qty": 1673,
-   "max_value": 84537
+   "days": 9,
+   "max_qty": 19142,
+   "max_value": 86139
   },
   "TROX": {
    "symbol": "TROX",
    "name": "TRONOX HLDGS PLC SHS (GBR)",
-   "days": 1,
-   "max_qty": 9088,
-   "max_value": 31444
+   "days": 4,
+   "max_qty": 40340,
+   "max_value": 77453
   },
   "TRTX": {
    "symbol": "TRTX",
    "name": "TPG RE FIN TR INC COM STK (MD)",
-   "days": 2,
-   "max_qty": 26040,
-   "max_value": 175510
+   "days": 4,
+   "max_qty": 21195,
+   "max_value": 134164
   },
-  "TRUP": {
-   "symbol": "TRUP",
-   "name": "TRUPANION INC COM STK (DE)",
-   "days": 2,
-   "max_qty": 750,
-   "max_value": 26625
-  },
-  "TSCO": {
-   "symbol": "TSCO",
-   "name": "TRACTOR SUPPLY CO",
-   "days": 7,
-   "max_qty": 77859,
-   "max_value": 2848082
+  "TSEM": {
+   "symbol": "TSEM",
+   "name": "TOWER SEMICONDUCTOR LTD ORD SH",
+   "days": 3,
+   "max_qty": 60207,
+   "max_value": 7820287
   },
   "TSLA": {
    "symbol": "TSLA",
    "name": "TESLA INC COM STK (TX)",
-   "days": 6,
-   "max_qty": 248071,
-   "max_value": 100176031
+   "days": 9,
+   "max_qty": 373998,
+   "max_value": 145941500
   },
   "TSM": {
    "symbol": "TSM",
    "name": "TAIWAN SEMICON MFG LTD(5COMSH)",
-   "days": 4,
-   "max_qty": 11245,
-   "max_value": 4648121
+   "days": 6,
+   "max_qty": 35217,
+   "max_value": 12399554
   },
   "TTMI": {
    "symbol": "TTMI",
    "name": "TTM TECHNOLOGIES INC",
    "days": 2,
-   "max_qty": 211863,
-   "max_value": 16673618
-  },
-  "TVTX": {
-   "symbol": "TVTX",
-   "name": "TRAVERE THERAPEUTICS INC COM (",
-   "days": 6,
-   "max_qty": 219886,
-   "max_value": 10831584
+   "max_qty": 4550,
+   "max_value": 337064
   },
   "TXN": {
    "symbol": "TXN",
    "name": "TEXAS INSTRUMENTS",
-   "days": 4,
-   "max_qty": 61338,
-   "max_value": 19003126
+   "days": 6,
+   "max_qty": 217624,
+   "max_value": 63369933
   },
   "TXO": {
    "symbol": "TXO",
    "name": "TXO PARTNERS LP COM UNIT REPST",
-   "days": 2,
-   "max_qty": 76373,
-   "max_value": 1069986
-  },
-  "TYL": {
-   "symbol": "TYL",
-   "name": "TYLER TECHNOLOGIES INC",
-   "days": 3,
-   "max_qty": 15614,
-   "max_value": 6644069
-  },
-  "U": {
-   "symbol": "U",
-   "name": "UNITY SOFTWARE INC COM (DE)",
    "days": 4,
-   "max_qty": 92592,
-   "max_value": 4390048
+   "max_qty": 32969,
+   "max_value": 405848
   },
   "UAVS": {
    "symbol": "UAVS",
    "name": "AGEAGLE AERIAL SYS INC NEW COM",
-   "days": 8,
-   "max_qty": 93361,
-   "max_value": 36411
+   "days": 4,
+   "max_qty": 4975,
+   "max_value": 1244
   },
-  "UEIC": {
-   "symbol": "UEIC",
-   "name": "UNIVERSAL ELECTRONICS INC",
+  "UEC": {
+   "symbol": "UEC",
+   "name": "URANIUM ENERGY CORP",
+   "days": 6,
+   "max_qty": 47482,
+   "max_value": 277916
+  },
+  "UMAC": {
+   "symbol": "UMAC",
+   "name": "UNUSUAL MACHS INC NEV COM",
+   "days": 4,
+   "max_qty": 46103,
+   "max_value": 441206
+  },
+  "UMH": {
+   "symbol": "UMH",
+   "name": "UMH PROPERTIES, INC.",
    "days": 1,
-   "max_qty": 483,
-   "max_value": 2980
+   "max_qty": 188,
+   "max_value": 2715
   },
   "UNH": {
    "symbol": "UNH",
    "name": "UNITEDHEALTH GROUP INC",
-   "days": 2,
-   "max_qty": 1679,
-   "max_value": 680213
+   "days": 8,
+   "max_qty": 18958,
+   "max_value": 6563070
   },
   "UNP": {
    "symbol": "UNP",
    "name": "UNION PACIFIC CORPORATION",
-   "days": 3,
-   "max_qty": 80691,
-   "max_value": 24377558
-  },
-  "UPBD": {
-   "symbol": "UPBD",
-   "name": "UPBOUND GRP INC COM",
    "days": 4,
-   "max_qty": 15674,
-   "max_value": 396082
+   "max_qty": 25995,
+   "max_value": 7554927
   },
   "UPST": {
    "symbol": "UPST",
    "name": "UPSTART HLDGS INC COM",
-   "days": 6,
-   "max_qty": 324009,
-   "max_value": 6661625
+   "days": 8,
+   "max_qty": 26264,
+   "max_value": 461721
   },
-  "USAC": {
-   "symbol": "USAC",
-   "name": "USA COMPRESSION PARTNERS LP CO",
+  "URSB": {
+   "symbol": "URSB",
+   "name": "URSB BANCORP INC COM",
+   "days": 1,
+   "max_qty": 100,
+   "max_value": 1500
+  },
+  "UVV": {
+   "symbol": "UVV",
+   "name": "UNIVERSAL CORP (HOLDING CO)",
    "days": 2,
-   "max_qty": 91740,
-   "max_value": 2340287
+   "max_qty": 20736,
+   "max_value": 668736
+  },
+  "UWHR": {
+   "symbol": "UWHR",
+   "name": "UWHARRIE CAP CORP",
+   "days": 2,
+   "max_qty": 9,
+   "max_value": 123
+  },
+  "UXIN": {
+   "symbol": "UXIN",
+   "name": "UXIN LTD ADS NEW 2023",
+   "days": 3,
+   "max_qty": 357,
+   "max_value": 232
   },
   "V": {
    "symbol": "V",
    "name": "VISA INC CLASS A COM",
    "days": 9,
-   "max_qty": 17618,
-   "max_value": 7437615
+   "max_qty": 22216,
+   "max_value": 8936386
   },
   "VANI": {
    "symbol": "VANI",
    "name": "VIVANI MED INC COM (DE)",
    "days": 3,
-   "max_qty": 191928,
-   "max_value": 188089
+   "max_qty": 3849,
+   "max_value": 3931
   },
-  "VENU": {
-   "symbol": "VENU",
-   "name": "VENU HLDG CORP COM",
-   "days": 4,
-   "max_qty": 14852,
-   "max_value": 18565
-  },
-  "VICI": {
-   "symbol": "VICI",
-   "name": "VICI PPTYS INC",
-   "days": 4,
-   "max_qty": 135786,
-   "max_value": 3428596
-  },
-  "VISN": {
-   "symbol": "VISN",
-   "name": "VISTANCE NETWORKS, INC. COMMON",
-   "days": 5,
-   "max_qty": 1542458,
-   "max_value": 6354927
-  },
-  "VST": {
-   "symbol": "VST",
-   "name": "VISTRA CORP",
-   "days": 4,
-   "max_qty": 18731,
-   "max_value": 2508456
-  },
-  "VTMX": {
-   "symbol": "VTMX",
-   "name": "VESTA REAL ESTATE CORP ADS (ME",
-   "days": 1,
-   "max_qty": 4513,
-   "max_value": 170907
-  },
-  "VVV": {
-   "symbol": "VVV",
-   "name": "VALVOLINE INC COM (KY)",
-   "days": 4,
-   "max_qty": 6663,
-   "max_value": 229007
+  "VNET": {
+   "symbol": "VNET",
+   "name": "VNET GROUP, INC. AMERICAN DEPO",
+   "days": 2,
+   "max_qty": 255,
+   "max_value": 673
   },
   "VZ": {
    "symbol": "VZ",
    "name": "VERIZON COMMUNICATIONS",
    "days": 4,
-   "max_qty": 77940,
-   "max_value": 3632004
+   "max_qty": 11421,
+   "max_value": 529478
   },
   "WCC": {
    "symbol": "WCC",
    "name": "WESCO INTERNATIONAL INC",
-   "days": 2,
-   "max_qty": 5679,
-   "max_value": 1798653
-  },
-  "WDC": {
-   "symbol": "WDC",
-   "name": "WESTERN DIGITAL CORP",
-   "days": 5,
-   "max_qty": 7919,
-   "max_value": 2119362
-  },
-  "WEC": {
-   "symbol": "WEC",
-   "name": "WEC ENERGY GROUP INC COM STK (",
-   "days": 3,
-   "max_qty": 1065922,
-   "max_value": 125213857
+   "days": 1,
+   "max_qty": 187,
+   "max_value": 60175
   },
   "WFC": {
    "symbol": "WFC",
    "name": "WELLS FARGO & CO(NEW)",
-   "days": 4,
-   "max_qty": 38361,
-   "max_value": 3291374
+   "days": 3,
+   "max_qty": 79537,
+   "max_value": 6544304
   },
-  "WMB": {
-   "symbol": "WMB",
-   "name": "WILLIAMS COMPANIES",
-   "days": 4,
-   "max_qty": 513276,
-   "max_value": 35374982
+  "WKHS": {
+   "symbol": "WKHS",
+   "name": "WORKHORSE GROUP INC COM PAR VA",
+   "days": 9,
+   "max_qty": 34281,
+   "max_value": 68562
   },
   "WMT": {
    "symbol": "WMT",
    "name": "WAL-MART INC (DE)",
-   "days": 6,
-   "max_qty": 660154,
-   "max_value": 82961553
+   "days": 10,
+   "max_qty": 200464,
+   "max_value": 25649369
+  },
+  "WSFS": {
+   "symbol": "WSFS",
+   "name": "WSFS FINL CORP",
+   "days": 3,
+   "max_qty": 2646,
+   "max_value": 211839
+  },
+  "WVVI": {
+   "symbol": "WVVI",
+   "name": "WILLAMETTE VALLEY VINEYRDS INC",
+   "days": 1,
+   "max_qty": 1,
+   "max_value": 2
   },
   "WW": {
    "symbol": "WW",
    "name": "WW INTL INC COM NEW",
    "days": 2,
-   "max_qty": 9743,
-   "max_value": 127146
+   "max_qty": 673,
+   "max_value": 5222
+  },
+  "WWB": {
+   "symbol": "WWB",
+   "name": "WINDWARD BIO GROUP AG COM SHS",
+   "days": 8,
+   "max_qty": 20658,
+   "max_value": 588753
+  },
+  "XBP": {
+   "symbol": "XBP",
+   "name": "XBP GLOBAL HOLDINGS, INC. COMM",
+   "days": 2,
+   "max_qty": 346,
+   "max_value": 803
   },
   "XGPU": {
    "symbol": "XGPU",
    "name": "RELIANCE GLOBAL GROUP INC COM",
    "days": 2,
-   "max_qty": 5193,
-   "max_value": 10386
+   "max_qty": 6547,
+   "max_value": 11588
   },
   "XLB": {
    "symbol": "XLB",
    "name": "SELECT SECTOR SPDR TR STATE ST",
-   "days": 8,
-   "max_qty": 1282654,
-   "max_value": 69135051
+   "days": 7,
+   "max_qty": 473199,
+   "max_value": 24057437
   },
   "XLC": {
    "symbol": "XLC",
    "name": "SELECT SECTOR SPDR TR STATE ST",
-   "days": 7,
-   "max_qty": 147867,
-   "max_value": 16058356
+   "days": 5,
+   "max_qty": 231450,
+   "max_value": 24390201
   },
   "XLE": {
    "symbol": "XLE",
    "name": "SELECT SECTOR SPDR TR STATE ST",
-   "days": 7,
-   "max_qty": 1317680,
-   "max_value": 83501382
+   "days": 9,
+   "max_qty": 1093560,
+   "max_value": 66481405
   },
   "XLF": {
    "symbol": "XLF",
    "name": "SELECT SECTOR SPDR TR STATE ST",
-   "days": 8,
-   "max_qty": 1636843,
-   "max_value": 94118472
+   "days": 5,
+   "max_qty": 1181216,
+   "max_value": 64458957
   },
   "XLI": {
    "symbol": "XLI",
    "name": "SELECT SECTOR SPDR TR STATE ST",
    "days": 8,
-   "max_qty": 433592,
-   "max_value": 74131224
+   "max_qty": 62468,
+   "max_value": 10348449
   },
   "XLK": {
    "symbol": "XLK",
    "name": "SELECT SECTOR SPDR TR STATE ST",
-   "days": 4,
-   "max_qty": 69988,
-   "max_value": 11364651
+   "days": 8,
+   "max_qty": 120969,
+   "max_value": 19003020
   },
   "XLP": {
    "symbol": "XLP",
    "name": "STATE STREET CONSUMER STAPLES",
-   "days": 8,
-   "max_qty": 2327918,
-   "max_value": 209698853
+   "days": 9,
+   "max_qty": 2620644,
+   "max_value": 235491070
   },
   "XLRE": {
    "symbol": "XLRE",
    "name": "SELECT SECTOR SPDR TR STATE ST",
-   "days": 6,
-   "max_qty": 21687,
-   "max_value": 946421
+   "days": 9,
+   "max_qty": 39126,
+   "max_value": 1731326
   },
   "XLU": {
    "symbol": "XLU",
    "name": "SELECT SECTOR SPDR TR STATE ST",
-   "days": 8,
-   "max_qty": 641889,
-   "max_value": 27793794
+   "days": 7,
+   "max_qty": 1421951,
+   "max_value": 62736478
   },
   "XLV": {
    "symbol": "XLV",
    "name": "SELECT SECTOR SPDR TR ST ST HE",
-   "days": 6,
-   "max_qty": 214233,
-   "max_value": 40239384
+   "days": 7,
+   "max_qty": 91662,
+   "max_value": 16246173
   },
   "XLY": {
    "symbol": "XLY",
    "name": "STATE STREET CONSUMER DISCRETI",
-   "days": 6,
-   "max_qty": 99704,
-   "max_value": 12063187
+   "days": 4,
+   "max_qty": 697119,
+   "max_value": 81514125
   },
   "XOM": {
    "symbol": "XOM",
    "name": "EXXONMOBIL HLDGS CORPORATION",
-   "days": 9,
-   "max_qty": 207347,
-   "max_value": 35203374
+   "days": 8,
+   "max_qty": 1761669,
+   "max_value": 278484636
+  },
+  "XPEV": {
+   "symbol": "XPEV",
+   "name": "XPENG INC.ADS",
+   "days": 5,
+   "max_qty": 222019,
+   "max_value": 1927125
+  },
+  "XRN": {
+   "symbol": "XRN",
+   "name": "CHIRON REAL ESTATE INC",
+   "days": 1,
+   "max_qty": 410,
+   "max_value": 10578
   },
   "XYL": {
    "symbol": "XYL",
    "name": "XYLEM INC COM STK",
-   "days": 6,
-   "max_qty": 197816,
-   "max_value": 18814280
-  },
-  "YUMC": {
-   "symbol": "YUMC",
-   "name": "YUM CHINA HLDGS INC COM (DE)",
-   "days": 5,
-   "max_qty": 144042,
-   "max_value": 6781497
+   "days": 2,
+   "max_qty": 1627,
+   "max_value": 153231
   },
   "Z": {
    "symbol": "Z",
    "name": "ZILLOW GROUP INC CL C CAP STK",
-   "days": 2,
-   "max_qty": 15,
-   "max_value": 454
-  },
-  "ZIM": {
-   "symbol": "ZIM",
-   "name": "ZIM INTEGRATED SHIPPING SERVIC",
-   "days": 2,
-   "max_qty": 11029,
-   "max_value": 302525
-  },
-  "ZIP": {
-   "symbol": "ZIP",
-   "name": "ZIPRECRUITER INC CL A",
    "days": 4,
-   "max_qty": 42281,
-   "max_value": 250304
-  },
-  "ZTS": {
-   "symbol": "ZTS",
-   "name": "ZOETIS INC. CLASS A COM STK",
-   "days": 3,
-   "max_qty": 508,
-   "max_value": 42144
-  },
-  "ZVRA": {
-   "symbol": "ZVRA",
-   "name": "ZEVRA THERAPEUTICS INC COM NEW",
-   "days": 2,
-   "max_qty": 1393,
-   "max_value": 16911
+   "max_qty": 9577,
+   "max_value": 291141
   }
  }
 }
