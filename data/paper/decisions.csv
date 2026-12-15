@@ -815,3 +815,54 @@ date,strategy,symbol,decision,rsi,reason
 2026-12-12,insider_cluster2_smallcap,DEI,NO_TRADE,50.0,not a smaller company (trades $24M a day)
 2026-12-12,research_setup,QTRX,NO_TRADE,45.9,already 4 positions in the same industry (Laboratory Analytical Instruments)
 2026-12-12,research_setup_trend,QTRX,NO_TRADE,45.9,"trend brake: the S&P 500 (704) is below its 200-day average (733), so no new entries"
+2026-12-15,insider_cluster3,TRBG,NO_TRADE,51.5,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-15,insider_cluster3,CLF,NO_TRADE,37.9,all 50 slots are full
+2026-12-15,insider_cluster3,PESI,NO_TRADE,36.6,all 50 slots are full
+2026-12-15,insider_cluster3,OSTX,NO_TRADE,43.3,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-15,insider_cluster3,BG,NO_TRADE,39.2,all 50 slots are full
+2026-12-15,insider_cluster3,ETD,NO_TRADE,31.5,all 50 slots are full
+2026-12-15,insider_cluster3,UEC,NO_TRADE,33.4,all 50 slots are full
+2026-12-15,insider_cluster3,USCB,NO_TRADE,16.9,all 50 slots are full
+2026-12-15,insider_cluster3,YPF,NO_TRADE,36.4,all 50 slots are full
+2026-12-15,insider_big_250k,BKV,NO_TRADE,21.2,all 50 slots are full
+2026-12-15,insider_big_250k,MELI,NO_TRADE,42.5,all 50 slots are full
+2026-12-15,insider_big_250k,GLPI,NO_TRADE,45.4,all 50 slots are full
+2026-12-15,insider_big_250k,UTI,NO_TRADE,57.0,all 50 slots are full
+2026-12-15,insider_big_250k,CLF,NO_TRADE,37.9,all 50 slots are full
+2026-12-15,insider_big_250k,GAME,NO_TRADE,34.3,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-15,insider_big_250k,VYLR,NO_TRADE,39.3,all 50 slots are full
+2026-12-15,insider_big_250k,NKLR,NO_TRADE,29.8,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-15,insider_big_250k,SF,NO_TRADE,26.3,all 50 slots are full
+2026-12-15,insider_big_250k,GAIIX,NO_TRADE,83.1,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-15,congress_cluster3,AMZN,TRADE,46.7,"3 members bought within 60 days. Bought $1,992 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 253.02; RSI 47 is neutral"
+2026-12-15,congress_cluster3,MRVL,TRADE,45.0,"3 members bought within 60 days. Bought $1,992 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 151.68; RSI 45 is neutral"
+2026-12-15,congress_cluster3,PFE,TRADE,40.8,"3 members bought within 60 days. Bought $1,991 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 27.69; RSI 41 is neutral"
+2026-12-15,terminal_top_signals,ELWT,NO_TRADE,31.2,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-15,terminal_top_signals,CLF,TRADE,37.9,"score 13: 3 insiders bought $2,316,501 in 30 days (last 2026-12-10); Chairman and CEO GONCALVES LOURENCO bought $1,112,870 on 2026-12-10. Bought $1,891 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 10.38; RSI 38 is neutral"
+2026-12-15,terminal_top_signals,BKV,NO_TRADE,21.2,RSI 21 is below 30: oversold with no strong contrarian reason
+2026-12-15,terminal_top_signals,ECF,NO_TRADE,41.8,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-15,terminal_top_signals,PFLT,TRADE,42.3,"score 12: 2 insiders bought $691,225 in 30 days (last 2026-12-08); Chairman and CEO PENN ARTHUR H bought $130,554 on 2026-12-02. Bought $1,890 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 6.26; RSI 42 is neutral"
+2026-12-15,terminal_top_signals,UEC,TRADE,33.4,"score 11: 3 insiders bought $252,255 in 30 days (last 2026-12-11); President and CEO Adnani Amir bought $125,000 on 2026-12-11. Bought $1,891 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 5.27; RSI 33 is neutral"
+2026-12-15,terminal_top_signals,OIG,TRADE,47.3,"score 10: 2 insiders bought $1,666,518 in 30 days (last 2026-12-09); Director DEUTSCH ROBERT V bought $100,500 on 2026-12-09. Bought $1,891 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 9.79; RSI 47 is neutral"
+2026-12-15,insider_cluster2_smallcap,BY,NO_TRADE,28.4,already 4 positions in the same industry (State Commercial Banks)
+2026-12-15,insider_cluster2_smallcap,BKV,NO_TRADE,21.2,not a smaller company (trades $38M a day)
+2026-12-15,insider_cluster2_smallcap,TRBG,NO_TRADE,51.5,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-15,insider_cluster2_smallcap,WY,NO_TRADE,50.8,not a smaller company (trades $211M a day)
+2026-12-15,insider_cluster2_smallcap,CLF,NO_TRADE,37.9,not a smaller company (trades $183M a day)
+2026-12-15,insider_cluster2_smallcap,OSTX,NO_TRADE,43.3,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-15,insider_cluster2_smallcap,CMCL,TRADE,47.4,"2 insiders each bought $25k+ within 30 days. Bought $1,918 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 18.43; RSI 47 is neutral"
+2026-12-15,insider_cluster2_smallcap,AROW,NO_TRADE,26.0,already 4 positions in the same industry (National Commercial Banks)
+2026-12-15,insider_cluster2_smallcap,MPB,NO_TRADE,19.0,already 4 positions in the same industry (State Commercial Banks)
+2026-12-15,insider_cluster2_smallcap,UEC,NO_TRADE,33.4,not a smaller company (trades $71M a day)
+2026-12-15,insider_cluster2_smallcap,USCB,NO_TRADE,16.9,already 4 positions in the same industry (State Commercial Banks)
+2026-12-15,insider_cluster2_smallcap,YPF,NO_TRADE,36.4,not a smaller company (trades $76M a day)
+2026-12-15,insider_cluster2_smallcap,PFLT,TRADE,42.3,"2 insiders each bought $25k+ within 30 days. Bought $1,917 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 6.26; RSI 42 is neutral"
+2026-12-15,insider_cluster2_smallcap,AVD,NO_TRADE,39.9,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-15,research_setup,BY,NO_TRADE,28.4,already 4 positions in the same industry (State Commercial Banks)
+2026-12-15,research_setup,MPB,NO_TRADE,19.0,already 4 positions in the same industry (State Commercial Banks)
+2026-12-15,research_setup,PFLT,TRADE,42.3,"research setup: 2 insiders bought $691,225 in total within 30 days (Briones Jose A, PENN ARTHUR H); 2 officers or directors each bought $25k+. Bought $1,953 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 6.26; RSI 42 is neutral"
+2026-12-15,research_setup,USCB,NO_TRADE,16.9,already 4 positions in the same industry (State Commercial Banks)
+2026-12-15,research_setup_trend,BY,NO_TRADE,28.4,"trend brake: the S&P 500 (705) is below its 200-day average (733), so no new entries"
+2026-12-15,research_setup_trend,MPB,NO_TRADE,19.0,"trend brake: the S&P 500 (705) is below its 200-day average (733), so no new entries"
+2026-12-15,research_setup_trend,PFLT,NO_TRADE,42.3,"trend brake: the S&P 500 (705) is below its 200-day average (733), so no new entries"
+2026-12-15,research_setup_trend,USCB,NO_TRADE,16.9,"trend brake: the S&P 500 (705) is below its 200-day average (733), so no new entries"
