@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 66,
+ "runs": 67,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -2426,6 +2426,18 @@
      "signal": "2026-12-15",
      "event": "2026-12-11",
      "note": "Kummeth Charles R. (Director) bought $944,839"
+    },
+    {
+     "sym": "LMND",
+     "signal": "2026-12-15",
+     "event": "2026-12-14",
+     "note": "Wininger Shai (President) bought $1,010,240"
+    },
+    {
+     "sym": "CHMG",
+     "signal": "2026-12-15",
+     "event": "2026-12-14",
+     "note": "STREETER JEFFREY B (Director) bought $423,132"
     }
    ],
    "closed": [],
@@ -2725,7 +2737,9 @@
     "BGH": "2026-12-15",
     "CECO": "2026-12-15",
     "LOGC": "2026-12-15",
-    "QSI": "2026-12-15"
+    "QSI": "2026-12-15",
+    "LMND": "2026-12-15",
+    "CHMG": "2026-12-15"
    },
    "events": [
     {
@@ -4341,7 +4355,7 @@
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -1.62,
+   "drawdown_pct": -1.66,
    "paused": false
   },
   "congress_big_100k": {
@@ -7428,7 +7442,7 @@
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -6.57,
+   "drawdown_pct": -6.56,
    "paused": false
   },
   "spy_benchmark": {
@@ -9578,7 +9592,7 @@
     ]
    ],
    "started": "2026-11-02",
-   "drawdown_pct": -5.85,
+   "drawdown_pct": -5.84,
    "paused": false
   },
   "research_setup": {
@@ -10424,7 +10438,7 @@
     ]
    ],
    "started": "2026-11-04",
-   "drawdown_pct": -4.01,
+   "drawdown_pct": -3.97,
    "paused": false
   },
   "research_setup_trend": {
@@ -11120,7 +11134,7 @@
    "paused": false
   }
  },
- "updated": "2026-12-15T15:43:02+00:00",
+ "updated": "2026-12-15T16:48:53+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
@@ -12797,6 +12811,14 @@
   "SYM": {
    "sic": "35",
    "name": "General Industrial Machinery & Equipment, NEC"
+  },
+  "LMND": {
+   "sic": "63",
+   "name": "Fire, Marine & Casualty Insurance"
+  },
+  "CHMG": {
+   "sic": "60",
+   "name": "State Commercial Banks"
   }
  }
 }
