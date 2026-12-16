@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 67,
+ "runs": 68,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -726,6 +726,36 @@
      "signal": "2026-12-15",
      "event": "2026-12-11",
      "note": "4 insiders bought within 30 days"
+    },
+    {
+     "sym": "CAPL",
+     "signal": "2026-12-16",
+     "event": "2026-12-15",
+     "note": "4 insiders bought within 30 days"
+    },
+    {
+     "sym": "LOVE",
+     "signal": "2026-12-16",
+     "event": "2026-12-15",
+     "note": "3 insiders bought within 30 days"
+    },
+    {
+     "sym": "FLNT",
+     "signal": "2026-12-16",
+     "event": "2026-12-14",
+     "note": "3 insiders bought within 30 days"
+    },
+    {
+     "sym": "HBCP",
+     "signal": "2026-12-16",
+     "event": "2026-12-15",
+     "note": "3 insiders bought within 30 days"
+    },
+    {
+     "sym": "COFS",
+     "signal": "2026-12-16",
+     "event": "2026-12-14",
+     "note": "3 insiders bought within 30 days"
     }
    ],
    "closed": [],
@@ -911,7 +941,14 @@
     "LFMD": "2026-12-15",
     "UPST": "2026-12-15",
     "GRNT": "2026-12-15",
-    "ZEO": "2026-12-15"
+    "ZEO": "2026-12-15",
+    "EMYB": "2026-12-16",
+    "CAPL": "2026-12-16",
+    "LOVE": "2026-12-16",
+    "MBBC": "2026-12-16",
+    "FLNT": "2026-12-16",
+    "HBCP": "2026-12-16",
+    "COFS": "2026-12-16"
    },
    "events": [
     {
@@ -2438,6 +2475,30 @@
      "signal": "2026-12-15",
      "event": "2026-12-14",
      "note": "STREETER JEFFREY B (Director) bought $423,132"
+    },
+    {
+     "sym": "ILPT",
+     "signal": "2026-12-16",
+     "event": "2026-12-14",
+     "note": "PORTNOY ADAM D. (Director) bought $561,062"
+    },
+    {
+     "sym": "SEVN",
+     "signal": "2026-12-16",
+     "event": "2026-12-15",
+     "note": "PORTNOY ADAM D. (Director) bought $266,040"
+    },
+    {
+     "sym": "LADR",
+     "signal": "2026-12-16",
+     "event": "2026-12-14",
+     "note": "Durst Douglas (Director) bought $797,400"
+    },
+    {
+     "sym": "FLG",
+     "signal": "2026-12-16",
+     "event": "2026-12-15",
+     "note": "Liberty 77 Capital L.P. (Director) bought $31,775,535"
     }
    ],
    "closed": [],
@@ -2739,7 +2800,14 @@
     "LOGC": "2026-12-15",
     "QSI": "2026-12-15",
     "LMND": "2026-12-15",
-    "CHMG": "2026-12-15"
+    "CHMG": "2026-12-15",
+    "GEV": "2026-12-16",
+    "TFIN": "2026-12-16",
+    "PROK": "2026-12-16",
+    "ILPT": "2026-12-16",
+    "SEVN": "2026-12-16",
+    "LADR": "2026-12-16",
+    "FLG": "2026-12-16"
    },
    "events": [
     {
@@ -5208,6 +5276,48 @@
      "signal": "2026-12-15",
      "event": "2026-12-15",
      "note": "score 9: 3 insiders bought $148,547 in 30 days (last 2026-11-30)"
+    },
+    {
+     "sym": "EMYB",
+     "signal": "2026-12-16",
+     "event": "2026-12-16",
+     "note": "score 15: 5 insiders bought $71,886 in 30 days (last 2026-12-11)"
+    },
+    {
+     "sym": "CAPL",
+     "signal": "2026-12-16",
+     "event": "2026-12-16",
+     "note": "score 14: 4 insiders bought $387,716 in 30 days (last 2026-12-15); Director Topper Joseph V. Jr. bought $190,073 on 2026-12-14"
+    },
+    {
+     "sym": "FLNT",
+     "signal": "2026-12-16",
+     "event": "2026-12-16",
+     "note": "score 12: 4 insiders bought $107,176 in 30 days (last 2026-12-14)"
+    },
+    {
+     "sym": "PROK",
+     "signal": "2026-12-16",
+     "event": "2026-12-16",
+     "note": "score 10: 2 insiders bought $38,749,998 in 30 days (last 2026-12-11); Director Legorreta Pablo G. bought $28,749,998 on 2026-12-11"
+    },
+    {
+     "sym": "HBCP",
+     "signal": "2026-12-16",
+     "event": "2026-12-16",
+     "note": "score 9: 3 insiders bought $399,681 in 30 days (last 2026-12-15)"
+    },
+    {
+     "sym": "COFS",
+     "signal": "2026-12-16",
+     "event": "2026-12-16",
+     "note": "score 9: 3 insiders bought $197,669 in 30 days (last 2026-12-14)"
+    },
+    {
+     "sym": "TRIN",
+     "signal": "2026-12-16",
+     "event": "2026-12-16",
+     "note": "score 9: 3 insiders bought $175,702 in 30 days (last 2026-12-14)"
     }
    ],
    "closed": [
@@ -6315,7 +6425,14 @@
     "SKYD": "2026-12-15",
     "PRFX": "2026-12-15",
     "ETD": "2026-12-15",
-    "SRTA": "2026-12-15"
+    "SRTA": "2026-12-15",
+    "EMYB": "2026-12-16",
+    "CAPL": "2026-12-16",
+    "FLNT": "2026-12-16",
+    "PROK": "2026-12-16",
+    "HBCP": "2026-12-16",
+    "COFS": "2026-12-16",
+    "TRIN": "2026-12-16"
    },
    "events": [
     {
@@ -8323,6 +8440,24 @@
      "signal": "2026-12-15",
      "event": "2026-12-11",
      "note": "2 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "CAPL",
+     "signal": "2026-12-16",
+     "event": "2026-12-15",
+     "note": "3 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "CVGI",
+     "signal": "2026-12-16",
+     "event": "2026-12-14",
+     "note": "2 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "COFS",
+     "signal": "2026-12-16",
+     "event": "2026-12-14",
+     "note": "2 insiders each bought $25k+ within 30 days"
     }
    ],
    "closed": [],
@@ -8570,7 +8705,11 @@
     "LFMD": "2026-12-15",
     "GRNT": "2026-12-15",
     "CECO": "2026-12-15",
-    "LOGC": "2026-12-15"
+    "LOGC": "2026-12-15",
+    "CAPL": "2026-12-16",
+    "CVGI": "2026-12-16",
+    "TRIN": "2026-12-16",
+    "COFS": "2026-12-16"
    },
    "events": [
     {
@@ -10025,6 +10164,18 @@
      "signal": "2026-12-15",
      "event": "2026-12-11",
      "note": "research setup: 4 insiders bought $216,543 in total within 30 days (Kettler Ronald Kyle, MCCARTNEY JOHN, Miller Matthew Reade, Perry Griffin); 3 officers or"
+    },
+    {
+     "sym": "COFS",
+     "signal": "2026-12-16",
+     "event": "2026-12-14",
+     "note": "research setup: 3 insiders bought $197,669 in total within 30 days (Burke Michael J. Jr., Burrough Eric E, McConnell Gregory A); 2 officers or directors eac"
+    },
+    {
+     "sym": "CVGI",
+     "signal": "2026-12-16",
+     "event": "2026-12-14",
+     "note": "research setup: 2 insiders bought $123,100 in total within 30 days (Levy Ari B., Niew Jeffrey); 2 officers or directors each bought $25k+"
     }
    ],
    "closed": [],
@@ -10088,7 +10239,11 @@
     "USCB": "2026-12-12",
     "FRME": "2026-12-15",
     "LOGC": "2026-12-15",
-    "GRNT": "2026-12-15"
+    "GRNT": "2026-12-15",
+    "LFMD": "2026-12-16",
+    "COFS": "2026-12-16",
+    "ETD": "2026-12-16",
+    "CVGI": "2026-12-16"
    },
    "events": [
     {
@@ -10717,6 +10872,18 @@
      "signal": "2026-12-15",
      "event": "2026-12-11",
      "note": "research setup: 4 insiders bought $216,543 in total within 30 days (Kettler Ronald Kyle, MCCARTNEY JOHN, Miller Matthew Reade, Perry Griffin); 3 officers or"
+    },
+    {
+     "sym": "COFS",
+     "signal": "2026-12-16",
+     "event": "2026-12-14",
+     "note": "research setup: 3 insiders bought $197,669 in total within 30 days (Burke Michael J. Jr., Burrough Eric E, McConnell Gregory A); 2 officers or directors eac"
+    },
+    {
+     "sym": "CVGI",
+     "signal": "2026-12-16",
+     "event": "2026-12-14",
+     "note": "research setup: 2 insiders bought $123,100 in total within 30 days (Levy Ari B., Niew Jeffrey); 2 officers or directors each bought $25k+"
     }
    ],
    "closed": [],
@@ -10780,7 +10947,11 @@
     "USCB": "2026-12-12",
     "FRME": "2026-12-15",
     "LOGC": "2026-12-15",
-    "GRNT": "2026-12-15"
+    "GRNT": "2026-12-15",
+    "LFMD": "2026-12-16",
+    "COFS": "2026-12-16",
+    "ETD": "2026-12-16",
+    "CVGI": "2026-12-16"
    },
    "events": [
     {
@@ -11134,7 +11305,7 @@
    "paused": false
   }
  },
- "updated": "2026-12-15T16:48:53+00:00",
+ "updated": "2026-12-16T09:37:30+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
@@ -12819,6 +12990,46 @@
   "CHMG": {
    "sic": "60",
    "name": "State Commercial Banks"
+  },
+  "LOVE": {
+   "sic": "57",
+   "name": "Retail-Furniture Stores"
+  },
+  "CVGI": {
+   "sic": "37",
+   "name": "Motor Vehicle Parts & Accessories"
+  },
+  "FLG": {
+   "sic": "60",
+   "name": "Savings Institutions, Not Federally Chartered"
+  },
+  "EMYB": {
+   "sic": "60",
+   "name": "State Commercial Banks"
+  },
+  "LADR": {
+   "sic": "67",
+   "name": "Real Estate Investment Trusts"
+  },
+  "FLNT": {
+   "sic": "73",
+   "name": "Services-Advertising"
+  },
+  "ILPT": {
+   "sic": "67",
+   "name": "Real Estate Investment Trusts"
+  },
+  "COFS": {
+   "sic": "60",
+   "name": "State Commercial Banks"
+  },
+  "PROK": {
+   "sic": "28",
+   "name": "Biological Products, (No Diagnostic Substances)"
+  },
+  "CAPL": {
+   "sic": "51",
+   "name": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)"
   }
  }
 }
