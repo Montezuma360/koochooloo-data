@@ -1,21 +1,17 @@
 {
- "report_date": "2026-12-08",
+ "report_date": "2026-12-14",
  "note": "Weekly CFTC positioning. percentile_3y near 100 means hedge funds are the most bullish they have been in 3 years; near 0 the most bearish. Extremes often come before reversals.",
  "markets": [
   {
    "code": "133741",
    "market": "Bitcoin (CME)",
    "who": "hedge funds (leveraged money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -2688,
+   "report_date": "2026-12-14",
+   "net_contracts": -2689,
    "net_pct_of_open_interest": -14.2,
-   "change_1w": -1820,
-   "percentile_3y": 97,
+   "change_1w": -1,
+   "percentile_3y": 96,
    "history": [
-    [
-     "2025-12-16",
-     -12543
-    ],
     [
      "2025-12-23",
      -11251
@@ -219,6 +215,10 @@
     [
      "2026-12-08",
      -2688
+    ],
+    [
+     "2026-12-14",
+     -2689
     ]
    ]
   },
@@ -226,16 +226,12 @@
    "code": "096742",
    "market": "British pound",
    "who": "hedge funds (leveraged money)",
-   "report_date": "2026-12-08",
-   "net_contracts": 7144,
-   "net_pct_of_open_interest": 2.2,
-   "change_1w": -13549,
-   "percentile_3y": 7,
+   "report_date": "2026-12-14",
+   "net_contracts": -6549,
+   "net_pct_of_open_interest": -1.9,
+   "change_1w": -13693,
+   "percentile_3y": 2,
    "history": [
-    [
-     "2025-12-16",
-     14548
-    ],
     [
      "2025-12-23",
      18835
@@ -439,6 +435,10 @@
     [
      "2026-12-08",
      7144
+    ],
+    [
+     "2026-12-14",
+     -6549
     ]
    ]
   },
@@ -446,16 +446,12 @@
    "code": "085692",
    "market": "Copper",
    "who": "hedge funds (managed money)",
-   "report_date": "2026-12-08",
-   "net_contracts": 23426,
-   "net_pct_of_open_interest": 8.1,
-   "change_1w": 5085,
-   "percentile_3y": 35,
+   "report_date": "2026-12-14",
+   "net_contracts": 23183,
+   "net_pct_of_open_interest": 7.9,
+   "change_1w": -243,
+   "percentile_3y": 34,
    "history": [
-    [
-     "2025-12-16",
-     75134
-    ],
     [
      "2025-12-23",
      75619
@@ -659,6 +655,10 @@
     [
      "2026-12-08",
      23426
+    ],
+    [
+     "2026-12-14",
+     23183
     ]
    ]
   },
@@ -666,16 +666,12 @@
    "code": "067651",
    "market": "Crude oil (WTI)",
    "who": "hedge funds (managed money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -5920,
-   "net_pct_of_open_interest": -0.3,
-   "change_1w": -17882,
+   "report_date": "2026-12-14",
+   "net_contracts": -7675,
+   "net_pct_of_open_interest": -0.4,
+   "change_1w": -1755,
    "percentile_3y": 6,
    "history": [
-    [
-     "2025-12-16",
-     74
-    ],
     [
      "2025-12-23",
      11360
@@ -879,6 +875,10 @@
     [
      "2026-12-08",
      -5920
+    ],
+    [
+     "2026-12-14",
+     -7675
     ]
    ]
   },
@@ -886,16 +886,12 @@
    "code": "099741",
    "market": "Euro",
    "who": "hedge funds (leveraged money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -81580,
-   "net_pct_of_open_interest": -8.9,
-   "change_1w": -18879,
-   "percentile_3y": 1,
+   "report_date": "2026-12-14",
+   "net_contracts": -76438,
+   "net_pct_of_open_interest": -7.6,
+   "change_1w": 5142,
+   "percentile_3y": 3,
    "history": [
-    [
-     "2025-12-16",
-     51301
-    ],
     [
      "2025-12-23",
      56107
@@ -1099,6 +1095,10 @@
     [
      "2026-12-08",
      -81580
+    ],
+    [
+     "2026-12-14",
+     -76438
     ]
    ]
   },
@@ -1106,16 +1106,12 @@
    "code": "088691",
    "market": "Gold",
    "who": "hedge funds (managed money)",
-   "report_date": "2026-12-08",
-   "net_contracts": 98851,
-   "net_pct_of_open_interest": 28.0,
-   "change_1w": 6557,
-   "percentile_3y": 18,
+   "report_date": "2026-12-14",
+   "net_contracts": 107629,
+   "net_pct_of_open_interest": 29.5,
+   "change_1w": 8778,
+   "percentile_3y": 29,
    "history": [
-    [
-     "2025-12-16",
-     132596
-    ],
     [
      "2025-12-23",
      136270
@@ -1319,6 +1315,10 @@
     [
      "2026-12-08",
      98851
+    ],
+    [
+     "2026-12-14",
+     107629
     ]
    ]
   },
@@ -1326,16 +1326,12 @@
    "code": "097741",
    "market": "Japanese yen",
    "who": "hedge funds (leveraged money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -644,
-   "net_pct_of_open_interest": -0.1,
-   "change_1w": 24868,
-   "percentile_3y": 85,
+   "report_date": "2026-12-14",
+   "net_contracts": -20884,
+   "net_pct_of_open_interest": -4.4,
+   "change_1w": -20240,
+   "percentile_3y": 73,
    "history": [
-    [
-     "2025-12-16",
-     -82640
-    ],
     [
      "2025-12-23",
      -78156
@@ -1539,6 +1535,10 @@
     [
      "2026-12-08",
      -644
+    ],
+    [
+     "2026-12-14",
+     -20884
     ]
    ]
   },
@@ -1546,16 +1546,12 @@
    "code": "209742",
    "market": "Nasdaq-100 (mini)",
    "who": "hedge funds (leveraged money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -830,
-   "net_pct_of_open_interest": -0.3,
-   "change_1w": 17231,
-   "percentile_3y": 91,
+   "report_date": "2026-12-14",
+   "net_contracts": -3173,
+   "net_pct_of_open_interest": -1.0,
+   "change_1w": -2343,
+   "percentile_3y": 89,
    "history": [
-    [
-     "2025-12-16",
-     -6974
-    ],
     [
      "2025-12-23",
      -15142
@@ -1759,6 +1755,10 @@
     [
      "2026-12-08",
      -830
+    ],
+    [
+     "2026-12-14",
+     -3173
     ]
    ]
   },
@@ -1766,16 +1766,12 @@
    "code": "023651",
    "market": "Natural gas",
    "who": "hedge funds (managed money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -257478,
-   "net_pct_of_open_interest": -16.5,
-   "change_1w": -6829,
-   "percentile_3y": 1,
+   "report_date": "2026-12-14",
+   "net_contracts": -244942,
+   "net_pct_of_open_interest": -16.1,
+   "change_1w": 12536,
+   "percentile_3y": 2,
    "history": [
-    [
-     "2025-12-16",
-     -66328
-    ],
     [
      "2025-12-23",
      -106407
@@ -1979,6 +1975,10 @@
     [
      "2026-12-08",
      -257478
+    ],
+    [
+     "2026-12-14",
+     -244942
     ]
    ]
   },
@@ -1986,16 +1986,12 @@
    "code": "239742",
    "market": "Russell 2000 (E-mini)",
    "who": "hedge funds (leveraged money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -30029,
-   "net_pct_of_open_interest": -6.7,
-   "change_1w": 1139,
-   "percentile_3y": 83,
+   "report_date": "2026-12-14",
+   "net_contracts": -26564,
+   "net_pct_of_open_interest": -5.1,
+   "change_1w": 3465,
+   "percentile_3y": 86,
    "history": [
-    [
-     "2025-12-16",
-     -42296
-    ],
     [
      "2025-12-23",
      -21987
@@ -2199,6 +2195,10 @@
     [
      "2026-12-08",
      -30029
+    ],
+    [
+     "2026-12-14",
+     -26564
     ]
    ]
   },
@@ -2206,16 +2206,12 @@
    "code": "13874A",
    "market": "S&P 500 (E-mini)",
    "who": "hedge funds (leveraged money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -228878,
-   "net_pct_of_open_interest": -10.6,
-   "change_1w": 19482,
-   "percentile_3y": 96,
+   "report_date": "2026-12-14",
+   "net_contracts": -158377,
+   "net_pct_of_open_interest": -6.3,
+   "change_1w": 70501,
+   "percentile_3y": 100,
    "history": [
-    [
-     "2025-12-16",
-     -389167
-    ],
     [
      "2025-12-23",
      -371060
@@ -2419,6 +2415,10 @@
     [
      "2026-12-08",
      -228878
+    ],
+    [
+     "2026-12-14",
+     -158377
     ]
    ]
   },
@@ -2426,16 +2426,12 @@
    "code": "084691",
    "market": "Silver",
    "who": "hedge funds (managed money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -3400,
-   "net_pct_of_open_interest": -3.0,
-   "change_1w": -2263,
-   "percentile_3y": 3,
+   "report_date": "2026-12-14",
+   "net_contracts": -4428,
+   "net_pct_of_open_interest": -3.9,
+   "change_1w": -1028,
+   "percentile_3y": 2,
    "history": [
-    [
-     "2025-12-16",
-     21887
-    ],
     [
      "2025-12-23",
      21608
@@ -2639,6 +2635,10 @@
     [
      "2026-12-08",
      -3400
+    ],
+    [
+     "2026-12-14",
+     -4428
     ]
    ]
   },
@@ -2646,16 +2646,12 @@
    "code": "043602",
    "market": "US 10-year Treasury note",
    "who": "hedge funds (leveraged money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -2617385,
-   "net_pct_of_open_interest": -41.5,
-   "change_1w": -148921,
+   "report_date": "2026-12-14",
+   "net_contracts": -2583067,
+   "net_pct_of_open_interest": -41.0,
+   "change_1w": 34318,
    "percentile_3y": 1,
    "history": [
-    [
-     "2025-12-16",
-     -2266021
-    ],
     [
      "2025-12-23",
      -2298327
@@ -2859,6 +2855,10 @@
     [
      "2026-12-08",
      -2617385
+    ],
+    [
+     "2026-12-14",
+     -2583067
     ]
    ]
   },
@@ -2866,16 +2866,12 @@
    "code": "042601",
    "market": "US 2-year Treasury note",
    "who": "hedge funds (leveraged money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -1123673,
-   "net_pct_of_open_interest": -28.3,
-   "change_1w": 50746,
-   "percentile_3y": 100,
+   "report_date": "2026-12-14",
+   "net_contracts": -1175088,
+   "net_pct_of_open_interest": -29.4,
+   "change_1w": -51415,
+   "percentile_3y": 97,
    "history": [
-    [
-     "2025-12-16",
-     -2224075
-    ],
     [
      "2025-12-23",
      -2206929
@@ -3079,6 +3075,10 @@
     [
      "2026-12-08",
      -1123673
+    ],
+    [
+     "2026-12-14",
+     -1175088
     ]
    ]
   },
@@ -3086,16 +3086,12 @@
    "code": "1170E1",
    "market": "VIX futures",
    "who": "hedge funds (leveraged money)",
-   "report_date": "2026-12-08",
-   "net_contracts": -23489,
-   "net_pct_of_open_interest": -7.5,
-   "change_1w": 12133,
-   "percentile_3y": 55,
+   "report_date": "2026-12-14",
+   "net_contracts": -17687,
+   "net_pct_of_open_interest": -5.5,
+   "change_1w": 5802,
+   "percentile_3y": 70,
    "history": [
-    [
-     "2025-12-16",
-     -25596
-    ],
     [
      "2025-12-23",
      -25029
@@ -3299,6 +3295,10 @@
     [
      "2026-12-08",
      -23489
+    ],
+    [
+     "2026-12-14",
+     -17687
     ]
    ]
   }
