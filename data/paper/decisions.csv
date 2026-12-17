@@ -867,3 +867,30 @@ date,strategy,symbol,decision,rsi,reason
 2026-12-15,research_setup_trend,PFLT,NO_TRADE,42.3,"trend brake: the S&P 500 (705) is below its 200-day average (733), so no new entries"
 2026-12-15,research_setup_trend,USCB,NO_TRADE,16.9,"trend brake: the S&P 500 (705) is below its 200-day average (733), so no new entries"
 2026-12-17,insider_big_250k,BGH,NO_TRADE,45.2,all 50 slots are full
+2026-12-17,insider_cluster3,BLBD,NO_TRADE,25.8,all 50 slots are full
+2026-12-17,insider_cluster3,LFMD,NO_TRADE,39.5,all 50 slots are full
+2026-12-17,insider_cluster3,GRNT,NO_TRADE,34.9,all 50 slots are full
+2026-12-17,insider_big_250k,SYM,NO_TRADE,37.7,all 50 slots are full
+2026-12-17,insider_big_250k,LOGC,NO_TRADE,63.4,all 50 slots are full
+2026-12-17,insider_big_250k,QSI,NO_TRADE,52.2,all 50 slots are full
+2026-12-17,insider_big_250k,LMND,NO_TRADE,46.2,all 50 slots are full
+2026-12-17,insider_big_250k,CHMG,NO_TRADE,16.3,all 50 slots are full
+2026-12-17,terminal_top_signals,LFT,NO_TRADE,39.5,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-17,terminal_top_signals,GRNT,TRADE,34.9,"score 12: 4 insiders bought $216,543 in 30 days (last 2026-12-11). Bought $1,895 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 4.82; RSI 35 is neutral"
+2026-12-17,terminal_top_signals,LOGC,TRADE,63.4,"score 12: 2 insiders bought $2,287,368 in 30 days (last 2026-12-11); Director LEVY PAUL S bought $1,888,577 on 2026-12-11. Bought $1,894 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 14.86; RSI 63 is neutral"
+2026-12-17,terminal_top_signals,LFMD,TRADE,39.5,"score 11: 3 insiders bought $150,070 in 30 days (last 2026-12-11); Director FEBBO WILLIAM J bought $100,470 on 2026-12-11. Bought $1,895 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 1.44; RSI 39 is neutral"
+2026-12-17,terminal_top_signals,SKYD,TRADE,63.1,"score 10: Director Cardinale Gerald J. bought $4,161,592 on 2026-12-10; Director Cardinale Gerald J. bought $11,000,056 on 2026-12-09. Bought $1,901 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 7.70; RSI 63 is neutral"
+2026-12-17,terminal_top_signals,PRFX,NO_TRADE,53.8,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-17,terminal_top_signals,ETD,TRADE,30.8,"score 9: 3 insiders bought $192,910 in 30 days (last 2026-12-10). Bought $1,901 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 13.77; RSI 31 is neutral"
+2026-12-17,terminal_top_signals,SRTA,TRADE,40.8,"score 9: 3 insiders bought $148,547 in 30 days (last 2026-11-30). Bought $1,901 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 4.53; RSI 41 is neutral"
+2026-12-17,insider_cluster2_smallcap,FRME,NO_TRADE,13.5,already 4 positions in the same industry (National Commercial Banks)
+2026-12-17,insider_cluster2_smallcap,LFMD,TRADE,39.5,"2 insiders each bought $25k+ within 30 days. Bought $1,908 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 1.44; RSI 39 is neutral"
+2026-12-17,insider_cluster2_smallcap,GRNT,NO_TRADE,34.9,all 50 slots are full
+2026-12-17,insider_cluster2_smallcap,CECO,NO_TRADE,49.2,not a smaller company (trades $44M a day)
+2026-12-17,insider_cluster2_smallcap,LOGC,NO_TRADE,63.4,all 50 slots are full
+2026-12-17,research_setup,FRME,NO_TRADE,13.5,already 4 positions in the same industry (National Commercial Banks)
+2026-12-17,research_setup,LOGC,TRADE,63.4,"research setup: 2 insiders bought $2,287,368 in total within 30 days (LEVY PAUL S, Ward Mark Joseph); 2 officers or directors each bought $25k+. Bought $1,955 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 14.86; RSI 63 is neutral"
+2026-12-17,research_setup,GRNT,NO_TRADE,34.9,already 4 positions in the same industry (Crude Petroleum & Natural Gas)
+2026-12-17,research_setup_trend,FRME,NO_TRADE,13.5,"trend brake: the S&P 500 (689) is below its 200-day average (733), so no new entries"
+2026-12-17,research_setup_trend,LOGC,NO_TRADE,63.4,"trend brake: the S&P 500 (689) is below its 200-day average (733), so no new entries"
+2026-12-17,research_setup_trend,GRNT,NO_TRADE,34.9,"trend brake: the S&P 500 (689) is below its 200-day average (733), so no new entries"
