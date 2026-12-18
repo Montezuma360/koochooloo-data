@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:53:25Z",
+ "updated": "2026-12-18T07:58:40Z",
  "healthy": false,
  "problems": [
   "intelligence: 1 part(s) failed"
@@ -9,8 +9,8 @@
  "repo_size_mb": 212.1,
  "feeds": {
   "prices": {
-   "updated": "2026-12-18T07:53:06Z",
-   "age_hours": 0.01,
+   "updated": "2026-12-18T07:54:20Z",
+   "age_hours": 0.07,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
@@ -19,8 +19,8 @@
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2026-12-18T07:53:21Z",
-   "age_hours": 0.0,
+   "updated": "2026-12-18T07:54:36Z",
+   "age_hours": 0.07,
    "stale_after_hours": 1,
    "stale": false,
    "failed_parts": {},
@@ -29,7 +29,7 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2026-12-18T07:53:24Z",
+   "updated": "2026-12-18T07:58:39Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
@@ -39,8 +39,8 @@
    "on_target": null
   },
   "treasury_rates": {
-   "updated": "2026-12-18T07:53:06Z",
-   "age_hours": 0.01,
+   "updated": "2026-12-18T07:54:20Z",
+   "age_hours": 0.07,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -48,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2026-12-18T02:36:21Z",
-   "age_hours": 5.28,
+   "age_hours": 5.37,
    "stale_after_hours": 30,
    "stale": false,
    "failed_parts": {},
@@ -56,15 +56,15 @@
   },
   "paper_trading": {
    "updated": "2026-12-18T02:18:47+00:00",
-   "age_hours": 5.58,
+   "age_hours": 5.66,
    "stale_after_hours": 30,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-18T07:53:22Z",
-   "age_hours": 0.0,
+   "updated": "2026-12-18T07:54:36Z",
+   "age_hours": 0.07,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
@@ -78,13 +78,13 @@
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-18T07:52:12Z",
+   "at": "2026-12-18T07:58:18Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 50
   },
   "Live market refresh": {
-   "last": "success",
-   "at": "2026-12-18T07:52:01Z",
+   "last": "cancelled",
+   "at": "2026-12-18T07:58:15Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 48
   }
