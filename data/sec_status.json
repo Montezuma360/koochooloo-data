@@ -1,13 +1,16 @@
 {
-  "updated": "2026-12-18T21:06:38Z",
-  "filings_seen": 36,
-  "new_rows": 48,
+  "updated": "2026-12-18T21:07:49Z",
+  "filings_seen": 41,
+  "new_rows": 30,
   "errors": [],
   "pages_read": 1,
-  "filing_errors": [],
-  "total_rows": 25511,
+  "filing_errors": [
+    "0002112397-26-000016: HTTPError",
+    "0001566377-26-000004: HTTPError"
+  ],
+  "total_rows": 25515,
   "repeats_dropped": 7987,
   "history_from": "2026-09-21",
   "clusters": 251,
-  "seconds": 12.3
+  "seconds": 20.3
 }
