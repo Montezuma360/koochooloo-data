@@ -894,3 +894,26 @@ date,strategy,symbol,decision,rsi,reason
 2026-12-17,research_setup_trend,FRME,NO_TRADE,13.5,"trend brake: the S&P 500 (689) is below its 200-day average (733), so no new entries"
 2026-12-17,research_setup_trend,LOGC,NO_TRADE,63.4,"trend brake: the S&P 500 (689) is below its 200-day average (733), so no new entries"
 2026-12-17,research_setup_trend,GRNT,NO_TRADE,34.9,"trend brake: the S&P 500 (689) is below its 200-day average (733), so no new entries"
+2026-12-18,insider_cluster3,CAPL,NO_TRADE,28.2,all 50 slots are full
+2026-12-18,insider_cluster3,LOVE,NO_TRADE,19.0,all 50 slots are full
+2026-12-18,insider_cluster3,FLNT,NO_TRADE,42.8,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-18,insider_cluster3,HBCP,NO_TRADE,36.3,all 50 slots are full
+2026-12-18,insider_cluster3,COFS,NO_TRADE,26.0,all 50 slots are full
+2026-12-18,insider_big_250k,ILPT,NO_TRADE,50.7,all 50 slots are full
+2026-12-18,insider_big_250k,SEVN,NO_TRADE,52.5,all 50 slots are full
+2026-12-18,insider_big_250k,LADR,NO_TRADE,48.0,all 50 slots are full
+2026-12-18,insider_big_250k,FLG,NO_TRADE,27.9,all 50 slots are full
+2026-12-18,terminal_top_signals,EMYB,NO_TRADE,27.3,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-18,terminal_top_signals,CAPL,NO_TRADE,28.2,RSI 28 is below 30: oversold with no strong contrarian reason
+2026-12-18,terminal_top_signals,FLNT,NO_TRADE,42.8,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-18,terminal_top_signals,PROK,TRADE,40.9,"score 10: 2 insiders bought $38,749,998 in 30 days (last 2026-12-11); Director Legorreta Pablo G. bought $28,749,998 on 2026-12-11. Bought $1,934 (2.0% of the portfolio, the 2% cap) at the 2026-12-17 open, 1.07; RSI 41 is neutral"
+2026-12-18,terminal_top_signals,HBCP,TRADE,36.3,"score 9: 3 insiders bought $399,681 in 30 days (last 2026-12-15). Bought $1,934 (2.0% of the portfolio, the 2% cap) at the 2026-12-17 open, 56.17; RSI 36 is neutral"
+2026-12-18,terminal_top_signals,COFS,NO_TRADE,26.0,RSI 26 is below 30: oversold with no strong contrarian reason
+2026-12-18,terminal_top_signals,TRIN,NO_TRADE,27.4,RSI 27 is below 30: oversold with no strong contrarian reason
+2026-12-18,insider_cluster2_smallcap,CAPL,NO_TRADE,28.2,all 50 slots are full
+2026-12-18,insider_cluster2_smallcap,CVGI,NO_TRADE,40.1,all 50 slots are full
+2026-12-18,insider_cluster2_smallcap,COFS,NO_TRADE,26.0,all 50 slots are full
+2026-12-18,research_setup,COFS,NO_TRADE,26.0,already 4 positions in the same industry (State Commercial Banks)
+2026-12-18,research_setup,CVGI,TRADE,40.1,"research setup: 2 insiders bought $123,100 in total within 30 days (Levy Ari B., Niew Jeffrey); 2 officers or directors each bought $25k+. Bought $2,003 (2.0% of the portfolio, the 2% cap) at the 2026-12-17 open, 2.69; RSI 40 is neutral"
+2026-12-18,research_setup_trend,COFS,NO_TRADE,26.0,"trend brake: the S&P 500 (696) is below its 200-day average (733), so no new entries"
+2026-12-18,research_setup_trend,CVGI,NO_TRADE,40.1,"trend brake: the S&P 500 (696) is below its 200-day average (733), so no new entries"
