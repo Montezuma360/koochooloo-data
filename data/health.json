@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:33:22Z",
+ "updated": "2026-12-19T08:36:11Z",
  "healthy": false,
  "problems": [
   "alt_data: 9 part(s) failed",
@@ -10,8 +10,8 @@
  "repo_size_mb": 239.0,
  "feeds": {
   "prices": {
-   "updated": "2026-12-19T08:26:00Z",
-   "age_hours": 0.12,
+   "updated": "2026-12-19T08:35:51Z",
+   "age_hours": 0.01,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
@@ -20,8 +20,8 @@
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2026-12-19T08:26:03Z",
-   "age_hours": 0.12,
+   "updated": "2026-12-19T08:35:55Z",
+   "age_hours": 0.0,
    "stale_after_hours": 31,
    "stale": false,
    "failed_parts": {},
@@ -30,8 +30,8 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2026-12-19T08:26:09Z",
-   "age_hours": 0.12,
+   "updated": "2026-12-19T08:36:10Z",
+   "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
    "failed_parts": {},
@@ -41,7 +41,7 @@
   },
   "treasury_rates": {
    "updated": "2026-12-19T08:01:16Z",
-   "age_hours": 0.54,
+   "age_hours": 0.58,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -49,7 +49,7 @@
   },
   "alt_data": {
    "updated": "2026-12-19T02:28:10Z",
-   "age_hours": 6.09,
+   "age_hours": 6.13,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {
@@ -67,15 +67,15 @@
   },
   "paper_trading": {
    "updated": "2026-12-19T02:08:40+00:00",
-   "age_hours": 6.41,
+   "age_hours": 6.46,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-19T08:26:04Z",
-   "age_hours": 0.12,
+   "updated": "2026-12-19T08:35:57Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
@@ -89,15 +89,21 @@
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-19T08:33:22Z",
+   "at": "2026-12-19T08:34:45Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 50
   },
   "Live market refresh": {
    "last": "success",
-   "at": "2026-12-19T08:33:20Z",
+   "at": "2026-12-19T08:34:24Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 49
+   "runs_in_last_100": 48
+  },
+  "Refresh signals and dashboard": {
+   "last": "success",
+   "at": "2026-12-19T08:33:55Z",
+   "failures_in_last_100": 0,
+   "runs_in_last_100": 1
   }
  }
 }
