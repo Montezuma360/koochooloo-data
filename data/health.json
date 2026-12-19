@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19T01:26:07Z",
+ "updated": "2026-12-19T01:31:20Z",
  "healthy": false,
  "problems": [
   "intelligence: 1 part(s) failed"
  ],
  "market_open": false,
  "warnings": [],
- "repo_size_mb": 240.3,
+ "repo_size_mb": 236.6,
  "feeds": {
   "prices": {
-   "updated": "2026-12-19T01:25:46Z",
-   "age_hours": 0.01,
+   "updated": "2026-12-19T01:31:09Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
@@ -19,7 +19,7 @@
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2026-12-19T01:25:51Z",
+   "updated": "2026-12-19T01:31:14Z",
    "age_hours": 0.0,
    "stale_after_hours": 31,
    "stale": false,
@@ -29,7 +29,7 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2026-12-19T01:26:06Z",
+   "updated": "2026-12-19T01:31:19Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
@@ -40,7 +40,7 @@
   },
   "treasury_rates": {
    "updated": "2026-12-19T01:01:17Z",
-   "age_hours": 0.41,
+   "age_hours": 0.5,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -48,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2026-12-18T02:36:21Z",
-   "age_hours": 22.83,
+   "age_hours": 22.92,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {},
@@ -56,14 +56,14 @@
   },
   "paper_trading": {
    "updated": "2026-12-19T00:53:33+00:00",
-   "age_hours": 0.54,
+   "age_hours": 0.63,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-19T01:25:52Z",
+   "updated": "2026-12-19T01:31:15Z",
    "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
@@ -78,27 +78,27 @@
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-19T01:24:28Z",
+   "at": "2026-12-19T01:29:44Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 48
   },
   "Live market refresh": {
    "last": "success",
-   "at": "2026-12-19T01:24:25Z",
+   "at": "2026-12-19T01:29:34Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 46
+   "runs_in_last_100": 47
   },
   "Refresh signals and dashboard": {
    "last": "success",
    "at": "2026-12-19T01:00:00Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 2
+   "runs_in_last_100": 1
   },
   "Refresh brain data": {
    "last": "success",
    "at": "2026-12-19T00:59:05Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 2
+   "runs_in_last_100": 1
   },
   "Paper trading": {
    "last": "success",
