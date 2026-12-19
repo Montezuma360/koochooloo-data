@@ -1,12 +1,16 @@
 {
-  "updated": "2026-12-19T20:55:57Z",
+  "updated": "2026-12-19T21:06:09Z",
   "ok": {
-    "quotes": 55,
-    "intraday_5m": 6002,
+    "quotes": 54,
+    "intraday_5m": 6008,
     "gainers": 100,
     "losers": 77,
-    "most_active": 100
+    "most_active": 100,
+    "prices_daily": 21713,
+    "sector_board": 11
   },
-  "failed": {},
-  "slow_last": "2026-12-19T20:01:16Z"
+  "failed": {
+    "treasury_rates": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "slow_last": "2026-12-19T21:06:09Z"
 }
