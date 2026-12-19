@@ -1,9 +1,7 @@
 {
- "updated": "2026-12-19T11:01:40Z",
+ "updated": "2026-12-19T11:06:01Z",
  "healthy": false,
  "problems": [
-  "prices: 1 part(s) failed",
-  "treasury_rates: 1 part(s) failed",
   "alt_data: 9 part(s) failed",
   "intelligence: 1 part(s) failed"
  ],
@@ -12,19 +10,17 @@
  "repo_size_mb": 239.7,
  "feeds": {
   "prices": {
-   "updated": "2026-12-19T11:01:19Z",
-   "age_hours": 0.01,
+   "updated": "2026-12-19T11:05:50Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
-   "failed_parts": {
-    "treasury_rates": "HTTPError: HTTP Error 403: Forbidden"
-   },
-   "ok": false,
+   "failed_parts": {},
+   "ok": true,
    "target_minutes_when_market_open": 3,
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2026-12-19T11:01:35Z",
+   "updated": "2026-12-19T11:05:57Z",
    "age_hours": 0.0,
    "stale_after_hours": 31,
    "stale": false,
@@ -34,7 +30,7 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2026-12-19T11:01:39Z",
+   "updated": "2026-12-19T11:06:01Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
@@ -45,17 +41,15 @@
   },
   "treasury_rates": {
    "updated": "2026-12-19T11:01:19Z",
-   "age_hours": 0.01,
+   "age_hours": 0.08,
    "stale_after_hours": 26,
    "stale": false,
-   "failed_parts": {
-    "treasury_rates": "HTTPError: HTTP Error 403: Forbidden"
-   },
-   "ok": false
+   "failed_parts": {},
+   "ok": true
   },
   "alt_data": {
    "updated": "2026-12-19T02:28:10Z",
-   "age_hours": 8.56,
+   "age_hours": 8.63,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {
@@ -73,14 +67,14 @@
   },
   "paper_trading": {
    "updated": "2026-12-19T02:08:40+00:00",
-   "age_hours": 8.88,
+   "age_hours": 8.96,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-19T11:01:36Z",
+   "updated": "2026-12-19T11:05:58Z",
    "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
@@ -95,15 +89,15 @@
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-19T10:59:33Z",
+   "at": "2026-12-19T11:04:34Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 50
   },
   "Live market refresh": {
    "last": "success",
-   "at": "2026-12-19T10:59:23Z",
+   "at": "2026-12-19T11:04:31Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 48
+   "runs_in_last_100": 49
   }
  }
 }
