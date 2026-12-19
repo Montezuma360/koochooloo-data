@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T18:11:09Z",
+ "updated": "2026-12-19T18:16:18Z",
  "healthy": false,
  "problems": [
-  "alt_data: 9 part(s) failed",
+  "alt_data: 5 part(s) failed",
   "intelligence: 1 part(s) failed"
  ],
  "market_open": false,
@@ -10,8 +10,8 @@
  "repo_size_mb": 238.8,
  "feeds": {
   "prices": {
-   "updated": "2026-12-19T18:10:58Z",
-   "age_hours": 0.0,
+   "updated": "2026-12-19T18:15:59Z",
+   "age_hours": 0.01,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
@@ -20,7 +20,7 @@
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2026-12-19T18:11:03Z",
+   "updated": "2026-12-19T18:16:03Z",
    "age_hours": 0.0,
    "stale_after_hours": 31,
    "stale": false,
@@ -30,7 +30,7 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2026-12-19T18:11:08Z",
+   "updated": "2026-12-19T18:16:17Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
@@ -41,25 +41,21 @@
   },
   "treasury_rates": {
    "updated": "2026-12-19T18:05:50Z",
-   "age_hours": 0.09,
+   "age_hours": 0.17,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "alt_data": {
-   "updated": "2026-12-19T02:28:10Z",
-   "age_hours": 15.72,
+   "updated": "2026-12-19T18:10:25Z",
+   "age_hours": 0.1,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {
     "macro_T10Y3M": "<HTTPError 403: 'Forbidden'>",
-    "macro_BAMLH0A0HYM2": "<HTTPError 403: 'Forbidden'>",
-    "macro_ICSA": "<HTTPError 403: 'Forbidden'>",
-    "macro_CPIAUCSL": "<HTTPError 403: 'Forbidden'>",
     "macro_FEDFUNDS": "<HTTPError 403: 'Forbidden'>",
     "macro_DTWEXBGS": "<HTTPError 403: 'Forbidden'>",
-    "macro_DCOILWTICO": "<HTTPError 403: 'Forbidden'>",
     "macro_NFCI": "<HTTPError 403: 'Forbidden'>",
     "macro_SAHMREALTIME": "<HTTPError 403: 'Forbidden'>"
    },
@@ -67,14 +63,14 @@
   },
   "paper_trading": {
    "updated": "2026-12-19T02:08:40+00:00",
-   "age_hours": 16.04,
+   "age_hours": 16.13,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-19T18:11:04Z",
+   "updated": "2026-12-19T18:16:04Z",
    "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
@@ -89,15 +85,21 @@
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-19T18:09:26Z",
+   "at": "2026-12-19T18:14:27Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 50
+   "runs_in_last_100": 49
   },
   "Live market refresh": {
    "last": "success",
-   "at": "2026-12-19T18:09:23Z",
+   "at": "2026-12-19T18:14:24Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 48
+  },
+  "Refresh alternative data": {
+   "last": "success",
+   "at": "2026-12-19T18:15:13Z",
+   "failures_in_last_100": 0,
+   "runs_in_last_100": 1
   }
  }
 }
