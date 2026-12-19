@@ -1,28 +1,21 @@
 {
- "updated": "2026-12-19T02:28:10Z",
+ "updated": "2026-12-19T18:10:25Z",
  "ok": {
-  "short_volume": "2026-12-18, 12374 stocks, 400 watched",
+  "short_volume": "2026-12-18, 12374 stocks, 399 watched",
   "fails_to_deliver": "no new file (latest 202611b)",
   "cot": "2026-12-16, 15 markets",
-  "macro": "3 series",
+  "macro": "7 series",
   "committees": "fresh (weekly)",
-  "gov_contracts": "100 awards, 12 matched to tickers",
+  "gov_contracts": "100 awards, 14 matched to tickers",
   "reddit": "200 stocks",
   "fundamentals": "fresh (weekly)",
   "fund_holdings_13f": "no new file (latest 01sep2026-30nov2026)"
  },
  "failed": {
   "macro_T10Y3M": "<HTTPError 403: 'Forbidden'>",
-  "macro_BAMLH0A0HYM2": "<HTTPError 403: 'Forbidden'>",
-  "macro_ICSA": "<HTTPError 403: 'Forbidden'>",
-  "macro_CPIAUCSL": "<HTTPError 403: 'Forbidden'>",
   "macro_FEDFUNDS": "<HTTPError 403: 'Forbidden'>",
   "macro_DTWEXBGS": "<HTTPError 403: 'Forbidden'>",
-  "macro_DCOILWTICO": "<HTTPError 403: 'Forbidden'>",
   "macro_NFCI": "<HTTPError 403: 'Forbidden'>",
   "macro_SAHMREALTIME": "<HTTPError 403: 'Forbidden'>"
- },
- "quick_updated": {
-  "reddit": "2026-12-19T18:06:04Z"
  }
 }
