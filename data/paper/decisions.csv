@@ -917,3 +917,32 @@ date,strategy,symbol,decision,rsi,reason
 2026-12-18,research_setup,CVGI,TRADE,40.1,"research setup: 2 insiders bought $123,100 in total within 30 days (Levy Ari B., Niew Jeffrey); 2 officers or directors each bought $25k+. Bought $2,003 (2.0% of the portfolio, the 2% cap) at the 2026-12-17 open, 2.69; RSI 40 is neutral"
 2026-12-18,research_setup_trend,COFS,NO_TRADE,26.0,"trend brake: the S&P 500 (696) is below its 200-day average (733), so no new entries"
 2026-12-18,research_setup_trend,CVGI,NO_TRADE,40.1,"trend brake: the S&P 500 (696) is below its 200-day average (733), so no new entries"
+2026-12-19,insider_cluster3,CULP,NO_TRADE,70.5,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-19,insider_cluster3,CBAN,NO_TRADE,24.1,all 50 slots are full
+2026-12-19,insider_cluster3,FISI,NO_TRADE,25.8,all 50 slots are full
+2026-12-19,insider_cluster3,NBBK,NO_TRADE,34.6,all 50 slots are full
+2026-12-19,insider_cluster3,CBK,NO_TRADE,29.2,all 50 slots are full
+2026-12-19,insider_big_250k,ABSI,NO_TRADE,46.6,all 50 slots are full
+2026-12-19,insider_big_250k,BRSL,NO_TRADE,52.1,all 50 slots are full
+2026-12-19,insider_big_250k,CAPL,NO_TRADE,24.9,all 50 slots are full
+2026-12-19,insider_big_250k,KDP,NO_TRADE,38.8,all 50 slots are full
+2026-12-19,insider_big_250k,NTRS,NO_TRADE,36.8,all 50 slots are full
+2026-12-19,insider_big_250k,APA,NO_TRADE,32.4,all 50 slots are full
+2026-12-19,insider_big_250k,RBCAA,NO_TRADE,20.4,all 50 slots are full
+2026-12-19,insider_big_250k,LOBO,NO_TRADE,16.4,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-19,terminal_top_signals,SIF,TRADE,68.0,"score 14: 2 insiders bought $4,212,744 in 30 days (last 2026-12-16); Insider Topline Capital Management, LLC bought $737,757 on 2026-12-16. Bought $1,965 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 21.76; RSI 68 is neutral"
+2026-12-19,terminal_top_signals,NKLR,TRADE,52.2,"score 14: 2 insiders bought $1,499,432 in 30 days (last 2026-12-14); Director NINENG S.R.L. bought $588,637 on 2026-12-10. Bought $1,965 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 1.80; RSI 52 is neutral"
+2026-12-19,terminal_top_signals,FISI,NO_TRADE,25.8,RSI 26 is below 30: oversold with no strong contrarian reason
+2026-12-19,terminal_top_signals,OSTX,NO_TRADE,47.7,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-19,terminal_top_signals,USCB,TRADE,30.6,"score 12: 4 insiders bought $158,990 in 30 days (last 2026-12-16). Bought $1,964 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 17.21; RSI 31 is neutral"
+2026-12-19,terminal_top_signals,NBBK,TRADE,34.6,"score 11: 3 insiders bought $153,186 in 30 days (last 2026-12-16); President & CEO CAMPANELLI JOSEPH P bought $103,600 on 2026-12-03. Bought $1,963 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 19.88; RSI 35 is neutral"
+2026-12-19,terminal_top_signals,TFIN,NO_TRADE,40.1,already 4 positions in the same industry (State Commercial Banks)
+2026-12-19,insider_cluster2_smallcap,CE,NO_TRADE,46.6,not a smaller company (trades $83M a day)
+2026-12-19,insider_cluster2_smallcap,OPEN,NO_TRADE,36.8,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-19,insider_cluster2_smallcap,TFIN,NO_TRADE,40.1,all 50 slots are full
+2026-12-19,insider_cluster2_smallcap,DLHC,NO_TRADE,41.7,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-19,insider_cluster2_smallcap,AOMC,NO_TRADE,40.5,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-19,insider_cluster2_smallcap,FISI,NO_TRADE,25.8,all 50 slots are full
+2026-12-19,insider_cluster2_smallcap,OXM,NO_TRADE,44.7,not a smaller company (trades $23M a day)
+2026-12-19,research_setup,TFIN,NO_TRADE,40.1,already 4 positions in the same industry (State Commercial Banks)
+2026-12-19,research_setup_trend,TFIN,NO_TRADE,40.1,"trend brake: the S&P 500 (719) is below its 200-day average (734), so no new entries"

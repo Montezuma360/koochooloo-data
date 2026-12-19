@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-18T02:18:47+00:00",
- "priced_to": "2026-12-16",
+ "updated": "2026-12-19T00:53:33+00:00",
+ "priced_to": "2026-12-18",
  "rules": "Each strategy starts with $100,000 and follows fixed rules:\n- A signal counts from the first run that sees it, and only if it is at most 4 days old (no hindsight).\n- Orders fill at the open of the next trading day after the signal; sells happen at the close once the holding period ends.\n- Costs per side: 0.15% for stocks priced $10+, 0.40% below $10. Stocks under $1 or trading under $1M a day are skipped.\n- 50 equal slots of 2% per strategy, so no single trade can lose more than 2% of the portfolio. A volatility size (0.5x-1.5x) and a stop-loss distance (2.5x average daily range, 6-25%) are recorded\n  for every position but NOT applied: in round 3 research the stop-loss halved returns in both test periods, and volatility\n  sizing cut returns by more than it cut risk. Switch on with USE_STOP / USE_VOL_SIZE if later research says otherwise.\n- No new entries while a strategy is 15%+ below its own peak value, or while markets are stressed (VIX above 30, or high-yield credit spreads up 1+ point in a month).\n- At most 4 positions in the same industry (SEC 2-digit SIC code) per strategy.\n- Trading rules: only at regular-session prices (9:30 open, 4:00 close ET); no new trade when RSI(14) is above 70 (overbought) or\n  below 30 (oversold) unless there is a strong contrarian reason (insiders buying their own stock after a fall); when the\n  data is in doubt (stale feeds or too little price history) the default is NO_TRADE. Every decision is logged with its\n  reason in plain language in data/paper/decisions.csv.\n- Two strategies were added on 4 Nov 2026 and follow every rule above: \"research_setup\" (smaller company, 2+ insiders at $25k+, cash flow above\n  profit) and \"research_setup_trend\" (the same, but no new entries while the S&P 500 is below its 200-day average). The older strategies are unchanged.\n- Goal: beat the S&P 500 by the largest possible margin after costs, and turn a virtual GBP 100 into GBP 10,000. Strategies\n  are ranked by their margin over the S&P 500; summary.json \"goal\" shows what GBP 100 has become in each and how long\n  GBP 10,000 would take at the live pace (after 90 days) and at the paces measured in research.\nWrites data/paper/state.json, data/paper/summary.json, data/paper/decisions.csv and appends closed trades to data/paper/trades.csv.",
  "market_stress": false,
- "market_note": "calm (VIX 25.4, high-yield spread 3.91)",
+ "market_note": "calm (VIX 23.77, high-yield spread 3.89)",
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
    "hold_days": 60,
    "started": "2026-11-01",
-   "value": 95486.56,
+   "value": 101044.88,
    "paused": false,
-   "drawdown_pct": -8.48,
+   "drawdown_pct": -3.15,
    "max_drawdown_pct": -9.11,
    "stops_hit": 0,
-   "return_pct": -4.51,
+   "return_pct": 1.04,
    "cash": 1583.77,
    "open": [
     {
      "symbol": "OCFC",
      "since": "2026-11-04",
-     "value": 1659.91,
-     "return_pct": -17.0,
+     "value": 1703.76,
+     "return_pct": -14.81,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -8.76,
-     "excess_pct": -8.24,
+     "spy_same_days_pct": -4.67,
+     "excess_pct": -10.15,
      "size_x": 1.0,
      "stop_pct": 6.4,
      "industry": "National Commercial Banks"
@@ -32,11 +32,11 @@
     {
      "symbol": "FFIN",
      "since": "2026-11-04",
-     "value": 1595.69,
-     "return_pct": -20.22,
+     "value": 1593.8,
+     "return_pct": -20.32,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -8.76,
-     "excess_pct": -11.46,
+     "spy_same_days_pct": -4.67,
+     "excess_pct": -15.65,
      "size_x": 1.0,
      "stop_pct": 6.4,
      "industry": "State Commercial Banks"
@@ -44,11 +44,11 @@
     {
      "symbol": "TRTX",
      "since": "2026-11-04",
-     "value": 1852.17,
-     "return_pct": -7.37,
+     "value": 1911.92,
+     "return_pct": -4.38,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -8.76,
-     "excess_pct": 1.39,
+     "spy_same_days_pct": -4.67,
+     "excess_pct": 0.28,
      "size_x": 1.0,
      "stop_pct": 8.8,
      "industry": "Real Estate Investment Trusts"
@@ -56,11 +56,11 @@
     {
      "symbol": "TBBK",
      "since": "2026-11-05",
-     "value": 1842.22,
-     "return_pct": -7.76,
+     "value": 1864.05,
+     "return_pct": -6.67,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -9.06,
-     "excess_pct": 1.3,
+     "spy_same_days_pct": -4.97,
+     "excess_pct": -1.69,
      "size_x": 1.0,
      "stop_pct": 9.2,
      "industry": "National Commercial Banks"
@@ -68,11 +68,11 @@
     {
      "symbol": "UMH",
      "since": "2026-11-05",
-     "value": 1838.31,
-     "return_pct": -7.93,
+     "value": 1852.67,
+     "return_pct": -7.21,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -9.06,
-     "excess_pct": 1.13,
+     "spy_same_days_pct": -4.97,
+     "excess_pct": -2.23,
      "size_x": 1.0,
      "stop_pct": 6.2,
      "industry": "Real Estate Investment Trusts"
@@ -80,11 +80,11 @@
     {
      "symbol": "FUNC",
      "since": "2026-11-05",
-     "value": 1595.01,
-     "return_pct": -20.07,
+     "value": 1614.39,
+     "return_pct": -19.1,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -9.06,
-     "excess_pct": -11.01,
+     "spy_same_days_pct": -4.97,
+     "excess_pct": -14.12,
      "size_x": 1.0,
      "stop_pct": 7.1,
      "industry": "National Commercial Banks"
@@ -92,11 +92,11 @@
     {
      "symbol": "AN",
      "since": "2026-11-06",
-     "value": 1839.4,
-     "return_pct": -7.63,
+     "value": 1881.77,
+     "return_pct": -5.51,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.26,
-     "excess_pct": -2.37,
+     "spy_same_days_pct": -1.01,
+     "excess_pct": -4.5,
      "size_x": 1.0,
      "stop_pct": 11.2,
      "industry": "Retail-Auto Dealers & Gasoline Stations"
@@ -104,11 +104,11 @@
     {
      "symbol": "LBRT",
      "since": "2026-11-06",
-     "value": 1888.55,
-     "return_pct": -5.16,
+     "value": 2131.1,
+     "return_pct": 7.02,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.26,
-     "excess_pct": 0.1,
+     "spy_same_days_pct": -1.01,
+     "excess_pct": 8.03,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Oil & Gas Field Services, NEC"
@@ -116,11 +116,11 @@
     {
      "symbol": "MTDR",
      "since": "2026-11-09",
-     "value": 1698.39,
-     "return_pct": -14.94,
+     "value": 1750.89,
+     "return_pct": -12.31,
      "why": "4 insiders bought within 30 days",
-     "spy_same_days_pct": -6.17,
-     "excess_pct": -8.77,
+     "spy_same_days_pct": -1.96,
+     "excess_pct": -10.35,
      "size_x": 1.0,
      "stop_pct": 12.5,
      "industry": "Crude Petroleum & Natural Gas"
@@ -128,11 +128,11 @@
     {
      "symbol": "LKQ",
      "since": "2026-11-09",
-     "value": 1785.22,
-     "return_pct": -10.6,
+     "value": 1837.75,
+     "return_pct": -7.97,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -6.17,
-     "excess_pct": -4.43,
+     "spy_same_days_pct": -1.96,
+     "excess_pct": -6.0,
      "size_x": 1.0,
      "stop_pct": 15.7,
      "industry": "Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies"
@@ -140,11 +140,11 @@
     {
      "symbol": "SHEN",
      "since": "2026-11-10",
-     "value": 1877.32,
-     "return_pct": -5.83,
+     "value": 2047.28,
+     "return_pct": 2.69,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 1.09,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 5.44,
      "size_x": 1.0,
      "stop_pct": 12.8,
      "industry": "Telephone Communications (No Radiotelephone)"
@@ -152,11 +152,11 @@
     {
      "symbol": "FLOC",
      "since": "2026-11-10",
-     "value": 2010.4,
-     "return_pct": 0.8,
+     "value": 2166.58,
+     "return_pct": 8.63,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 7.73,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 11.38,
      "size_x": 1.0,
      "stop_pct": 14.1,
      "industry": "Oil & Gas Field Machinery & Equipment"
@@ -164,11 +164,11 @@
     {
      "symbol": "TTMI",
      "since": "2026-11-10",
-     "value": 1739.63,
-     "return_pct": -12.74,
+     "value": 1984.39,
+     "return_pct": -0.47,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": -5.82,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 2.28,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Printed Circuit Boards"
@@ -176,11 +176,11 @@
     {
      "symbol": "OBIO",
      "since": "2026-11-10",
-     "value": 2906.96,
-     "return_pct": 45.9,
+     "value": 2985.25,
+     "return_pct": 49.83,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 52.82,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 52.57,
      "size_x": 1.0,
      "stop_pct": 17.1,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -188,11 +188,11 @@
     {
      "symbol": "FUN",
      "since": "2026-11-11",
-     "value": 1535.75,
-     "return_pct": -23.22,
+     "value": 1679.95,
+     "return_pct": -16.01,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": -15.21,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": -12.12,
      "size_x": 1.0,
      "stop_pct": 18.5,
      "industry": "Services-Amusement & Recreation Services"
@@ -200,11 +200,11 @@
     {
      "symbol": "MP",
      "since": "2026-11-13",
-     "value": 1743.24,
-     "return_pct": -13.04,
+     "value": 1882.08,
+     "return_pct": -6.11,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -4.63,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -1.81,
      "size_x": 1.0,
      "stop_pct": 17.4,
      "industry": "Metal Mining"
@@ -212,11 +212,11 @@
     {
      "symbol": "GOOD",
      "since": "2026-11-13",
-     "value": 1733.43,
-     "return_pct": -13.59,
+     "value": 1780.27,
+     "return_pct": -11.26,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -5.18,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -6.96,
      "size_x": 1.0,
      "stop_pct": 9.5,
      "industry": "Lessors of  Real Property, NEC"
@@ -224,11 +224,11 @@
     {
      "symbol": "DOX",
      "since": "2026-11-13",
-     "value": 1972.14,
-     "return_pct": -1.7,
+     "value": 2053.51,
+     "return_pct": 2.36,
      "why": "5 insiders bought within 30 days",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 6.71,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": 6.66,
      "size_x": 1.0,
      "stop_pct": 18.6,
      "industry": "Services-Computer Programming Services"
@@ -236,11 +236,11 @@
     {
      "symbol": "LRMR",
      "since": "2026-11-13",
-     "value": 1825.68,
-     "return_pct": -9.0,
+     "value": 1911.98,
+     "return_pct": -4.7,
      "why": "6 insiders bought within 30 days",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -0.59,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -0.4,
      "size_x": 1.0,
      "stop_pct": 23.6,
      "industry": "Pharmaceutical Preparations"
@@ -248,11 +248,11 @@
     {
      "symbol": "ALT",
      "since": "2026-11-16",
-     "value": 1486.6,
-     "return_pct": -25.3,
+     "value": 1692.07,
+     "return_pct": -14.98,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": -18.16,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": -12.0,
      "size_x": 1.0,
      "stop_pct": 22.0,
      "industry": "Pharmaceutical Preparations"
@@ -260,11 +260,11 @@
     {
      "symbol": "BW",
      "since": "2026-11-16",
-     "value": 1837.31,
-     "return_pct": -7.58,
+     "value": 2085.96,
+     "return_pct": 4.93,
      "why": "4 insiders bought within 30 days",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": -0.44,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": 7.9,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Heating Equipment, Except Electric & Warm Air Furnaces"
@@ -272,11 +272,11 @@
     {
      "symbol": "FF",
      "since": "2026-11-16",
-     "value": 1880.67,
-     "return_pct": -5.4,
+     "value": 1930.65,
+     "return_pct": -2.89,
      "why": "4 insiders bought within 30 days",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": 1.73,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": 0.08,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Industrial Organic Chemicals"
@@ -284,11 +284,11 @@
     {
      "symbol": "HPP",
      "since": "2026-11-16",
-     "value": 1497.99,
-     "return_pct": -24.61,
+     "value": 1673.71,
+     "return_pct": -15.77,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": -17.47,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": -12.79,
      "size_x": 1.0,
      "stop_pct": 24.1,
      "industry": "Real Estate"
@@ -296,11 +296,11 @@
     {
      "symbol": "KGS",
      "since": "2026-11-16",
-     "value": 1976.85,
-     "return_pct": -0.61,
+     "value": 2102.22,
+     "return_pct": 5.69,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": 6.52,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": 8.66,
      "size_x": 1.0,
      "stop_pct": 16.6,
      "industry": "Natural Gas Transmission"
@@ -308,11 +308,11 @@
     {
      "symbol": "CSQR",
      "since": "2026-11-16",
-     "value": 1864.1,
-     "return_pct": -6.26,
+     "value": 2017.48,
+     "return_pct": 1.45,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": 0.88,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": 4.42,
      "size_x": 1.0,
      "stop_pct": 19.8,
      "industry": "Services-Computer Programming, Data Processing, Etc."
@@ -320,11 +320,11 @@
     {
      "symbol": "KEEL",
      "since": "2026-11-17",
-     "value": 1564.76,
-     "return_pct": -20.55,
+     "value": 1723.5,
+     "return_pct": -12.49,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.72,
-     "excess_pct": -14.83,
+     "spy_same_days_pct": -1.49,
+     "excess_pct": -11.0,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Finance Services"
@@ -332,11 +332,11 @@
     {
      "symbol": "NSLR",
      "since": "2026-11-17",
-     "value": 1721.33,
-     "return_pct": -12.6,
+     "value": 1809.7,
+     "return_pct": -8.12,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.72,
-     "excess_pct": -6.88,
+     "spy_same_days_pct": -1.49,
+     "excess_pct": -6.63,
      "size_x": 1.0,
      "stop_pct": 18.4,
      "industry": ""
@@ -344,11 +344,11 @@
     {
      "symbol": "ADIG",
      "since": "2026-11-17",
-     "value": 1704.7,
-     "return_pct": -13.41,
+     "value": 1968.78,
+     "return_pct": 0.0,
      "why": "6 insiders bought within 30 days",
-     "spy_same_days_pct": -5.72,
-     "excess_pct": -7.69,
+     "spy_same_days_pct": -1.49,
+     "excess_pct": 1.49,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Wholesale-Hardware"
@@ -356,11 +356,11 @@
     {
      "symbol": "FPS",
      "since": "2026-11-17",
-     "value": 2018.57,
-     "return_pct": 2.64,
+     "value": 2243.26,
+     "return_pct": 14.06,
      "why": "4 insiders bought within 30 days",
-     "spy_same_days_pct": -5.72,
-     "excess_pct": 8.36,
+     "spy_same_days_pct": -1.49,
+     "excess_pct": 15.55,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Electrical Industrial Apparatus"
@@ -368,11 +368,11 @@
     {
      "symbol": "DKNG",
      "since": "2026-11-18",
-     "value": 1695.46,
-     "return_pct": -13.89,
+     "value": 1841.25,
+     "return_pct": -6.48,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": -8.81,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": -5.67,
      "size_x": 1.0,
      "stop_pct": 20.5,
      "industry": "Services-Miscellaneous Amusement & Recreation"
@@ -380,11 +380,11 @@
     {
      "symbol": "TH",
      "since": "2026-11-18",
-     "value": 1984.7,
-     "return_pct": 0.84,
+     "value": 2126.93,
+     "return_pct": 8.06,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 5.91,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 8.88,
      "size_x": 1.0,
      "stop_pct": 23.2,
      "industry": "Hotels, Rooming Houses, Camps & Other Lodging Places"
@@ -392,11 +392,11 @@
     {
      "symbol": "NGS",
      "since": "2026-11-18",
-     "value": 2113.15,
-     "return_pct": 7.37,
+     "value": 2211.47,
+     "return_pct": 12.36,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 12.44,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 13.18,
      "size_x": 1.0,
      "stop_pct": 14.2,
      "industry": "Oil & Gas Field Services, NEC"
@@ -404,11 +404,11 @@
     {
      "symbol": "LPTH",
      "since": "2026-11-18",
-     "value": 1885.55,
-     "return_pct": -4.23,
+     "value": 2193.27,
+     "return_pct": 11.4,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 0.84,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 12.21,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Semiconductors & Related Devices"
@@ -416,11 +416,11 @@
     {
      "symbol": "ITG",
      "since": "2026-11-18",
-     "value": 2189.11,
-     "return_pct": 11.28,
+     "value": 2461.52,
+     "return_pct": 25.13,
      "why": "5 insiders bought within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 16.35,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 25.94,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Water, Sewer, Pipeline, Comm & Power Line Construction"
@@ -428,11 +428,11 @@
     {
      "symbol": "HAWK",
      "since": "2026-11-18",
-     "value": 1989.84,
-     "return_pct": 1.1,
+     "value": 2176.45,
+     "return_pct": 10.58,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 6.17,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 11.39,
      "size_x": 1.0,
      "stop_pct": 17.6,
      "industry": "Services-Computer Processing & Data Preparation"
@@ -440,11 +440,11 @@
     {
      "symbol": "ATEC",
      "since": "2026-11-18",
-     "value": 2095.39,
-     "return_pct": 6.47,
+     "value": 2199.6,
+     "return_pct": 11.76,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 11.54,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 12.58,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -452,11 +452,11 @@
     {
      "symbol": "FISN",
      "since": "2026-11-18",
-     "value": 2720.0,
-     "return_pct": 38.18,
+     "value": 2623.35,
+     "return_pct": 33.27,
      "why": "5 insiders bought within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 43.25,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 34.08,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Electric Services"
@@ -464,11 +464,11 @@
     {
      "symbol": "NPCE",
      "since": "2026-11-19",
-     "value": 2164.93,
-     "return_pct": 11.02,
+     "value": 2174.21,
+     "return_pct": 11.5,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 16.63,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 12.87,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -476,11 +476,11 @@
     {
      "symbol": "OFRM",
      "since": "2026-11-19",
-     "value": 2122.18,
-     "return_pct": 8.9,
+     "value": 2180.41,
+     "return_pct": 11.89,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 14.5,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 13.25,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Food and Kindred Products"
@@ -488,11 +488,11 @@
     {
      "symbol": "PAL",
      "since": "2026-11-19",
-     "value": 1992.24,
-     "return_pct": 2.17,
+     "value": 2065.78,
+     "return_pct": 5.94,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 7.77,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 7.31,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Transportation Services"
@@ -500,11 +500,11 @@
     {
      "symbol": "STWD",
      "since": "2026-11-19",
-     "value": 1773.3,
-     "return_pct": -9.0,
+     "value": 1853.52,
+     "return_pct": -4.88,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": -3.39,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": -3.51,
      "size_x": 1.0,
      "stop_pct": 10.3,
      "industry": "Real Estate Investment Trusts"
@@ -512,11 +512,11 @@
     {
      "symbol": "BA",
      "since": "2026-11-19",
-     "value": 1787.41,
-     "return_pct": -8.25,
+     "value": 1856.52,
+     "return_pct": -4.7,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": -2.64,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": -3.33,
      "size_x": 1.0,
      "stop_pct": 7.3,
      "industry": "Aircraft"
@@ -527,8 +527,8 @@
      "value": 1578.47,
      "return_pct": -14.99,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -12.55,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -16.92,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -536,11 +536,11 @@
     {
      "symbol": "RMIX",
      "since": "2026-11-20",
-     "value": 1762.38,
-     "return_pct": -4.97,
+     "value": 1896.82,
+     "return_pct": 2.28,
      "why": "6 insiders bought within 30 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -2.53,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": 0.34,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Concrete Products, Except Block & Brick"
@@ -548,11 +548,11 @@
     {
      "symbol": "EQPT",
      "since": "2026-11-20",
-     "value": 2216.44,
-     "return_pct": 19.68,
+     "value": 2350.44,
+     "return_pct": 26.91,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": 22.12,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": 24.97,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Services-Equipment Rental & Leasing, NEC"
@@ -560,11 +560,11 @@
     {
      "symbol": "ARR",
      "since": "2026-11-23",
-     "value": 1996.61,
-     "return_pct": 4.07,
+     "value": 2085.5,
+     "return_pct": 8.71,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": 7.96,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": 8.28,
      "size_x": 1.0,
      "stop_pct": 10.0,
      "industry": "Real Estate Investment Trusts"
@@ -572,11 +572,11 @@
     {
      "symbol": "SEI",
      "since": "2026-11-23",
-     "value": 1989.56,
-     "return_pct": 3.67,
+     "value": 2184.07,
+     "return_pct": 13.8,
      "why": "4 insiders bought within 30 days",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": 7.56,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": 13.38,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Oil & Gas Field Machinery & Equipment"
@@ -584,11 +584,11 @@
     {
      "symbol": "CRMD",
      "since": "2026-11-23",
-     "value": 1956.83,
-     "return_pct": 2.0,
+     "value": 1967.44,
+     "return_pct": 2.55,
      "why": "4 insiders bought within 30 days",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": 5.89,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": 2.13,
      "size_x": 1.0,
      "stop_pct": 18.5,
      "industry": "Pharmaceutical Preparations"
@@ -596,11 +596,11 @@
     {
      "symbol": "PICS",
      "since": "2026-11-23",
-     "value": 1735.93,
-     "return_pct": -9.54,
+     "value": 1768.14,
+     "return_pct": -7.86,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": -5.65,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": -8.28,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Personal Credit Institutions"
@@ -608,33 +608,32 @@
     {
      "symbol": "CTGO",
      "since": "2026-11-23",
-     "value": 1661.05,
-     "return_pct": -13.39,
+     "value": 1785.25,
+     "return_pct": -6.92,
      "why": "3 insiders bought within 30 days",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": -9.5,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": -7.34,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Gold and Silver Ores"
     }
    ],
-   "invested_pct": 98.3,
-   "open_excess_pct": 3.45,
-   "skill_vs_spy_pct": 1.61,
+   "invested_pct": 98.4,
+   "open_excess_pct": 4.78,
+   "skill_vs_spy_pct": 3.04,
    "trades_measured": 50,
-   "trades_beating_spy_pct": 52.0,
+   "trades_beating_spy_pct": 56.0,
    "pending": [
-    "CULP",
-    "CBAN",
-    "FISI",
-    "NBBK",
-    "CBK",
     "EQBK",
     "CMCL",
     "MAIA",
     "COPR",
     "NEPH",
-    "EML"
+    "EML",
+    "CLNE",
+    "CMCT",
+    "ELUT",
+    "AWRE"
    ],
    "closed_trades": 0,
    "win_pct": null,
@@ -774,34 +773,13 @@
     [
      "2026-12-16",
      95486.56
+    ],
+    [
+     "2026-12-18",
+     101044.88
     ]
    ],
    "events": [
-    {
-     "date": "2026-12-15",
-     "sym": "PESI",
-     "what": "NO_TRADE: all 50 slots are full"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "OSTX",
-     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "BG",
-     "what": "NO_TRADE: all 50 slots are full"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "ETD",
-     "what": "NO_TRADE: all 50 slots are full"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "UEC",
-     "what": "NO_TRADE: all 50 slots are full"
-    },
     {
      "date": "2026-12-15",
      "sym": "USCB",
@@ -851,10 +829,35 @@
      "date": "2026-12-18",
      "sym": "COFS",
      "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "CULP",
+     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "CBAN",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "FISI",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "NBBK",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "CBK",
+     "what": "NO_TRADE: all 50 slots are full"
     }
    ],
-   "margin_vs_spy_pct": 3.96,
-   "gbp100_now": 95.49,
+   "margin_vs_spy_pct": 5.41,
+   "gbp100_now": 101.04,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -862,22 +865,22 @@
    "label": "A director or officer buys $250k+ on the open market",
    "hold_days": 60,
    "started": "2026-11-01",
-   "value": 95100.86,
+   "value": 100394.02,
    "paused": false,
-   "drawdown_pct": -7.08,
+   "drawdown_pct": -1.91,
    "max_drawdown_pct": -10.09,
    "stops_hit": 0,
-   "return_pct": -4.9,
+   "return_pct": 0.39,
    "cash": 0.0,
    "open": [
     {
      "symbol": "RAPP",
      "since": "2026-11-02",
-     "value": 1881.12,
-     "return_pct": -5.94,
+     "value": 1837.46,
+     "return_pct": -8.13,
      "why": "HEALY JAMES (Director) bought $19,999,980",
-     "spy_same_days_pct": -8.33,
-     "excess_pct": 2.39,
+     "spy_same_days_pct": -4.22,
+     "excess_pct": -3.91,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Pharmaceutical Preparations"
@@ -885,11 +888,11 @@
     {
      "symbol": "LSTR",
      "since": "2026-11-03",
-     "value": 1965.69,
-     "return_pct": -1.73,
+     "value": 1975.21,
+     "return_pct": -1.26,
      "why": "Lonegro Frank A (President & CEO) bought $714,619",
-     "spy_same_days_pct": -7.52,
-     "excess_pct": 5.78,
+     "spy_same_days_pct": -3.37,
+     "excess_pct": 2.11,
      "size_x": 1.0,
      "stop_pct": 11.1,
      "industry": "Trucking (No Local)"
@@ -897,11 +900,11 @@
     {
      "symbol": "ATEC",
      "since": "2026-11-03",
-     "value": 2004.09,
-     "return_pct": 0.14,
+     "value": 2103.76,
+     "return_pct": 5.12,
      "why": "Demski David M (Director) bought $408,600",
-     "spy_same_days_pct": -7.52,
-     "excess_pct": 7.66,
+     "spy_same_days_pct": -3.37,
+     "excess_pct": 8.48,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -909,11 +912,11 @@
     {
      "symbol": "ENPH",
      "since": "2026-11-03",
-     "value": 1453.67,
-     "return_pct": -27.37,
+     "value": 1551.2,
+     "return_pct": -22.5,
      "why": "Kothandaraman Badrinarayanan (President & CEO) bought $267,514",
-     "spy_same_days_pct": -7.52,
-     "excess_pct": -19.86,
+     "spy_same_days_pct": -3.37,
+     "excess_pct": -19.13,
      "size_x": 1.0,
      "stop_pct": 19.2,
      "industry": "Semiconductors & Related Devices"
@@ -921,11 +924,11 @@
     {
      "symbol": "XYL",
      "since": "2026-11-03",
-     "value": 1877.67,
-     "return_pct": -6.33,
+     "value": 1956.05,
+     "return_pct": -2.42,
      "why": "KOCH D CHRISTIAN (Director) bought $985,600",
-     "spy_same_days_pct": -7.52,
-     "excess_pct": 1.19,
+     "spy_same_days_pct": -3.37,
+     "excess_pct": 0.95,
      "size_x": 1.0,
      "stop_pct": 10.1,
      "industry": "Pumps & Pumping Equipment"
@@ -933,11 +936,11 @@
     {
      "symbol": "DINO",
      "since": "2026-11-03",
-     "value": 1478.05,
-     "return_pct": -26.25,
+     "value": 1571.95,
+     "return_pct": -21.56,
      "why": "MYERS FRANKLIN (CEO) bought $1,108,000",
-     "spy_same_days_pct": -7.52,
-     "excess_pct": -18.73,
+     "spy_same_days_pct": -3.37,
+     "excess_pct": -18.2,
      "size_x": 1.0,
      "stop_pct": 12.0,
      "industry": "Pipe Lines (No Natural Gas)"
@@ -945,11 +948,11 @@
     {
      "symbol": "JBLU",
      "since": "2026-11-03",
-     "value": 2008.95,
-     "return_pct": 0.21,
+     "value": 2075.91,
+     "return_pct": 3.55,
      "why": "BONEPARTH PETER (Director) bought $300,000",
-     "spy_same_days_pct": -7.52,
-     "excess_pct": 7.72,
+     "spy_same_days_pct": -3.37,
+     "excess_pct": 6.91,
      "size_x": 1.0,
      "stop_pct": 24.4,
      "industry": "Air Transportation, Scheduled"
@@ -957,11 +960,11 @@
     {
      "symbol": "LKQ",
      "since": "2026-11-04",
-     "value": 1785.08,
-     "return_pct": -11.35,
+     "value": 1837.61,
+     "return_pct": -8.74,
      "why": "CLARKE ANDREW C (Director) bought $400,030",
-     "spy_same_days_pct": -8.76,
-     "excess_pct": -2.59,
+     "spy_same_days_pct": -4.67,
+     "excess_pct": -4.08,
      "size_x": 1.0,
      "stop_pct": 15.1,
      "industry": "Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies"
@@ -969,11 +972,11 @@
     {
      "symbol": "TRTX",
      "since": "2026-11-04",
-     "value": 1866.45,
-     "return_pct": -7.37,
+     "value": 1926.66,
+     "return_pct": -4.38,
      "why": "SILVERSTEIN WENDY (Director) bought $253,239",
-     "spy_same_days_pct": -8.76,
-     "excess_pct": 1.39,
+     "spy_same_days_pct": -4.67,
+     "excess_pct": 0.28,
      "size_x": 1.0,
      "stop_pct": 8.8,
      "industry": "Real Estate Investment Trusts"
@@ -981,11 +984,11 @@
     {
      "symbol": "CAT",
      "since": "2026-11-04",
-     "value": 1799.17,
-     "return_pct": -10.77,
+     "value": 1886.65,
+     "return_pct": -6.43,
      "why": "Fish James C Jr (Director) bought $620,390",
-     "spy_same_days_pct": -8.76,
-     "excess_pct": -2.01,
+     "spy_same_days_pct": -4.67,
+     "excess_pct": -1.77,
      "size_x": 1.0,
      "stop_pct": 11.7,
      "industry": "Construction Machinery & Equip"
@@ -993,11 +996,11 @@
     {
      "symbol": "MGM",
      "since": "2026-11-04",
-     "value": 2031.39,
-     "return_pct": 0.81,
+     "value": 2093.78,
+     "return_pct": 3.91,
      "why": "Meister Keith A. (Director) bought $44,746,261",
-     "spy_same_days_pct": -8.76,
-     "excess_pct": 9.57,
+     "spy_same_days_pct": -4.67,
+     "excess_pct": 8.57,
      "size_x": 1.0,
      "stop_pct": 9.6,
      "industry": "Hotels & Motels"
@@ -1005,11 +1008,11 @@
     {
      "symbol": "LSCC",
      "since": "2026-11-05",
-     "value": 3333.62,
-     "return_pct": 67.04,
+     "value": 3618.89,
+     "return_pct": 81.33,
      "why": "Tamer Ford (President & CEO) bought $585,045",
-     "spy_same_days_pct": -9.06,
-     "excess_pct": 76.09,
+     "spy_same_days_pct": -4.97,
+     "excess_pct": 86.31,
      "size_x": 1.0,
      "stop_pct": 15.9,
      "industry": "Semiconductors & Related Devices"
@@ -1017,11 +1020,11 @@
     {
      "symbol": "INTC",
      "since": "2026-11-05",
-     "value": 1890.39,
-     "return_pct": -5.2,
+     "value": 2071.85,
+     "return_pct": 3.9,
      "why": "TAN LIP BU (CEO) bought $9,709,680",
-     "spy_same_days_pct": -9.06,
-     "excess_pct": 3.85,
+     "spy_same_days_pct": -4.97,
+     "excess_pct": 8.87,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Semiconductors & Related Devices"
@@ -1029,11 +1032,11 @@
     {
      "symbol": "SPXC",
      "since": "2026-11-06",
-     "value": 1996.72,
-     "return_pct": 0.18,
+     "value": 2070.54,
+     "return_pct": 3.88,
      "why": "Deck Brian A (Director) bought $493,020",
-     "spy_same_days_pct": -5.26,
-     "excess_pct": 5.44,
+     "spy_same_days_pct": -1.01,
+     "excess_pct": 4.89,
      "size_x": 1.0,
      "stop_pct": 13.7,
      "industry": "Metalworkg Machinery & Equipment"
@@ -1041,11 +1044,11 @@
     {
      "symbol": "GLXY",
      "since": "2026-11-06",
-     "value": 1252.57,
-     "return_pct": -37.13,
+     "value": 1510.86,
+     "return_pct": -24.16,
      "why": "Novogratz Michael (Chief Executive Officer) bought $3,152,305",
-     "spy_same_days_pct": -5.26,
-     "excess_pct": -31.87,
+     "spy_same_days_pct": -1.01,
+     "excess_pct": -23.15,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Security Brokers, Dealers & Flotation Companies"
@@ -1053,11 +1056,11 @@
     {
      "symbol": "BKR",
      "since": "2026-11-06",
-     "value": 1907.04,
-     "return_pct": -4.18,
+     "value": 2027.76,
+     "return_pct": 1.88,
      "why": "RICE JOHN G (Director) bought $531,000",
-     "spy_same_days_pct": -5.26,
-     "excess_pct": 1.08,
+     "spy_same_days_pct": -1.01,
+     "excess_pct": 2.89,
      "size_x": 1.0,
      "stop_pct": 12.6,
      "industry": "Oil & Gas Field Machinery & Equipment"
@@ -1065,11 +1068,11 @@
     {
      "symbol": "FBRT",
      "since": "2026-11-06",
-     "value": 1834.74,
-     "return_pct": -7.87,
+     "value": 1927.71,
+     "return_pct": -3.2,
      "why": "Byrne Richard J (Chairman and CEO) bought $998,364",
-     "spy_same_days_pct": -5.26,
-     "excess_pct": -2.61,
+     "spy_same_days_pct": -1.01,
+     "excess_pct": -2.19,
      "size_x": 1.0,
      "stop_pct": 9.8,
      "industry": "Real Estate Investment Trusts"
@@ -1077,11 +1080,11 @@
     {
      "symbol": "AN",
      "since": "2026-11-06",
-     "value": 1838.15,
-     "return_pct": -7.63,
+     "value": 1880.49,
+     "return_pct": -5.51,
      "why": "Manley Michael Mark (CEO and Director) bought $349,350",
-     "spy_same_days_pct": -5.26,
-     "excess_pct": -2.37,
+     "spy_same_days_pct": -1.01,
+     "excess_pct": -4.5,
      "size_x": 1.0,
      "stop_pct": 11.2,
      "industry": "Retail-Auto Dealers & Gasoline Stations"
@@ -1089,11 +1092,11 @@
     {
      "symbol": "CACC",
      "since": "2026-11-06",
-     "value": 1682.14,
-     "return_pct": -15.47,
+     "value": 1752.71,
+     "return_pct": -11.92,
      "why": "TRYFOROS THOMAS N (Director) bought $1,455,600",
-     "spy_same_days_pct": -5.26,
-     "excess_pct": -10.21,
+     "spy_same_days_pct": -1.01,
+     "excess_pct": -10.91,
      "size_x": 1.0,
      "stop_pct": 12.6,
      "industry": "Personal Credit Institutions"
@@ -1101,11 +1104,11 @@
     {
      "symbol": "LBRT",
      "since": "2026-11-06",
-     "value": 1888.27,
-     "return_pct": -5.16,
+     "value": 2130.78,
+     "return_pct": 7.02,
      "why": "Gusek Ron (CEO and President) bought $377,335",
-     "spy_same_days_pct": -5.26,
-     "excess_pct": 0.1,
+     "spy_same_days_pct": -1.01,
+     "excess_pct": 8.03,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Oil & Gas Field Services, NEC"
@@ -1113,11 +1116,11 @@
     {
      "symbol": "BXMT",
      "since": "2026-11-06",
-     "value": 1745.77,
-     "return_pct": -12.32,
+     "value": 1856.5,
+     "return_pct": -6.75,
      "why": "Johnson Timothy Steven (Chief Executive Officer) bought $1,035,351",
-     "spy_same_days_pct": -5.26,
-     "excess_pct": -7.05,
+     "spy_same_days_pct": -1.01,
+     "excess_pct": -5.74,
      "size_x": 1.0,
      "stop_pct": 9.5,
      "industry": "Real Estate Investment Trusts"
@@ -1125,11 +1128,11 @@
     {
      "symbol": "KYN",
      "since": "2026-11-09",
-     "value": 2061.14,
-     "return_pct": 2.1,
+     "value": 2090.45,
+     "return_pct": 3.55,
      "why": "Baker James C (President) bought $331,085",
-     "spy_same_days_pct": -6.17,
-     "excess_pct": 8.27,
+     "spy_same_days_pct": -1.96,
+     "excess_pct": 5.51,
      "size_x": 1.0,
      "stop_pct": 6.4,
      "industry": ""
@@ -1137,11 +1140,11 @@
     {
      "symbol": "CVS",
      "since": "2026-11-09",
-     "value": 1828.97,
-     "return_pct": -9.43,
+     "value": 1883.07,
+     "return_pct": -6.75,
      "why": "Shah Prem S (EVP and Group President) bought $2,001,315",
-     "spy_same_days_pct": -6.17,
-     "excess_pct": -3.25,
+     "spy_same_days_pct": -1.96,
+     "excess_pct": -4.79,
      "size_x": 1.0,
      "stop_pct": 9.9,
      "industry": "Retail-Drug Stores and Proprietary Stores"
@@ -1149,11 +1152,11 @@
     {
      "symbol": "MDGL",
      "since": "2026-11-09",
-     "value": 2277.93,
-     "return_pct": 12.79,
+     "value": 2226.43,
+     "return_pct": 10.24,
      "why": "BAKER BROS. ADVISORS LP (Director) bought $793,220",
-     "spy_same_days_pct": -6.17,
-     "excess_pct": 18.97,
+     "spy_same_days_pct": -1.96,
+     "excess_pct": 12.21,
      "size_x": 1.0,
      "stop_pct": 15.6,
      "industry": "Pharmaceutical Preparations"
@@ -1161,11 +1164,11 @@
     {
      "symbol": "DKNG",
      "since": "2026-11-10",
-     "value": 1690.13,
-     "return_pct": -15.85,
+     "value": 1835.46,
+     "return_pct": -8.62,
      "why": "Ellingson Alan Wayne (Chief Financial Officer) bought $349,987",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": -8.93,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": -5.87,
      "size_x": 1.0,
      "stop_pct": 18.5,
      "industry": "Services-Miscellaneous Amusement & Recreation"
@@ -1173,11 +1176,11 @@
     {
      "symbol": "NLY",
      "since": "2026-11-10",
-     "value": 1824.02,
-     "return_pct": -9.26,
+     "value": 1875.4,
+     "return_pct": -6.7,
      "why": "Wede Scott (Director) bought $940,000",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": -2.33,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": -3.95,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Real Estate Investment Trusts"
@@ -1185,11 +1188,11 @@
     {
      "symbol": "GFS",
      "since": "2026-11-10",
-     "value": 1886.49,
-     "return_pct": -6.14,
+     "value": 2013.47,
+     "return_pct": 0.17,
      "why": "LAZAR JACK R (Director) bought $380,000",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 0.78,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 2.92,
      "size_x": 1.0,
      "stop_pct": 16.7,
      "industry": "Semiconductors & Related Devices"
@@ -1197,11 +1200,11 @@
     {
      "symbol": "MTDR",
      "since": "2026-11-10",
-     "value": 1727.71,
-     "return_pct": -14.07,
+     "value": 1781.12,
+     "return_pct": -11.41,
      "why": "Foran Joseph Wm (Chairman and CEO) bought $256,800",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": -7.14,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": -8.66,
      "size_x": 1.0,
      "stop_pct": 12.6,
      "industry": "Crude Petroleum & Natural Gas"
@@ -1209,11 +1212,11 @@
     {
      "symbol": "WCC",
      "since": "2026-11-10",
-     "value": 1894.17,
-     "return_pct": -5.84,
+     "value": 2018.41,
+     "return_pct": 0.33,
      "why": "Dev Indraneel (EVP & CFO) bought $503,527",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 1.08,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 3.08,
      "size_x": 1.0,
      "stop_pct": 17.3,
      "industry": "Wholesale-Electrical Apparatus & Equipment, Wiring Supplies "
@@ -1221,11 +1224,11 @@
     {
      "symbol": "LUMN",
      "since": "2026-11-10",
-     "value": 2138.34,
-     "return_pct": 6.31,
+     "value": 2385.93,
+     "return_pct": 18.62,
      "why": "Johnson Kathleen E (Chief Executive Officer) bought $396,890",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 13.24,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 21.37,
      "size_x": 1.0,
      "stop_pct": 18.4,
      "industry": "Telephone Communications (No Radiotelephone)"
@@ -1233,11 +1236,11 @@
     {
      "symbol": "KMI",
      "since": "2026-11-10",
-     "value": 2060.56,
-     "return_pct": 2.33,
+     "value": 2167.86,
+     "return_pct": 7.66,
      "why": "KINDER RICHARD D (Executive Chairman) bought $14,994,200",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 9.26,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 10.41,
      "size_x": 1.0,
      "stop_pct": 8.4,
      "industry": "Natural Gas Transmission"
@@ -1245,11 +1248,11 @@
     {
      "symbol": "ROK",
      "since": "2026-11-10",
-     "value": 1959.09,
-     "return_pct": -2.77,
+     "value": 2050.88,
+     "return_pct": 1.79,
      "why": "Moret Blake D. (President and CEO) bought $931,731",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 4.15,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 4.53,
      "size_x": 1.0,
      "stop_pct": 11.5,
      "industry": "Measuring & Controlling Devices, NEC"
@@ -1257,11 +1260,11 @@
     {
      "symbol": "BSM",
      "since": "2026-11-11",
-     "value": 1875.26,
-     "return_pct": -8.27,
+     "value": 1894.35,
+     "return_pct": -7.33,
      "why": "Carter Thomas L Jr (Executive Chairman) bought $686,290",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": -0.25,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": -3.45,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Crude Petroleum & Natural Gas"
@@ -1269,11 +1272,11 @@
     {
      "symbol": "PSEC",
      "since": "2026-11-11",
-     "value": 1432.74,
-     "return_pct": -29.92,
+     "value": 1678.36,
+     "return_pct": -17.91,
      "why": "Barry John F (CHIEF EXECUTIVE OFFICER) bought $1,727,314",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": -21.91,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": -14.02,
      "size_x": 1.0,
      "stop_pct": 17.8,
      "industry": ""
@@ -1281,11 +1284,11 @@
     {
      "symbol": "STVN",
      "since": "2026-11-11",
-     "value": 2169.49,
-     "return_pct": 6.15,
+     "value": 2160.71,
+     "return_pct": 5.72,
      "why": "MOREL DONALD E JR (Director) bought $326,750",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": 14.17,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": 9.61,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -1293,11 +1296,11 @@
     {
      "symbol": "TXO",
      "since": "2026-11-11",
-     "value": 1777.14,
-     "return_pct": -13.04,
+     "value": 1802.72,
+     "return_pct": -11.79,
      "why": "SIMPSON BOB R (Director) bought $1,170,505",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": -5.02,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": -7.9,
      "size_x": 1.0,
      "stop_pct": 10.0,
      "industry": "Crude Petroleum & Natural Gas"
@@ -1305,11 +1308,11 @@
     {
      "symbol": "CRH",
      "since": "2026-11-11",
-     "value": 1800.06,
-     "return_pct": -11.91,
+     "value": 1832.51,
+     "return_pct": -10.32,
      "why": "FEARON RICHARD H (Director) bought $569,700",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": -3.89,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": -6.43,
      "size_x": 1.0,
      "stop_pct": 9.3,
      "industry": "Cement, Hydraulic"
@@ -1317,11 +1320,11 @@
     {
      "symbol": "FUN",
      "since": "2026-11-11",
-     "value": 1568.93,
-     "return_pct": -23.22,
+     "value": 1716.25,
+     "return_pct": -16.01,
      "why": "JAFFER REHAN (Director) bought $4,128,000",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": -15.21,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": -12.12,
      "size_x": 1.0,
      "stop_pct": 18.5,
      "industry": "Services-Amusement & Recreation Services"
@@ -1329,11 +1332,11 @@
     {
      "symbol": "MP",
      "since": "2026-11-13",
-     "value": 1751.59,
-     "return_pct": -13.04,
+     "value": 1891.09,
+     "return_pct": -6.11,
      "why": "Rosenthal Michael Stuart (Chief Operating Officer) bought $372,000",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -4.63,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -1.81,
      "size_x": 1.0,
      "stop_pct": 17.4,
      "industry": "Metal Mining"
@@ -1341,11 +1344,11 @@
     {
      "symbol": "LILA",
      "since": "2026-11-13",
-     "value": 1975.05,
-     "return_pct": -2.02,
+     "value": 2135.91,
+     "return_pct": 5.96,
      "why": "DE ANGOITIA ALFONSO (Director) bought $4,983,488",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 6.39,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": 10.26,
      "size_x": 1.0,
      "stop_pct": 12.2,
      "industry": "Cable & Other Pay Television Services"
@@ -1353,11 +1356,11 @@
     {
      "symbol": "TH",
      "since": "2026-11-13",
-     "value": 2062.82,
-     "return_pct": 2.35,
+     "value": 2210.65,
+     "return_pct": 9.68,
      "why": "Archer James Bradley (Director and CEO and President) bought $312,675",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 10.76,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": 13.98,
      "size_x": 1.0,
      "stop_pct": 23.1,
      "industry": "Hotels, Rooming Houses, Camps & Other Lodging Places"
@@ -1365,11 +1368,11 @@
     {
      "symbol": "TEAM",
      "since": "2026-11-13",
-     "value": 1596.56,
-     "return_pct": -20.73,
+     "value": 1664.89,
+     "return_pct": -17.34,
      "why": "Cannon-Brookes Michael (CEO, Co-Founder) bought $1,497,212",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -12.32,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -13.04,
      "size_x": 1.0,
      "stop_pct": 18.8,
      "industry": "Services-Prepackaged Software"
@@ -1377,11 +1380,11 @@
     {
      "symbol": "EQPT",
      "since": "2026-11-13",
-     "value": 2025.81,
-     "return_pct": 0.64,
+     "value": 2148.29,
+     "return_pct": 6.73,
      "why": "HILL W BRYAN (Director) bought $554,116",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 9.05,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": 11.03,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Services-Equipment Rental & Leasing, NEC"
@@ -1389,11 +1392,11 @@
     {
      "symbol": "BOOT",
      "since": "2026-11-13",
-     "value": 1951.18,
-     "return_pct": -2.95,
+     "value": 2066.69,
+     "return_pct": 2.8,
      "why": "Watkins James M (CFO & SECRETARY) bought $270,740",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 5.46,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": 7.1,
      "size_x": 1.0,
      "stop_pct": 13.7,
      "industry": "Retail-Shoe Stores"
@@ -1401,11 +1404,11 @@
     {
      "symbol": "ALNY",
      "since": "2026-11-13",
-     "value": 2145.28,
-     "return_pct": 6.72,
+     "value": 2173.65,
+     "return_pct": 8.13,
      "why": "SCHULMAN AMY W (Director) bought $299,526",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 15.13,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": 12.43,
      "size_x": 1.0,
      "stop_pct": 20.2,
      "industry": "Pharmaceutical Preparations"
@@ -1413,11 +1416,11 @@
     {
      "symbol": "COHR",
      "since": "2026-11-13",
-     "value": 2264.16,
-     "return_pct": 12.55,
+     "value": 2564.55,
+     "return_pct": 27.49,
      "why": "ANDERSON JAMES ROBERT (CEO) bought $997,400",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 20.96,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": 31.79,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Optical Instruments & Lenses"
@@ -1425,11 +1428,11 @@
     {
      "symbol": "BLMN",
      "since": "2026-11-13",
-     "value": 1889.62,
-     "return_pct": -5.97,
+     "value": 2060.19,
+     "return_pct": 2.52,
      "why": "Spanos Mike (CEO) bought $502,000",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 2.44,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": 6.82,
      "size_x": 1.0,
      "stop_pct": 18.1,
      "industry": "Retail-Eating  Places"
@@ -1437,11 +1440,11 @@
     {
      "symbol": "BKD",
      "since": "2026-11-13",
-     "value": 2044.23,
-     "return_pct": 1.75,
+     "value": 2219.08,
+     "return_pct": 10.45,
      "why": "WINKLE C CHRISTIAN (Director) bought $358,068",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 10.16,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": 14.75,
      "size_x": 1.0,
      "stop_pct": 16.5,
      "industry": "Services-Nursing & Personal Care Facilities"
@@ -1449,11 +1452,11 @@
     {
      "symbol": "KGS",
      "since": "2026-11-16",
-     "value": 1948.64,
-     "return_pct": -0.61,
+     "value": 2072.22,
+     "return_pct": 5.69,
      "why": "Darden Alexander Newsom (Director) bought $449,900",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": 6.52,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": 8.66,
      "size_x": 1.0,
      "stop_pct": 16.6,
      "industry": "Natural Gas Transmission"
@@ -1461,35 +1464,30 @@
     {
      "symbol": "AKAM",
      "since": "2026-11-16",
-     "value": 1953.01,
-     "return_pct": 29.42,
+     "value": 2109.11,
+     "return_pct": 39.76,
      "why": "LEIGHTON F THOMSON (Chief Executive Officer) bought $2,552,400",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": 36.55,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": 42.73,
      "size_x": 1.0,
      "stop_pct": 14.5,
      "industry": "Services-Business Services, NEC"
     }
    ],
    "invested_pct": 100.0,
-   "open_excess_pct": 4.92,
-   "skill_vs_spy_pct": 2.67,
+   "open_excess_pct": 6.29,
+   "skill_vs_spy_pct": 3.84,
    "trades_measured": 50,
-   "trades_beating_spy_pct": 60.0,
+   "trades_beating_spy_pct": 58.0,
    "pending": [
-    "ABSI",
-    "BRSL",
-    "CAPL",
-    "KDP",
-    "NTRS",
-    "APA",
-    "RBCAA",
-    "LOBO",
     "JMIA",
     "LYCA",
     "JUSH",
     "LIF",
-    "XPRO"
+    "XPRO",
+    "BBCI",
+    "LX",
+    "ELUT"
    ],
    "closed_trades": 0,
    "win_pct": null,
@@ -1629,49 +1627,13 @@
     [
      "2026-12-16",
      95100.86
+    ],
+    [
+     "2026-12-18",
+     100394.02
     ]
    ],
    "events": [
-    {
-     "date": "2026-12-15",
-     "sym": "GAME",
-     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "VYLR",
-     "what": "NO_TRADE: all 50 slots are full"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "NKLR",
-     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "SF",
-     "what": "NO_TRADE: all 50 slots are full"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "GAIIX",
-     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
-    },
-    {
-     "date": "2026-12-17",
-     "sym": "BGH",
-     "what": "NO_TRADE: all 50 slots are full"
-    },
-    {
-     "date": "2026-12-17",
-     "sym": "SYM",
-     "what": "NO_TRADE: all 50 slots are full"
-    },
-    {
-     "date": "2026-12-17",
-     "sym": "LOGC",
-     "what": "NO_TRADE: all 50 slots are full"
-    },
     {
      "date": "2026-12-17",
      "sym": "QSI",
@@ -1706,10 +1668,50 @@
      "date": "2026-12-18",
      "sym": "FLG",
      "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "ABSI",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "BRSL",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "CAPL",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "KDP",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "NTRS",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "APA",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "RBCAA",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "LOBO",
+     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
     }
    ],
-   "margin_vs_spy_pct": 3.57,
-   "gbp100_now": 95.1,
+   "margin_vs_spy_pct": 4.76,
+   "gbp100_now": 100.39,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -1717,22 +1719,22 @@
    "label": "3+ members of Congress disclose buying the same stock within 60 days",
    "hold_days": 60,
    "started": "2026-11-01",
-   "value": 99957.58,
+   "value": 101369.45,
    "paused": false,
-   "drawdown_pct": -1.31,
+   "drawdown_pct": 0.0,
    "max_drawdown_pct": -1.96,
    "stops_hit": 0,
-   "return_pct": -0.04,
+   "return_pct": 1.37,
    "cash": 65981.15,
    "open": [
     {
      "symbol": "T",
      "since": "2026-11-02",
-     "value": 2122.88,
-     "return_pct": 6.14,
+     "value": 2235.5,
+     "return_pct": 11.78,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -8.33,
-     "excess_pct": 14.48,
+     "spy_same_days_pct": -4.22,
+     "excess_pct": 16.0,
      "size_x": 1.0,
      "stop_pct": 9.0,
      "industry": "Telephone Communications (No Radiotelephone)"
@@ -1740,11 +1742,11 @@
     {
      "symbol": "LLY",
      "since": "2026-11-13",
-     "value": 1860.86,
-     "return_pct": -7.05,
+     "value": 1838.34,
+     "return_pct": -8.17,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 1.36,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -3.87,
      "size_x": 1.0,
      "stop_pct": 8.9,
      "industry": "Pharmaceutical Preparations"
@@ -1752,11 +1754,11 @@
     {
      "symbol": "CMS",
      "since": "2026-11-20",
-     "value": 1927.3,
-     "return_pct": -3.63,
+     "value": 1956.54,
+     "return_pct": -2.17,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -1.19,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -4.1,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Electric & Other Services Combined"
@@ -1764,11 +1766,11 @@
     {
      "symbol": "GLW",
      "since": "2026-11-20",
-     "value": 2044.69,
-     "return_pct": 2.25,
+     "value": 2161.46,
+     "return_pct": 8.09,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": 4.69,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": 6.15,
      "size_x": 1.0,
      "stop_pct": 20.1,
      "industry": "Drawing & Insulating of  Nonferrous Wire"
@@ -1776,11 +1778,11 @@
     {
      "symbol": "KO",
      "since": "2026-11-20",
-     "value": 1924.55,
-     "return_pct": -3.59,
+     "value": 1929.51,
+     "return_pct": -3.34,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -1.15,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -5.28,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Beverages"
@@ -1788,11 +1790,11 @@
     {
      "symbol": "TXN",
      "since": "2026-11-27",
-     "value": 1991.34,
-     "return_pct": -0.65,
+     "value": 2185.47,
+     "return_pct": 9.03,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": 3.44,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": 8.82,
      "size_x": 1.0,
      "stop_pct": 17.4,
      "industry": "Semiconductors & Related Devices"
@@ -1800,11 +1802,11 @@
     {
      "symbol": "ISRG",
      "since": "2026-11-27",
-     "value": 1892.12,
-     "return_pct": -5.66,
+     "value": 1940.08,
+     "return_pct": -3.26,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": -1.56,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": -3.47,
      "size_x": 1.0,
      "stop_pct": 8.6,
      "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies"
@@ -1812,11 +1814,11 @@
     {
      "symbol": "PLD",
      "since": "2026-11-27",
-     "value": 1988.85,
-     "return_pct": -0.83,
+     "value": 2039.49,
+     "return_pct": 1.7,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": 3.27,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": 1.49,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Real Estate Investment Trusts"
@@ -1824,11 +1826,11 @@
     {
      "symbol": "MU",
      "since": "2026-11-27",
-     "value": 2547.57,
-     "return_pct": 27.05,
+     "value": 2562.12,
+     "return_pct": 27.78,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": 31.14,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": 27.57,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Semiconductors & Related Devices"
@@ -1836,11 +1838,11 @@
     {
      "symbol": "CCI",
      "since": "2026-11-27",
-     "value": 2126.94,
-     "return_pct": 6.02,
+     "value": 2181.46,
+     "return_pct": 8.74,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": 10.11,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": 8.53,
      "size_x": 1.0,
      "stop_pct": 7.6,
      "industry": "Real Estate Investment Trusts"
@@ -1848,10 +1850,10 @@
     {
      "symbol": "C",
      "since": "2026-11-27",
-     "value": 1826.96,
-     "return_pct": -8.94,
+     "value": 1913.23,
+     "return_pct": -4.64,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -4.09,
+     "spy_same_days_pct": 0.21,
      "excess_pct": -4.85,
      "size_x": 1.0,
      "stop_pct": 7.6,
@@ -1860,11 +1862,11 @@
     {
      "symbol": "KLAC",
      "since": "2026-11-27",
-     "value": 2024.21,
-     "return_pct": 0.9,
+     "value": 2195.3,
+     "return_pct": 9.42,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": 4.99,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": 9.21,
      "size_x": 1.0,
      "stop_pct": 21.9,
      "industry": "Optical Instruments & Lenses"
@@ -1872,11 +1874,11 @@
     {
      "symbol": "TSLA",
      "since": "2026-11-27",
-     "value": 1861.5,
-     "return_pct": -7.24,
+     "value": 2013.93,
+     "return_pct": 0.36,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": -3.14,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": 0.15,
      "size_x": 1.0,
      "stop_pct": 13.2,
      "industry": "Motor Vehicles & Passenger Car Bodies"
@@ -1884,11 +1886,11 @@
     {
      "symbol": "SPGI",
      "since": "2026-12-11",
-     "value": 1949.04,
-     "return_pct": -2.44,
+     "value": 2006.04,
+     "return_pct": 0.41,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -0.95,
-     "excess_pct": -1.49,
+     "spy_same_days_pct": 3.49,
+     "excess_pct": -3.08,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Services-Consumer Credit Reporting, Collection Agencies"
@@ -1896,11 +1898,11 @@
     {
      "symbol": "AMZN",
      "since": "2026-12-14",
-     "value": 1968.39,
-     "return_pct": -1.23,
+     "value": 2079.2,
+     "return_pct": 4.33,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -1.61,
-     "excess_pct": 0.38,
+     "spy_same_days_pct": 2.8,
+     "excess_pct": 1.53,
      "size_x": 1.0,
      "stop_pct": 8.4,
      "industry": "Retail-Catalog & Mail-Order Houses"
@@ -1908,11 +1910,11 @@
     {
      "symbol": "MRVL",
      "since": "2026-12-14",
-     "value": 2087.83,
-     "return_pct": 4.77,
+     "value": 2298.39,
+     "return_pct": 15.33,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -1.61,
-     "excess_pct": 6.38,
+     "spy_same_days_pct": 2.8,
+     "excess_pct": 12.53,
      "size_x": 1.0,
      "stop_pct": 20.5,
      "industry": "Semiconductors & Related Devices"
@@ -1920,19 +1922,19 @@
     {
      "symbol": "PFE",
      "since": "2026-12-14",
-     "value": 1831.4,
-     "return_pct": -8.05,
+     "value": 1852.23,
+     "return_pct": -7.0,
      "why": "3 members bought within 60 days",
-     "spy_same_days_pct": -1.61,
-     "excess_pct": -6.44,
+     "spy_same_days_pct": 2.8,
+     "excess_pct": -9.81,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Pharmaceutical Preparations"
     }
    ],
-   "invested_pct": 34.0,
-   "open_excess_pct": 4.25,
-   "skill_vs_spy_pct": 3.55,
+   "invested_pct": 34.9,
+   "open_excess_pct": 4.17,
+   "skill_vs_spy_pct": 3.38,
    "trades_measured": 17,
    "trades_beating_spy_pct": 58.8,
    "pending": [],
@@ -2074,6 +2076,10 @@
     [
      "2026-12-16",
      99957.58
+    ],
+    [
+     "2026-12-18",
+     101369.45
     ]
    ],
    "events": [
@@ -2153,8 +2159,8 @@
      "what": "TRADE: 3 members bought within 60 days. Bought $1,991 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 27.69; RSI 41 is neutral"
     }
    ],
-   "margin_vs_spy_pct": 8.43,
-   "gbp100_now": 99.96,
+   "margin_vs_spy_pct": 5.74,
+   "gbp100_now": 101.37,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -2162,22 +2168,22 @@
    "label": "A member of Congress discloses a $100k+ purchase",
    "hold_days": 60,
    "started": "2026-11-01",
-   "value": 99995.96,
+   "value": 100412.91,
    "paused": false,
-   "drawdown_pct": -0.22,
+   "drawdown_pct": 0.0,
    "max_drawdown_pct": -0.51,
    "stops_hit": 0,
-   "return_pct": -0.0,
+   "return_pct": 0.41,
    "cash": 88021.22,
    "open": [
     {
      "symbol": "ORCL",
      "since": "2026-11-20",
-     "value": 2069.53,
-     "return_pct": 3.48,
+     "value": 2217.54,
+     "return_pct": 10.88,
      "why": "Donald J Trump disclosed about $175,000",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": 5.92,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": 8.94,
      "size_x": 1.0,
      "stop_pct": 18.5,
      "industry": "Services-Prepackaged Software"
@@ -2185,11 +2191,11 @@
     {
      "symbol": "AAPL",
      "since": "2026-11-20",
-     "value": 1845.63,
-     "return_pct": -7.59,
+     "value": 1908.87,
+     "return_pct": -4.43,
      "why": "Donald J Trump disclosed about $175,000",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -5.15,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -6.36,
      "size_x": 1.0,
      "stop_pct": 6.5,
      "industry": "Electronic Computers"
@@ -2197,11 +2203,11 @@
     {
      "symbol": "ROL",
      "since": "2026-11-20",
-     "value": 1881.82,
-     "return_pct": -5.72,
+     "value": 1934.32,
+     "return_pct": -3.09,
      "why": "Donald J Trump disclosed about $175,000",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -3.28,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -5.03,
      "size_x": 1.0,
      "stop_pct": 8.1,
      "industry": "Services-To Dwellings & Other Buildings"
@@ -2209,11 +2215,11 @@
     {
      "symbol": "CME",
      "since": "2026-11-20",
-     "value": 1978.42,
-     "return_pct": -0.85,
+     "value": 2012.18,
+     "return_pct": 0.84,
      "why": "Donald J Trump disclosed about $175,000",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": 1.59,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -1.1,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services"
@@ -2221,11 +2227,11 @@
     {
      "symbol": "PEP",
      "since": "2026-11-20",
-     "value": 1951.87,
-     "return_pct": -2.16,
+     "value": 1998.76,
+     "return_pct": 0.19,
      "why": "Donald J Trump disclosed about $175,000",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": 0.28,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -1.75,
      "size_x": 1.0,
      "stop_pct": 6.6,
      "industry": "Beverages"
@@ -2233,21 +2239,21 @@
     {
      "symbol": "NRG",
      "since": "2026-11-20",
-     "value": 2247.48,
-     "return_pct": 12.66,
+     "value": 2320.01,
+     "return_pct": 16.29,
      "why": "Donald J Trump disclosed about $375,000",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": 15.1,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": 14.35,
      "size_x": 1.0,
      "stop_pct": 14.0,
      "industry": "Electric Services"
     }
    ],
-   "invested_pct": 12.0,
-   "open_excess_pct": 2.85,
-   "skill_vs_spy_pct": 2.41,
+   "invested_pct": 12.3,
+   "open_excess_pct": 2.06,
+   "skill_vs_spy_pct": 1.51,
    "trades_measured": 6,
-   "trades_beating_spy_pct": 66.7,
+   "trades_beating_spy_pct": 33.3,
    "pending": [],
    "closed_trades": 0,
    "win_pct": null,
@@ -2387,6 +2393,10 @@
     [
      "2026-12-16",
      99995.96
+    ],
+    [
+     "2026-12-18",
+     100412.91
     ]
    ],
    "events": [
@@ -2421,8 +2431,8 @@
      "what": "TRADE: Donald J Trump disclosed about $375,000. Bought $1,994 (2.0% of the portfolio, the 2% cap) at the 2026-11-20 open, 92.00; RSI 47 is neutral"
     }
    ],
-   "margin_vs_spy_pct": 8.47,
-   "gbp100_now": 100.0,
+   "margin_vs_spy_pct": 4.78,
+   "gbp100_now": 100.41,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -2430,22 +2440,22 @@
    "label": "The terminal's own signal score reaches 8+",
    "hold_days": 20,
    "started": "2026-11-01",
-   "value": 95179.64,
+   "value": 98176.06,
    "paused": false,
-   "drawdown_pct": -5.97,
+   "drawdown_pct": -2.91,
    "max_drawdown_pct": -10.44,
    "stops_hit": 0,
-   "return_pct": -4.82,
-   "cash": 24367.17,
+   "return_pct": -1.82,
+   "cash": 16508.48,
    "open": [
     {
      "symbol": "OTF",
      "since": "2026-12-01",
-     "value": 1731.86,
-     "return_pct": -10.47,
+     "value": 1760.86,
+     "return_pct": -8.97,
      "why": "score 13: 3 insiders bought $709,943 in 30 days (last 2026-11-25); CFO and COO Lamm, Jonathan bought $188,201 on 2026-11-25",
-     "spy_same_days_pct": -5.35,
-     "excess_pct": -5.11,
+     "spy_same_days_pct": -1.11,
+     "excess_pct": -7.86,
      "size_x": 1.0,
      "stop_pct": 6.1,
      "industry": ""
@@ -2453,11 +2463,11 @@
     {
      "symbol": "IESC",
      "since": "2026-12-01",
-     "value": 1742.61,
-     "return_pct": -9.89,
+     "value": 1803.47,
+     "return_pct": -6.74,
      "why": "score 11: 2 insiders bought $694,150 in 30 days (last 2026-11-24); Director Gendell David B. bought $164,000 on 2026-11-24",
-     "spy_same_days_pct": -5.35,
-     "excess_pct": -4.53,
+     "spy_same_days_pct": -1.11,
+     "excess_pct": -5.63,
      "size_x": 1.0,
      "stop_pct": 17.8,
      "industry": "Electrical Work"
@@ -2465,11 +2475,11 @@
     {
      "symbol": "BSM",
      "since": "2026-12-02",
-     "value": 1818.76,
-     "return_pct": -6.38,
+     "value": 1837.27,
+     "return_pct": -5.43,
      "why": "score 10: 2 insiders bought $1,319,137 in 30 days (last 2026-11-24); Director DeWalch D Mark bought $295,259 on 2026-11-24",
-     "spy_same_days_pct": -5.66,
-     "excess_pct": -0.72,
+     "spy_same_days_pct": -1.43,
+     "excess_pct": -4.0,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Crude Petroleum & Natural Gas"
@@ -2477,11 +2487,11 @@
     {
      "symbol": "SCM",
      "since": "2026-12-02",
-     "value": 1733.03,
-     "return_pct": -10.76,
+     "value": 1859.91,
+     "return_pct": -4.22,
      "why": "score 10: 2 insiders bought $396,931 in 30 days (last 2026-11-24); Director Bilger Bruce R bought $191,119 on 2026-11-23",
-     "spy_same_days_pct": -5.66,
-     "excess_pct": -5.09,
+     "spy_same_days_pct": -1.43,
+     "excess_pct": -2.79,
      "size_x": 1.0,
      "stop_pct": 10.2,
      "industry": ""
@@ -2489,11 +2499,11 @@
     {
      "symbol": "INR",
      "since": "2026-12-02",
-     "value": 1632.92,
-     "return_pct": -15.86,
+     "value": 1695.49,
+     "return_pct": -12.64,
      "why": "score 10: 2 insiders bought $363,388 in 30 days (last 2026-11-27); Director GRAY STEVEN D bought $200,159 on 2026-11-25",
-     "spy_same_days_pct": -5.66,
-     "excess_pct": -10.2,
+     "spy_same_days_pct": -1.43,
+     "excess_pct": -11.21,
      "size_x": 1.0,
      "stop_pct": 12.4,
      "industry": "Crude Petroleum & Natural Gas"
@@ -2501,11 +2511,11 @@
     {
      "symbol": "BKD",
      "since": "2026-12-03",
-     "value": 1937.57,
-     "return_pct": -0.19,
+     "value": 2103.3,
+     "return_pct": 8.35,
      "why": "score 12: 3 insiders bought $914,378 in 30 days (last 2026-12-01); Director FIORAVANTI MARK bought $460,760 on 2026-12-01",
-     "spy_same_days_pct": -5.04,
-     "excess_pct": 4.85,
+     "spy_same_days_pct": -0.78,
+     "excess_pct": 9.13,
      "size_x": 1.0,
      "stop_pct": 10.7,
      "industry": "Services-Nursing & Personal Care Facilities"
@@ -2513,11 +2523,11 @@
     {
      "symbol": "GAM",
      "since": "2026-12-03",
-     "value": 1861.49,
-     "return_pct": -4.07,
+     "value": 1892.28,
+     "return_pct": -2.49,
      "why": "score 11: 3 insiders bought $331,678 in 30 days (last 2026-12-01); Insider DAVIDSON SPENCER bought $220,000 on 2026-12-01",
-     "spy_same_days_pct": -5.04,
-     "excess_pct": 0.97,
+     "spy_same_days_pct": -0.78,
+     "excess_pct": -1.71,
      "size_x": 1.0,
      "stop_pct": 6.8,
      "industry": ""
@@ -2525,11 +2535,11 @@
     {
      "symbol": "APLD",
      "since": "2026-12-03",
-     "value": 1377.85,
-     "return_pct": -29.0,
+     "value": 1536.93,
+     "return_pct": -20.8,
      "why": "score 10: 2 insiders bought $1,244,050 in 30 days (last 2026-11-30); Director MILLER DOUGLAS S bought $275,800 on 2026-11-30",
-     "spy_same_days_pct": -5.04,
-     "excess_pct": -23.96,
+     "spy_same_days_pct": -0.78,
+     "excess_pct": -20.03,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Services-Computer Processing & Data Preparation"
@@ -2537,11 +2547,11 @@
     {
      "symbol": "GPRE",
      "since": "2026-12-04",
-     "value": 1968.58,
-     "return_pct": 1.41,
+     "value": 2016.36,
+     "return_pct": 3.87,
      "why": "score 24: 6 insiders bought $452,612 in 30 days (last 2026-12-02); Director GRASSI CARL J. bought $116,900 on 2026-12-02",
-     "spy_same_days_pct": -5.17,
-     "excess_pct": 6.58,
+     "spy_same_days_pct": -0.92,
+     "excess_pct": 4.79,
      "size_x": 1.0,
      "stop_pct": 12.1,
      "industry": "Industrial Organic Chemicals"
@@ -2549,11 +2559,11 @@
     {
      "symbol": "UVV",
      "since": "2026-12-04",
-     "value": 1797.46,
-     "return_pct": -7.44,
+     "value": 1834.07,
+     "return_pct": -5.56,
      "why": "score 12: 2 insiders bought $531,483 in 30 days (last 2026-11-30); See Remarks Diel Steven S. bought $132,200 on 2026-11-30",
-     "spy_same_days_pct": -5.17,
-     "excess_pct": -2.27,
+     "spy_same_days_pct": -0.92,
+     "excess_pct": -4.64,
      "size_x": 1.0,
      "stop_pct": 9.5,
      "industry": "Wholesale-Farm Product Raw Materials"
@@ -2561,11 +2571,11 @@
     {
      "symbol": "DXYZ",
      "since": "2026-12-04",
-     "value": 1857.12,
-     "return_pct": -4.35,
+     "value": 2006.78,
+     "return_pct": 3.35,
      "why": "score 10: 10% owner Saba Capital Management, L.P. bought $1,861,155 on 2026-12-01; 10% owner Saba Capital Management, L.P. bought $2,527,720 on 2026-12-01",
-     "spy_same_days_pct": -5.17,
-     "excess_pct": 0.82,
+     "spy_same_days_pct": -0.92,
+     "excess_pct": 4.27,
      "size_x": 1.0,
      "stop_pct": 15.1,
      "industry": ""
@@ -2573,11 +2583,11 @@
     {
      "symbol": "PLTR",
      "since": "2026-12-04",
-     "value": 1973.4,
-     "return_pct": 1.64,
+     "value": 2203.14,
+     "return_pct": 13.47,
      "why": "score 10: Director THIEL PETER bought $42,693,712 on 2026-11-20; Director THIEL PETER bought $49,057,056 on 2026-11-20",
-     "spy_same_days_pct": -5.17,
-     "excess_pct": 6.81,
+     "spy_same_days_pct": -0.92,
+     "excess_pct": 14.39,
      "size_x": 1.0,
      "stop_pct": 12.8,
      "industry": "Services-Prepackaged Software"
@@ -2585,11 +2595,11 @@
     {
      "symbol": "FIVN",
      "since": "2026-12-04",
-     "value": 1865.8,
-     "return_pct": -3.88,
+     "value": 1983.54,
+     "return_pct": 2.19,
      "why": "score 10: 2 insiders bought $1,783,772 in 30 days (last 2026-12-02); Director Ramakrishna Sudhakar bought $288,750 on 2026-12-02",
-     "spy_same_days_pct": -5.17,
-     "excess_pct": 1.29,
+     "spy_same_days_pct": -0.92,
+     "excess_pct": 3.1,
      "size_x": 1.0,
      "stop_pct": 16.5,
      "industry": "Services-Computer Processing & Data Preparation"
@@ -2597,11 +2607,11 @@
     {
      "symbol": "KRT",
      "since": "2026-12-04",
-     "value": 1841.85,
-     "return_pct": -5.13,
+     "value": 1854.71,
+     "return_pct": -4.47,
      "why": "score 10: 2 insiders bought $1,142,978 in 30 days (last 2026-12-03); Chief Executive Officer Yu Alan bought $721,890 on 2026-12-03",
-     "spy_same_days_pct": -5.17,
-     "excess_pct": 0.04,
+     "spy_same_days_pct": -0.92,
+     "excess_pct": -3.56,
      "size_x": 1.0,
      "stop_pct": 12.2,
      "industry": "Plastics Products, NEC"
@@ -2609,11 +2619,11 @@
     {
      "symbol": "JBS",
      "since": "2026-12-07",
-     "value": 1998.42,
-     "return_pct": 3.86,
+     "value": 1938.78,
+     "return_pct": 0.76,
      "why": "score 10: 2 insiders bought $9,492,210 in 30 days (last 2026-12-01); Director Batista Wesley Mendonca bought $4,746,105 on 2026-12-01",
-     "spy_same_days_pct": -3.96,
-     "excess_pct": 7.82,
+     "spy_same_days_pct": 0.35,
+     "excess_pct": 0.41,
      "size_x": 1.0,
      "stop_pct": 8.9,
      "industry": "Meat Packing Plants"
@@ -2621,11 +2631,11 @@
     {
      "symbol": "ABTC",
      "since": "2026-12-07",
-     "value": 1804.95,
-     "return_pct": -6.16,
+     "value": 1813.16,
+     "return_pct": -5.73,
      "why": "score 10: 2 insiders bought $4,307,674 in 30 days (last 2026-12-02); Director Busch Richard bought $269,082 on 2026-12-02",
-     "spy_same_days_pct": -3.96,
-     "excess_pct": -2.2,
+     "spy_same_days_pct": 0.35,
+     "excess_pct": -6.08,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Finance Services"
@@ -2633,11 +2643,11 @@
     {
      "symbol": "ECVT",
      "since": "2026-12-07",
-     "value": 1761.26,
-     "return_pct": -8.52,
+     "value": 1829.51,
+     "return_pct": -4.98,
      "why": "score 14: 4 insiders bought $410,894 in 30 days (last 2026-12-02); Director Althoff Donald L. bought $100,165 on 2026-12-02",
-     "spy_same_days_pct": -3.96,
-     "excess_pct": -4.56,
+     "spy_same_days_pct": 0.35,
+     "excess_pct": -5.32,
      "size_x": 1.0,
      "stop_pct": 11.5,
      "industry": "Chemicals & Allied Products"
@@ -2645,11 +2655,11 @@
     {
      "symbol": "XRN",
      "since": "2026-12-07",
-     "value": 2111.8,
-     "return_pct": 9.75,
+     "value": 2159.43,
+     "return_pct": 12.23,
      "why": "score 13: 3 insiders bought $1,434,522 in 30 days (last 2026-12-04); Director Fitzgerald Charles bought $299,209 on 2026-12-03",
-     "spy_same_days_pct": -3.96,
-     "excess_pct": 13.71,
+     "spy_same_days_pct": 0.35,
+     "excess_pct": 11.88,
      "size_x": 1.0,
      "stop_pct": 11.6,
      "industry": "Real Estate Investment Trusts"
@@ -2657,11 +2667,11 @@
     {
      "symbol": "BWFG",
      "since": "2026-12-09",
-     "value": 1775.5,
-     "return_pct": -8.15,
+     "value": 1804.31,
+     "return_pct": -6.66,
      "why": "score 15: 5 insiders bought $275,475 in 30 days (last 2026-12-04)",
-     "spy_same_days_pct": -3.61,
-     "excess_pct": -4.54,
+     "spy_same_days_pct": 0.72,
+     "excess_pct": -7.37,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "State Commercial Banks"
@@ -2669,11 +2679,11 @@
     {
      "symbol": "TMC",
      "since": "2026-12-09",
-     "value": 1644.26,
-     "return_pct": -14.94,
+     "value": 1857.25,
+     "return_pct": -3.93,
      "why": "score 13: 3 insiders bought $953,875 in 30 days (last 2026-12-04); Director Mallon Liam M bought $115,475 on 2026-12-04",
-     "spy_same_days_pct": -3.61,
-     "excess_pct": -11.33,
+     "spy_same_days_pct": 0.72,
+     "excess_pct": -4.64,
      "size_x": 1.0,
      "stop_pct": 24.7,
      "industry": "Metal Mining"
@@ -2681,11 +2691,11 @@
     {
      "symbol": "CTRN",
      "since": "2026-12-11",
-     "value": 1833.43,
-     "return_pct": -3.16,
+     "value": 1982.44,
+     "return_pct": 4.71,
      "why": "score 17: 5 insiders bought $371,523 in 30 days (last 2026-12-07); Director Faw Benjamin Taylor bought $185,000 on 2026-12-04",
-     "spy_same_days_pct": -0.95,
-     "excess_pct": -2.21,
+     "spy_same_days_pct": 3.49,
+     "excess_pct": 1.22,
      "size_x": 1.0,
      "stop_pct": 22.7,
      "industry": "Retail-Apparel & Accessory Stores"
@@ -2693,11 +2703,11 @@
     {
      "symbol": "BULL",
      "since": "2026-12-11",
-     "value": 1854.19,
-     "return_pct": -2.11,
+     "value": 1996.43,
+     "return_pct": 5.4,
      "why": "score 14: 4 insiders bought $960,476 in 30 days (last 2026-12-09); Chief Executive Officer Wang Anquan bought $777,500 on 2026-12-09",
-     "spy_same_days_pct": -0.95,
-     "excess_pct": -1.16,
+     "spy_same_days_pct": 3.49,
+     "excess_pct": 1.9,
      "size_x": 1.0,
      "stop_pct": 20.5,
      "industry": "Security Brokers, Dealers & Flotation Companies"
@@ -2705,11 +2715,11 @@
     {
      "symbol": "AVTR",
      "since": "2026-12-11",
-     "value": 1875.28,
-     "return_pct": -0.97,
+     "value": 1925.81,
+     "return_pct": 1.7,
      "why": "score 12: 2 insiders bought $2,964,094 in 30 days (last 2026-12-09); Director MEHRA SANJEEV K bought $1,367,424 on 2026-12-09",
-     "spy_same_days_pct": -0.95,
-     "excess_pct": -0.01,
+     "spy_same_days_pct": 3.49,
+     "excess_pct": -1.79,
      "size_x": 1.0,
      "stop_pct": 11.5,
      "industry": "Laboratory Analytical Instruments"
@@ -2717,11 +2727,11 @@
     {
      "symbol": "DEI",
      "since": "2026-12-11",
-     "value": 1871.94,
-     "return_pct": -1.13,
+     "value": 1929.2,
+     "return_pct": 1.89,
      "why": "score 10: 2 insiders bought $1,999,470 in 30 days (last 2026-12-08); Chairman and CEO Kaplan Jordan L bought $999,735 on 2026-12-08",
-     "spy_same_days_pct": -0.95,
-     "excess_pct": -0.18,
+     "spy_same_days_pct": 3.49,
+     "excess_pct": -1.6,
      "size_x": 1.0,
      "stop_pct": 9.3,
      "industry": "Real Estate Investment Trusts"
@@ -2729,11 +2739,11 @@
     {
      "symbol": "QTRX",
      "since": "2026-12-11",
-     "value": 2153.99,
-     "return_pct": 13.77,
+     "value": 2161.88,
+     "return_pct": 14.19,
      "why": "score 10: 2 insiders bought $815,399 in 30 days (last 2026-12-08); Director Flynn Karen bought $155,927 on 2026-12-08",
-     "spy_same_days_pct": -0.95,
-     "excess_pct": 14.72,
+     "spy_same_days_pct": 3.49,
+     "excess_pct": 10.69,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Laboratory Analytical Instruments"
@@ -2741,11 +2751,11 @@
     {
      "symbol": "PNNT",
      "since": "2026-12-11",
-     "value": 1763.98,
-     "return_pct": -6.71,
+     "value": 1918.24,
+     "return_pct": 1.44,
      "why": "score 10: Chairman PENN ARTHUR H bought $145,460 on 2026-12-08; Chairman PENN ARTHUR H bought $172,506 on 2026-12-07",
-     "spy_same_days_pct": -0.95,
-     "excess_pct": -5.76,
+     "spy_same_days_pct": 3.49,
+     "excess_pct": -2.05,
      "size_x": 1.0,
      "stop_pct": 12.8,
      "industry": ""
@@ -2753,11 +2763,11 @@
     {
      "symbol": "CLF",
      "since": "2026-12-14",
-     "value": 1950.47,
-     "return_pct": 3.12,
+     "value": 2166.98,
+     "return_pct": 14.57,
      "why": "score 13: 3 insiders bought $2,316,501 in 30 days (last 2026-12-10); Chairman and CEO GONCALVES LOURENCO bought $1,112,870 on 2026-12-10",
-     "spy_same_days_pct": -1.61,
-     "excess_pct": 4.73,
+     "spy_same_days_pct": 2.8,
+     "excess_pct": 11.76,
      "size_x": 1.0,
      "stop_pct": 16.3,
      "industry": "Metal Mining"
@@ -2765,11 +2775,11 @@
     {
      "symbol": "PFLT",
      "since": "2026-12-14",
-     "value": 1910.4,
-     "return_pct": 1.05,
+     "value": 1907.35,
+     "return_pct": 0.89,
      "why": "score 12: 2 insiders bought $691,225 in 30 days (last 2026-12-08); Chairman and CEO PENN ARTHUR H bought $130,554 on 2026-12-02",
-     "spy_same_days_pct": -1.61,
-     "excess_pct": 2.66,
+     "spy_same_days_pct": 2.8,
+     "excess_pct": -1.91,
      "size_x": 1.0,
      "stop_pct": 8.0,
      "industry": ""
@@ -2777,11 +2787,11 @@
     {
      "symbol": "UEC",
      "since": "2026-12-14",
-     "value": 1840.81,
-     "return_pct": -2.67,
+     "value": 2037.4,
+     "return_pct": 7.73,
      "why": "score 11: 3 insiders bought $252,255 in 30 days (last 2026-12-11); President and CEO Adnani Amir bought $125,000 on 2026-12-11",
-     "spy_same_days_pct": -1.61,
-     "excess_pct": -1.06,
+     "spy_same_days_pct": 2.8,
+     "excess_pct": 4.92,
      "size_x": 1.0,
      "stop_pct": 20.8,
      "industry": "Miscellaneous Metal Ores"
@@ -2789,11 +2799,11 @@
     {
      "symbol": "OIG",
      "since": "2026-12-14",
-     "value": 1928.53,
-     "return_pct": 1.94,
+     "value": 1961.25,
+     "return_pct": 3.67,
      "why": "score 10: 2 insiders bought $1,666,518 in 30 days (last 2026-12-09); Director DEUTSCH ROBERT V bought $100,500 on 2026-12-09",
-     "spy_same_days_pct": -1.61,
-     "excess_pct": 3.55,
+     "spy_same_days_pct": 2.8,
+     "excess_pct": 0.87,
      "size_x": 1.0,
      "stop_pct": 15.8,
      "industry": "Insurance Agents, Brokers & Service"
@@ -2801,11 +2811,11 @@
     {
      "symbol": "GRNT",
      "since": "2026-12-16",
-     "value": 1864.43,
-     "return_pct": -1.64,
+     "value": 1942.77,
+     "return_pct": 2.49,
      "why": "score 12: 4 insiders bought $216,543 in 30 days (last 2026-12-11)",
-     "spy_same_days_pct": 0.61,
-     "excess_pct": -2.25,
+     "spy_same_days_pct": 5.13,
+     "excess_pct": -2.64,
      "size_x": 1.0,
      "stop_pct": 12.6,
      "industry": "Crude Petroleum & Natural Gas"
@@ -2813,11 +2823,11 @@
     {
      "symbol": "LOGC",
      "since": "2026-12-16",
-     "value": 1928.97,
-     "return_pct": 1.8,
+     "value": 1931.52,
+     "return_pct": 1.93,
      "why": "score 12: 2 insiders bought $2,287,368 in 30 days (last 2026-12-11); Director LEVY PAUL S bought $1,888,577 on 2026-12-11",
-     "spy_same_days_pct": 0.61,
-     "excess_pct": 1.18,
+     "spy_same_days_pct": 5.13,
+     "excess_pct": -3.2,
      "size_x": 1.0,
      "stop_pct": 10.8,
      "industry": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)"
@@ -2825,11 +2835,11 @@
     {
      "symbol": "LFMD",
      "since": "2026-12-16",
-     "value": 2189.54,
-     "return_pct": 15.51,
+     "value": 2359.99,
+     "return_pct": 24.5,
      "why": "score 11: 3 insiders bought $150,070 in 30 days (last 2026-12-11); Director FEBBO WILLIAM J bought $100,470 on 2026-12-11",
-     "spy_same_days_pct": 0.61,
-     "excess_pct": 14.89,
+     "spy_same_days_pct": 5.13,
+     "excess_pct": 19.37,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Services-Offices & Clinics of  Doctors of  Medicine"
@@ -2837,11 +2847,11 @@
     {
      "symbol": "SKYD",
      "since": "2026-12-16",
-     "value": 1879.09,
-     "return_pct": -1.18,
+     "value": 2053.72,
+     "return_pct": 8.01,
      "why": "score 10: Director Cardinale Gerald J. bought $4,161,592 on 2026-12-10; Director Cardinale Gerald J. bought $11,000,056 on 2026-12-09",
-     "spy_same_days_pct": 0.61,
-     "excess_pct": -1.79,
+     "spy_same_days_pct": 5.13,
+     "excess_pct": 2.88,
      "size_x": 1.0,
      "stop_pct": 10.9,
      "industry": "Television Broadcasting Stations"
@@ -2849,11 +2859,11 @@
     {
      "symbol": "ETD",
      "since": "2026-12-16",
-     "value": 1938.13,
-     "return_pct": 1.95,
+     "value": 1925.72,
+     "return_pct": 1.3,
      "why": "score 9: 3 insiders bought $192,910 in 30 days (last 2026-12-10)",
-     "spy_same_days_pct": 0.61,
-     "excess_pct": 1.34,
+     "spy_same_days_pct": 5.13,
+     "excess_pct": -3.83,
      "size_x": 1.0,
      "stop_pct": 10.0,
      "industry": "Wood Household Furniture, (No Upholstered)"
@@ -2861,11 +2871,11 @@
     {
      "symbol": "SRTA",
      "since": "2026-12-16",
-     "value": 1877.41,
-     "return_pct": -1.28,
+     "value": 1931.77,
+     "return_pct": 1.58,
      "why": "score 9: 3 insiders bought $148,547 in 30 days (last 2026-11-30)",
-     "spy_same_days_pct": 0.61,
-     "excess_pct": -1.89,
+     "spy_same_days_pct": 5.13,
+     "excess_pct": -3.55,
      "size_x": 1.0,
      "stop_pct": 13.7,
      "industry": "Transportation Services"
@@ -2873,11 +2883,11 @@
     {
      "symbol": "PROK",
      "since": "2026-12-17",
-     "value": 1980.3,
-     "return_pct": 2.39,
+     "value": 2070.31,
+     "return_pct": 7.05,
      "why": "score 10: 2 insiders bought $38,749,998 in 30 days (last 2026-12-11); Director Legorreta Pablo G. bought $28,749,998 on 2026-12-11",
-     "spy_same_days_pct": null,
-     "excess_pct": null,
+     "spy_same_days_pct": 3.19,
+     "excess_pct": 3.86,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Biological Products, (No Diagnostic Substances)"
@@ -2885,36 +2895,84 @@
     {
      "symbol": "HBCP",
      "since": "2026-12-17",
-     "value": 1935.14,
-     "return_pct": 0.01,
+     "value": 1915.88,
+     "return_pct": -0.99,
      "why": "score 9: 3 insiders bought $399,681 in 30 days (last 2026-12-15)",
-     "spy_same_days_pct": null,
-     "excess_pct": null,
+     "spy_same_days_pct": 3.19,
+     "excess_pct": -4.17,
      "size_x": 1.0,
      "stop_pct": 6.7,
      "industry": "Savings Institutions, Not Federally Chartered"
+    },
+    {
+     "symbol": "SIF",
+     "since": "2026-12-18",
+     "value": 1954.46,
+     "return_pct": -0.56,
+     "why": "score 14: 2 insiders bought $4,212,744 in 30 days (last 2026-12-16); Insider Topline Capital Management, LLC bought $737,757 on 2026-12-16",
+     "spy_same_days_pct": 1.45,
+     "excess_pct": -2.02,
+     "size_x": 1.0,
+     "stop_pct": 16.9,
+     "industry": "Aircraft Engines & Engine Parts"
+    },
+    {
+     "symbol": "NKLR",
+     "since": "2026-12-18",
+     "value": 1903.07,
+     "return_pct": -3.17,
+     "why": "score 14: 2 insiders bought $1,499,432 in 30 days (last 2026-12-14); Director NINENG S.R.L. bought $588,637 on 2026-12-10",
+     "spy_same_days_pct": 1.45,
+     "excess_pct": -4.62,
+     "size_x": 1.0,
+     "stop_pct": 25.0,
+     "industry": "Fabricated Plate Work (Boiler Shops)"
+    },
+    {
+     "symbol": "USCB",
+     "since": "2026-12-18",
+     "value": 1950.86,
+     "return_pct": -0.67,
+     "why": "score 12: 4 insiders bought $158,990 in 30 days (last 2026-12-16)",
+     "spy_same_days_pct": 1.45,
+     "excess_pct": -2.13,
+     "size_x": 1.0,
+     "stop_pct": 7.7,
+     "industry": "State Commercial Banks"
+    },
+    {
+     "symbol": "NBBK",
+     "since": "2026-12-18",
+     "value": 1950.0,
+     "return_pct": -0.7,
+     "why": "score 11: 3 insiders bought $153,186 in 30 days (last 2026-12-16); President & CEO CAMPANELLI JOSEPH P bought $103,600 on 2026-12-03",
+     "spy_same_days_pct": 1.45,
+     "excess_pct": -2.16,
+     "size_x": 1.0,
+     "stop_pct": 6.1,
+     "industry": "Savings Institutions, Not Federally Chartered"
     }
    ],
-   "invested_pct": 74.4,
-   "open_excess_pct": 0.41,
-   "skill_vs_spy_pct": -0.23,
-   "trades_measured": 86,
-   "trades_beating_spy_pct": 45.3,
+   "invested_pct": 83.2,
+   "open_excess_pct": 0.14,
+   "skill_vs_spy_pct": -0.32,
+   "trades_measured": 92,
+   "trades_beating_spy_pct": 42.4,
    "pending": [
-    "SIF",
-    "NKLR",
-    "FISI",
-    "OSTX",
-    "USCB",
-    "NBBK",
-    "TFIN",
     "CMCL",
     "EML",
     "EQBK",
     "LIF",
     "ABSI",
     "XPRO",
-    "YPF"
+    "YPF",
+    "BORR",
+    "ZVIA",
+    "CBAN",
+    "COPR",
+    "ELUT",
+    "LIS",
+    "NRGV"
    ],
    "closed_trades": 50,
    "win_pct": 30.0,
@@ -3225,44 +3283,13 @@
     [
      "2026-12-16",
      95179.64
+    ],
+    [
+     "2026-12-18",
+     98176.06
     ]
    ],
    "events": [
-    {
-     "date": "2026-12-17",
-     "sym": "LFT",
-     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
-    },
-    {
-     "date": "2026-12-17",
-     "sym": "GRNT",
-     "what": "TRADE: score 12: 4 insiders bought $216,543 in 30 days (last 2026-12-11). Bought $1,895 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 4.82; RSI 35 is neutral"
-    },
-    {
-     "date": "2026-12-17",
-     "sym": "LOGC",
-     "what": "TRADE: score 12: 2 insiders bought $2,287,368 in 30 days (last 2026-12-11); Director LEVY PAUL S bought $1,888,577 on 2026-12-11. Bought $1,894 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 14.86; RSI 63 is neutral"
-    },
-    {
-     "date": "2026-12-17",
-     "sym": "LFMD",
-     "what": "TRADE: score 11: 3 insiders bought $150,070 in 30 days (last 2026-12-11); Director FEBBO WILLIAM J bought $100,470 on 2026-12-11. Bought $1,895 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 1.44; RSI 39 is neutral"
-    },
-    {
-     "date": "2026-12-17",
-     "sym": "SKYD",
-     "what": "TRADE: score 10: Director Cardinale Gerald J. bought $4,161,592 on 2026-12-10; Director Cardinale Gerald J. bought $11,000,056 on 2026-12-09. Bought $1,901 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 7.70; RSI 63 is neutral"
-    },
-    {
-     "date": "2026-12-17",
-     "sym": "PRFX",
-     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
-    },
-    {
-     "date": "2026-12-17",
-     "sym": "ETD",
-     "what": "TRADE: score 9: 3 insiders bought $192,910 in 30 days (last 2026-12-10). Bought $1,901 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 13.77; RSI 31 is neutral"
-    },
     {
      "date": "2026-12-17",
      "sym": "SRTA",
@@ -3302,10 +3329,45 @@
      "date": "2026-12-18",
      "sym": "TRIN",
      "what": "NO_TRADE: RSI 27 is below 30: oversold with no strong contrarian reason"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "SIF",
+     "what": "TRADE: score 14: 2 insiders bought $4,212,744 in 30 days (last 2026-12-16); Insider Topline Capital Management, LLC bought $737,757 on 2026-12-16. Bought $1,965 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 21.76; RSI 68 is neutral"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "NKLR",
+     "what": "TRADE: score 14: 2 insiders bought $1,499,432 in 30 days (last 2026-12-14); Director NINENG S.R.L. bought $588,637 on 2026-12-10. Bought $1,965 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 1.80; RSI 52 is neutral"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "FISI",
+     "what": "NO_TRADE: RSI 26 is below 30: oversold with no strong contrarian reason"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "OSTX",
+     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "USCB",
+     "what": "TRADE: score 12: 4 insiders bought $158,990 in 30 days (last 2026-12-16). Bought $1,964 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 17.21; RSI 31 is neutral"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "NBBK",
+     "what": "TRADE: score 11: 3 insiders bought $153,186 in 30 days (last 2026-12-16); President & CEO CAMPANELLI JOSEPH P bought $103,600 on 2026-12-03. Bought $1,963 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 19.88; RSI 35 is neutral"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "TFIN",
+     "what": "NO_TRADE: already 4 positions in the same industry (State Commercial Banks)"
     }
    ],
-   "margin_vs_spy_pct": 3.65,
-   "gbp100_now": 95.18,
+   "margin_vs_spy_pct": 2.55,
+   "gbp100_now": 98.18,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -3313,19 +3375,19 @@
    "label": "Buy and hold the S&P 500 (SPY), the bar to beat",
    "hold_days": null,
    "started": "2026-11-01",
-   "value": 91527.52,
+   "value": 95634.86,
    "paused": false,
-   "drawdown_pct": -9.21,
+   "drawdown_pct": -5.14,
    "max_drawdown_pct": -10.2,
    "stops_hit": 0,
-   "return_pct": -8.47,
+   "return_pct": -4.37,
    "cash": 0.0,
    "open": [
     {
      "symbol": "SPY",
      "since": "2026-11-02",
-     "value": 91527.52,
-     "return_pct": -8.47,
+     "value": 95634.86,
+     "return_pct": -4.37,
      "why": "benchmark",
      "spy_same_days_pct": null,
      "excess_pct": null,
@@ -3478,6 +3540,10 @@
     [
      "2026-12-16",
      91527.52
+    ],
+    [
+     "2026-12-18",
+     95634.86
     ]
    ],
    "events": [
@@ -3488,7 +3554,7 @@
     }
    ],
    "margin_vs_spy_pct": null,
-   "gbp100_now": 91.53,
+   "gbp100_now": 95.63,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -3496,22 +3562,22 @@
    "label": "2+ insiders each buy $25k+ within 30 days in a smaller company ($1M-$20M traded a day)",
    "hold_days": 60,
    "started": "2026-11-02",
-   "value": 96080.88,
+   "value": 100672.1,
    "paused": false,
-   "drawdown_pct": -5.69,
+   "drawdown_pct": -1.18,
    "max_drawdown_pct": -6.62,
    "stops_hit": 0,
-   "return_pct": -3.92,
+   "return_pct": 0.67,
    "cash": 1927.58,
    "open": [
     {
      "symbol": "STRZ",
      "since": "2026-11-04",
-     "value": 1768.29,
-     "return_pct": -11.59,
+     "value": 1874.97,
+     "return_pct": -6.25,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -8.76,
-     "excess_pct": -2.83,
+     "spy_same_days_pct": -4.67,
+     "excess_pct": -1.59,
      "size_x": 1.0,
      "stop_pct": 23.2,
      "industry": "Services-Motion Picture & Video Tape Production"
@@ -3519,11 +3585,11 @@
     {
      "symbol": "TRTX",
      "since": "2026-11-04",
-     "value": 1853.51,
-     "return_pct": -7.37,
+     "value": 1913.3,
+     "return_pct": -4.38,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -8.76,
-     "excess_pct": 1.39,
+     "spy_same_days_pct": -4.67,
+     "excess_pct": 0.28,
      "size_x": 1.0,
      "stop_pct": 8.8,
      "industry": "Real Estate Investment Trusts"
@@ -3531,11 +3597,11 @@
     {
      "symbol": "SEVN",
      "since": "2026-11-04",
-     "value": 1944.18,
-     "return_pct": -2.9,
+     "value": 1953.03,
+     "return_pct": -2.46,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -8.76,
-     "excess_pct": 5.86,
+     "spy_same_days_pct": -4.67,
+     "excess_pct": 2.2,
      "size_x": 1.0,
      "stop_pct": 8.7,
      "industry": "Real Estate Investment Trusts"
@@ -3543,11 +3609,11 @@
     {
      "symbol": "PRLB",
      "since": "2026-11-05",
-     "value": 2159.19,
-     "return_pct": 8.01,
+     "value": 2244.28,
+     "return_pct": 12.26,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -9.06,
-     "excess_pct": 17.06,
+     "spy_same_days_pct": -4.97,
+     "excess_pct": 17.24,
      "size_x": 1.0,
      "stop_pct": 19.6,
      "industry": "Fabricated Structural Metal Products"
@@ -3555,11 +3621,11 @@
     {
      "symbol": "KYN",
      "since": "2026-11-09",
-     "value": 2042.85,
-     "return_pct": 2.1,
+     "value": 2071.9,
+     "return_pct": 3.55,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -6.17,
-     "excess_pct": 8.27,
+     "spy_same_days_pct": -1.96,
+     "excess_pct": 5.51,
      "size_x": 1.0,
      "stop_pct": 6.4,
      "industry": ""
@@ -3567,11 +3633,11 @@
     {
      "symbol": "PMN",
      "since": "2026-11-09",
-     "value": 1401.02,
-     "return_pct": -30.0,
+     "value": 1725.42,
+     "return_pct": -13.79,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -6.17,
-     "excess_pct": -23.83,
+     "spy_same_days_pct": -1.96,
+     "excess_pct": -11.83,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Pharmaceutical Preparations"
@@ -3579,11 +3645,11 @@
     {
      "symbol": "SOPH",
      "since": "2026-11-10",
-     "value": 1672.36,
-     "return_pct": -16.29,
+     "value": 1735.32,
+     "return_pct": -13.13,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": -9.36,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": -10.39,
      "size_x": 1.0,
      "stop_pct": 17.5,
      "industry": "Services-Computer Processing & Data Preparation"
@@ -3591,11 +3657,11 @@
     {
      "symbol": "FLOC",
      "since": "2026-11-10",
-     "value": 2013.37,
-     "return_pct": 0.8,
+     "value": 2169.79,
+     "return_pct": 8.63,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 7.73,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 11.38,
      "size_x": 1.0,
      "stop_pct": 14.1,
      "industry": "Oil & Gas Field Machinery & Equipment"
@@ -3603,11 +3669,11 @@
     {
      "symbol": "OBIO",
      "since": "2026-11-10",
-     "value": 2913.06,
-     "return_pct": 45.9,
+     "value": 2991.52,
+     "return_pct": 49.83,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 52.82,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 52.57,
      "size_x": 1.0,
      "stop_pct": 17.1,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -3615,11 +3681,11 @@
     {
      "symbol": "GOOD",
      "since": "2026-11-11",
-     "value": 1702.31,
-     "return_pct": -14.75,
+     "value": 1748.32,
+     "return_pct": -12.45,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": -6.74,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": -8.56,
      "size_x": 1.0,
      "stop_pct": 9.6,
      "industry": "Lessors of  Real Property, NEC"
@@ -3627,11 +3693,11 @@
     {
      "symbol": "ADTN",
      "since": "2026-11-11",
-     "value": 2674.13,
-     "return_pct": 33.91,
+     "value": 2992.38,
+     "return_pct": 49.84,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": 41.92,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": 53.73,
      "size_x": 1.0,
      "stop_pct": 24.6,
      "industry": "Telephone & Telegraph Apparatus"
@@ -3639,11 +3705,11 @@
     {
      "symbol": "WW",
      "since": "2026-11-11",
-     "value": 1119.72,
-     "return_pct": -43.97,
+     "value": 1181.1,
+     "return_pct": -40.9,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": -35.96,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": -37.01,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Services-Personal Services"
@@ -3651,11 +3717,11 @@
     {
      "symbol": "MX",
      "since": "2026-11-12",
-     "value": 1599.54,
-     "return_pct": -19.75,
+     "value": 2056.55,
+     "return_pct": 3.18,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -7.67,
-     "excess_pct": -12.08,
+     "spy_same_days_pct": -3.53,
+     "excess_pct": 6.71,
      "size_x": 1.0,
      "stop_pct": 18.7,
      "industry": "Semiconductors & Related Devices"
@@ -3663,11 +3729,11 @@
     {
      "symbol": "NSLR",
      "since": "2026-11-13",
-     "value": 1588.08,
-     "return_pct": -20.22,
+     "value": 1669.6,
+     "return_pct": -16.13,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -11.81,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -11.83,
      "size_x": 1.0,
      "stop_pct": 14.6,
      "industry": ""
@@ -3675,11 +3741,11 @@
     {
      "symbol": "EGBN",
      "since": "2026-11-13",
-     "value": 1645.69,
-     "return_pct": -17.29,
+     "value": 1692.84,
+     "return_pct": -14.92,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -8.88,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -10.62,
      "size_x": 1.0,
      "stop_pct": 6.4,
      "industry": "State Commercial Banks"
@@ -3687,11 +3753,11 @@
     {
      "symbol": "STVN",
      "since": "2026-11-13",
-     "value": 2007.44,
-     "return_pct": 0.87,
+     "value": 1999.31,
+     "return_pct": 0.46,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": 9.28,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": 4.76,
      "size_x": 1.0,
      "stop_pct": 23.8,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -3699,11 +3765,11 @@
     {
      "symbol": "LRMR",
      "since": "2026-11-13",
-     "value": 1813.66,
-     "return_pct": -9.0,
+     "value": 1899.4,
+     "return_pct": -4.7,
      "why": "3 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -0.59,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -0.4,
      "size_x": 1.0,
      "stop_pct": 23.6,
      "industry": "Pharmaceutical Preparations"
@@ -3711,11 +3777,11 @@
     {
      "symbol": "FF",
      "since": "2026-11-16",
-     "value": 1866.17,
-     "return_pct": -5.4,
+     "value": 1915.77,
+     "return_pct": -2.89,
      "why": "4 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": 1.73,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": 0.08,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Industrial Organic Chemicals"
@@ -3723,11 +3789,11 @@
     {
      "symbol": "HPP",
      "since": "2026-11-16",
-     "value": 1486.44,
-     "return_pct": -24.61,
+     "value": 1660.81,
+     "return_pct": -15.77,
      "why": "3 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": -17.47,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": -12.79,
      "size_x": 1.0,
      "stop_pct": 24.1,
      "industry": "Real Estate"
@@ -3735,11 +3801,11 @@
     {
      "symbol": "ADIG",
      "since": "2026-11-17",
-     "value": 1699.68,
-     "return_pct": -13.41,
+     "value": 1962.98,
+     "return_pct": 0.0,
      "why": "5 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.72,
-     "excess_pct": -7.69,
+     "spy_same_days_pct": -1.49,
+     "excess_pct": 1.49,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Wholesale-Hardware"
@@ -3747,11 +3813,11 @@
     {
      "symbol": "NPCE",
      "since": "2026-11-18",
-     "value": 2130.99,
-     "return_pct": 8.56,
+     "value": 2140.13,
+     "return_pct": 9.02,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 13.63,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 9.84,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -3759,11 +3825,11 @@
     {
      "symbol": "NGS",
      "since": "2026-11-18",
-     "value": 2105.77,
-     "return_pct": 7.37,
+     "value": 2203.74,
+     "return_pct": 12.36,
      "why": "3 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 12.44,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 13.18,
      "size_x": 1.0,
      "stop_pct": 14.2,
      "industry": "Oil & Gas Field Services, NEC"
@@ -3771,11 +3837,11 @@
     {
      "symbol": "ITG",
      "since": "2026-11-18",
-     "value": 2183.25,
-     "return_pct": 11.28,
+     "value": 2454.93,
+     "return_pct": 25.13,
      "why": "4 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 16.35,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 25.94,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Water, Sewer, Pipeline, Comm & Power Line Construction"
@@ -3783,11 +3849,11 @@
     {
      "symbol": "FRPH",
      "since": "2026-11-18",
-     "value": 1837.54,
-     "return_pct": -6.39,
+     "value": 1874.73,
+     "return_pct": -4.5,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": -1.32,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": -3.68,
      "size_x": 1.0,
      "stop_pct": 10.7,
      "industry": "Real Estate"
@@ -3795,11 +3861,11 @@
     {
      "symbol": "BLX",
      "since": "2026-11-18",
-     "value": 1905.04,
-     "return_pct": -2.97,
+     "value": 1943.21,
+     "return_pct": -1.03,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 2.1,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": -0.21,
      "size_x": 1.0,
      "stop_pct": 7.8,
      "industry": "Commercial Banks, NEC"
@@ -3807,11 +3873,11 @@
     {
      "symbol": "OBK",
      "since": "2026-11-19",
-     "value": 1721.58,
-     "return_pct": -11.48,
+     "value": 1727.08,
+     "return_pct": -11.2,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": -5.88,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": -9.83,
      "size_x": 1.0,
      "stop_pct": 8.9,
      "industry": "State Commercial Banks"
@@ -3819,11 +3885,11 @@
     {
      "symbol": "OFRM",
      "since": "2026-11-19",
-     "value": 2116.87,
-     "return_pct": 8.9,
+     "value": 2174.96,
+     "return_pct": 11.89,
      "why": "3 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 14.5,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 13.25,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Food and Kindred Products"
@@ -3831,11 +3897,11 @@
     {
      "symbol": "CRMD",
      "since": "2026-11-19",
-     "value": 2344.19,
-     "return_pct": 20.52,
+     "value": 2356.91,
+     "return_pct": 21.18,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 26.12,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 22.54,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Pharmaceutical Preparations"
@@ -3843,11 +3909,11 @@
     {
      "symbol": "PAL",
      "since": "2026-11-19",
-     "value": 1991.52,
-     "return_pct": 2.17,
+     "value": 2065.03,
+     "return_pct": 5.94,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 7.77,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 7.31,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Transportation Services"
@@ -3855,11 +3921,11 @@
     {
      "symbol": "FBRT",
      "since": "2026-11-19",
-     "value": 1870.59,
-     "return_pct": -3.97,
+     "value": 1965.39,
+     "return_pct": 0.9,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 1.63,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 2.26,
      "size_x": 1.0,
      "stop_pct": 9.7,
      "industry": "Real Estate Investment Trusts"
@@ -3867,11 +3933,11 @@
     {
      "symbol": "ECC",
      "since": "2026-11-19",
-     "value": 2230.6,
-     "return_pct": 14.54,
+     "value": 2095.41,
+     "return_pct": 7.6,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 20.15,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 8.97,
      "size_x": 1.0,
      "stop_pct": 16.5,
      "industry": ""
@@ -3882,8 +3948,8 @@
      "value": 1617.91,
      "return_pct": -14.99,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -12.55,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -16.92,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -3891,11 +3957,11 @@
     {
      "symbol": "HMH",
      "since": "2026-11-20",
-     "value": 2022.72,
-     "return_pct": 6.41,
+     "value": 2168.19,
+     "return_pct": 14.06,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": 8.85,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": 12.12,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Oil & Gas Field Machinery & Equipment"
@@ -3903,11 +3969,11 @@
     {
      "symbol": "CTGO",
      "since": "2026-11-20",
-     "value": 1783.19,
-     "return_pct": -6.16,
+     "value": 1916.53,
+     "return_pct": 0.86,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -3.72,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -1.08,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Gold and Silver Ores"
@@ -3915,11 +3981,11 @@
     {
      "symbol": "OIG",
      "since": "2026-11-20",
-     "value": 1832.91,
-     "return_pct": -3.52,
+     "value": 1864.0,
+     "return_pct": -1.88,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -1.08,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -3.82,
      "size_x": 1.0,
      "stop_pct": 18.9,
      "industry": "Insurance Agents, Brokers & Service"
@@ -3927,11 +3993,11 @@
     {
      "symbol": "RMIX",
      "since": "2026-11-20",
-     "value": 1804.29,
-     "return_pct": -4.97,
+     "value": 1941.93,
+     "return_pct": 2.28,
      "why": "4 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -2.53,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": 0.34,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Concrete Products, Except Block & Brick"
@@ -3939,11 +4005,11 @@
     {
      "symbol": "DDD",
      "since": "2026-11-23",
-     "value": 1513.83,
-     "return_pct": -21.94,
+     "value": 1722.64,
+     "return_pct": -11.17,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": -18.04,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": -11.59,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Services-Prepackaged Software"
@@ -3951,11 +4017,11 @@
     {
      "symbol": "BCML",
      "since": "2026-11-23",
-     "value": 1735.06,
-     "return_pct": -10.58,
+     "value": 1752.05,
+     "return_pct": -9.7,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": -6.69,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": -10.13,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "State Commercial Banks"
@@ -3963,11 +4029,11 @@
     {
      "symbol": "NXG",
      "since": "2026-11-23",
-     "value": 1988.5,
-     "return_pct": 2.49,
+     "value": 2049.12,
+     "return_pct": 5.61,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": 6.38,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": 5.19,
      "size_x": 1.0,
      "stop_pct": 15.0,
      "industry": ""
@@ -3975,11 +4041,11 @@
     {
      "symbol": "PICS",
      "since": "2026-11-23",
-     "value": 1754.8,
-     "return_pct": -9.54,
+     "value": 1787.37,
+     "return_pct": -7.86,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": -5.65,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": -8.28,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Personal Credit Institutions"
@@ -3987,11 +4053,11 @@
     {
      "symbol": "REI",
      "since": "2026-11-23",
-     "value": 1642.25,
-     "return_pct": -15.29,
+     "value": 1781.57,
+     "return_pct": -8.11,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": -11.4,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": -8.53,
      "size_x": 1.0,
      "stop_pct": 18.0,
      "industry": "Crude Petroleum & Natural Gas"
@@ -3999,11 +4065,11 @@
     {
      "symbol": "BSM",
      "since": "2026-11-27",
-     "value": 1847.97,
-     "return_pct": -6.24,
+     "value": 1866.79,
+     "return_pct": -5.29,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": -2.15,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": -5.5,
      "size_x": 1.0,
      "stop_pct": 6.1,
      "industry": "Crude Petroleum & Natural Gas"
@@ -4011,11 +4077,11 @@
     {
      "symbol": "SCM",
      "since": "2026-11-27",
-     "value": 1781.92,
-     "return_pct": -9.58,
+     "value": 1912.38,
+     "return_pct": -2.96,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": -5.49,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": -3.17,
      "size_x": 1.0,
      "stop_pct": 11.3,
      "industry": ""
@@ -4023,11 +4089,11 @@
     {
      "symbol": "UMH",
      "since": "2026-11-27",
-     "value": 1921.98,
-     "return_pct": -2.5,
+     "value": 1936.99,
+     "return_pct": -1.74,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": 1.59,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": -1.95,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Real Estate Investment Trusts"
@@ -4035,11 +4101,11 @@
     {
      "symbol": "TMC",
      "since": "2026-11-30",
-     "value": 1784.29,
-     "return_pct": -9.75,
+     "value": 2015.42,
+     "return_pct": 1.94,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -4.88,
-     "excess_pct": -4.88,
+     "spy_same_days_pct": -0.61,
+     "excess_pct": 2.54,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Metal Mining"
@@ -4047,11 +4113,11 @@
     {
      "symbol": "ABTC",
      "since": "2026-12-07",
-     "value": 1846.39,
-     "return_pct": -6.16,
+     "value": 1854.78,
+     "return_pct": -5.73,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -3.96,
-     "excess_pct": -2.2,
+     "spy_same_days_pct": 0.35,
+     "excess_pct": -6.08,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Finance Services"
@@ -4059,11 +4125,11 @@
     {
      "symbol": "ETD",
      "since": "2026-12-11",
-     "value": 1903.42,
-     "return_pct": -1.13,
+     "value": 1891.24,
+     "return_pct": -1.77,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -0.95,
-     "excess_pct": -0.18,
+     "spy_same_days_pct": 3.49,
+     "excess_pct": -5.26,
      "size_x": 1.0,
      "stop_pct": 9.9,
      "industry": "Wood Household Furniture, (No Upholstered)"
@@ -4071,11 +4137,11 @@
     {
      "symbol": "CMCL",
      "since": "2026-12-14",
-     "value": 1820.95,
-     "return_pct": -5.08,
+     "value": 1894.74,
+     "return_pct": -1.23,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -1.61,
-     "excess_pct": -3.47,
+     "spy_same_days_pct": 2.8,
+     "excess_pct": -4.04,
      "size_x": 1.0,
      "stop_pct": 12.8,
      "industry": "Gold and Silver Ores"
@@ -4083,11 +4149,11 @@
     {
      "symbol": "PFLT",
      "since": "2026-12-14",
-     "value": 1937.94,
-     "return_pct": 1.05,
+     "value": 1934.85,
+     "return_pct": 0.89,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": -1.61,
-     "excess_pct": 2.66,
+     "spy_same_days_pct": 2.8,
+     "excess_pct": -1.91,
      "size_x": 1.0,
      "stop_pct": 8.0,
      "industry": ""
@@ -4095,36 +4161,31 @@
     {
      "symbol": "LFMD",
      "since": "2026-12-16",
-     "value": 2204.35,
-     "return_pct": 15.51,
+     "value": 2375.94,
+     "return_pct": 24.5,
      "why": "2 insiders each bought $25k+ within 30 days",
-     "spy_same_days_pct": 0.61,
-     "excess_pct": 14.89,
+     "spy_same_days_pct": 5.13,
+     "excess_pct": 19.37,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Services-Offices & Clinics of  Doctors of  Medicine"
     }
    ],
-   "invested_pct": 98.0,
-   "open_excess_pct": 3.69,
-   "skill_vs_spy_pct": 1.41,
+   "invested_pct": 98.1,
+   "open_excess_pct": 4.11,
+   "skill_vs_spy_pct": 1.84,
    "trades_measured": 50,
-   "trades_beating_spy_pct": 46.0,
+   "trades_beating_spy_pct": 48.0,
    "pending": [
-    "CE",
-    "OPEN",
-    "TFIN",
-    "DLHC",
-    "AOMC",
-    "FISI",
-    "OXM",
     "ASYS",
     "EQBK",
     "ABSI",
     "LIF",
     "XPRO",
     "EML",
-    "TMCR"
+    "TMCR",
+    "LIS",
+    "ELUT"
    ],
    "closed_trades": 0,
    "win_pct": null,
@@ -4264,44 +4325,13 @@
     [
      "2026-12-16",
      96080.88
+    ],
+    [
+     "2026-12-18",
+     100672.1
     ]
    ],
    "events": [
-    {
-     "date": "2026-12-15",
-     "sym": "AROW",
-     "what": "NO_TRADE: already 4 positions in the same industry (National Commercial Banks)"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "MPB",
-     "what": "NO_TRADE: already 4 positions in the same industry (State Commercial Banks)"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "UEC",
-     "what": "NO_TRADE: not a smaller company (trades $71M a day)"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "USCB",
-     "what": "NO_TRADE: already 4 positions in the same industry (State Commercial Banks)"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "YPF",
-     "what": "NO_TRADE: not a smaller company (trades $76M a day)"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "PFLT",
-     "what": "TRADE: 2 insiders each bought $25k+ within 30 days. Bought $1,917 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 6.26; RSI 42 is neutral"
-    },
-    {
-     "date": "2026-12-15",
-     "sym": "AVD",
-     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
-    },
     {
      "date": "2026-12-17",
      "sym": "FRME",
@@ -4341,10 +4371,45 @@
      "date": "2026-12-18",
      "sym": "COFS",
      "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "CE",
+     "what": "NO_TRADE: not a smaller company (trades $83M a day)"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "OPEN",
+     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "TFIN",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "DLHC",
+     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "AOMC",
+     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "FISI",
+     "what": "NO_TRADE: all 50 slots are full"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "OXM",
+     "what": "NO_TRADE: not a smaller company (trades $23M a day)"
     }
    ],
-   "margin_vs_spy_pct": 4.55,
-   "gbp100_now": 96.08,
+   "margin_vs_spy_pct": 5.04,
+   "gbp100_now": 100.67,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -4352,22 +4417,22 @@
    "label": "Research setup: a smaller company, 2+ insiders each buying $25k+ within 30 days, operating cash flow above profit (added 4 Nov 2026)",
    "hold_days": 60,
    "started": "2026-11-04",
-   "value": 97817.85,
+   "value": 100235.18,
    "paused": false,
-   "drawdown_pct": -3.87,
+   "drawdown_pct": -1.5,
    "max_drawdown_pct": -4.09,
    "stops_hit": 0,
-   "return_pct": -2.18,
+   "return_pct": 0.24,
    "cash": 38346.43,
    "open": [
     {
      "symbol": "PRLB",
      "since": "2026-11-05",
-     "value": 2160.15,
-     "return_pct": 8.01,
+     "value": 2245.29,
+     "return_pct": 12.26,
      "why": "research setup: 2 insiders bought $101,230 in total within 30 days (Gawlick Rainer, Krishna Suresh); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -9.06,
-     "excess_pct": 17.06,
+     "spy_same_days_pct": -4.97,
+     "excess_pct": 17.24,
      "size_x": 1.0,
      "stop_pct": 19.6,
      "industry": "Fabricated Structural Metal Products"
@@ -4375,11 +4440,11 @@
     {
      "symbol": "PMN",
      "since": "2026-11-09",
-     "value": 1400.73,
-     "return_pct": -30.0,
+     "value": 1725.06,
+     "return_pct": -13.79,
      "why": "research setup: 2 insiders bought $134,746 in total within 30 days (Cashman Neil, Williams Eugene); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -6.17,
-     "excess_pct": -23.83,
+     "spy_same_days_pct": -1.96,
+     "excess_pct": -11.83,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Pharmaceutical Preparations"
@@ -4387,11 +4452,11 @@
     {
      "symbol": "FLOC",
      "since": "2026-11-10",
-     "value": 2013.74,
-     "return_pct": 0.8,
+     "value": 2170.19,
+     "return_pct": 8.63,
      "why": "research setup: 3 insiders bought $1,104,342 in total within 30 days (Chmelev Alexander, EDWARDS JOSEPH R, Fairbanks Jonathan B.); 2 officers or directors e",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 7.73,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 11.38,
      "size_x": 1.0,
      "stop_pct": 14.1,
      "industry": "Oil & Gas Field Machinery & Equipment"
@@ -4399,11 +4464,11 @@
     {
      "symbol": "OBIO",
      "since": "2026-11-10",
-     "value": 2913.59,
-     "return_pct": 45.9,
+     "value": 2992.06,
+     "return_pct": 49.83,
      "why": "research setup: 4 insiders bought $230,000 in total within 30 days (Fain Eric S, Hochman David P, Pacitti David, Taylor Andrew Lawrence); 2 officers or dire",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 52.82,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 52.57,
      "size_x": 1.0,
      "stop_pct": 17.1,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -4411,11 +4476,11 @@
     {
      "symbol": "ADTN",
      "since": "2026-11-11",
-     "value": 2674.29,
-     "return_pct": 33.91,
+     "value": 2992.55,
+     "return_pct": 49.84,
      "why": "research setup: 2 insiders bought $675,088 in total within 30 days (STANTON THOMAS R, Santo Timothy P); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": 41.92,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": 53.73,
      "size_x": 1.0,
      "stop_pct": 24.6,
      "industry": "Telephone & Telegraph Apparatus"
@@ -4423,11 +4488,11 @@
     {
      "symbol": "GOOD",
      "since": "2026-11-11",
-     "value": 1703.75,
-     "return_pct": -14.75,
+     "value": 1749.8,
+     "return_pct": -12.45,
      "why": "research setup: 2 insiders bought $186,263 in total within 30 days (Cooper Arthur S., Gerson Gary); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": -6.74,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": -8.56,
      "size_x": 1.0,
      "stop_pct": 9.6,
      "industry": "Lessors of  Real Property, NEC"
@@ -4435,11 +4500,11 @@
     {
      "symbol": "MX",
      "since": "2026-11-12",
-     "value": 1603.16,
-     "return_pct": -19.75,
+     "value": 2061.21,
+     "return_pct": 3.18,
      "why": "research setup: 2 insiders bought $1,526,506 in total within 30 days (Amoruso Cristiano, LEE CHAE); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -7.67,
-     "excess_pct": -12.08,
+     "spy_same_days_pct": -3.53,
+     "excess_pct": 6.71,
      "size_x": 1.0,
      "stop_pct": 18.7,
      "industry": "Semiconductors & Related Devices"
@@ -4447,11 +4512,11 @@
     {
      "symbol": "EGBN",
      "since": "2026-11-13",
-     "value": 1653.39,
-     "return_pct": -17.29,
+     "value": 1700.77,
+     "return_pct": -14.92,
      "why": "research setup: 2 insiders bought $199,430 in total within 30 days (Curley Stephen Russell, Newell Eric R); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -8.88,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -10.62,
      "size_x": 1.0,
      "stop_pct": 6.4,
      "industry": "State Commercial Banks"
@@ -4459,11 +4524,11 @@
     {
      "symbol": "LRMR",
      "since": "2026-11-13",
-     "value": 1819.41,
-     "return_pct": -9.0,
+     "value": 1905.42,
+     "return_pct": -4.7,
      "why": "research setup: 6 insiders bought $195,004 in total within 30 days (BEN-MAIMON CAROLE, Celano Michael, Harlow John B. Jr., Shankar Gopi); 3 officers or dire",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -0.59,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -0.4,
      "size_x": 1.0,
      "stop_pct": 23.6,
      "industry": "Pharmaceutical Preparations"
@@ -4471,11 +4536,11 @@
     {
      "symbol": "FF",
      "since": "2026-11-16",
-     "value": 1883.46,
-     "return_pct": -5.4,
+     "value": 1933.52,
+     "return_pct": -2.89,
      "why": "research setup: 4 insiders bought $307,781 in total within 30 days (Bedell Donald C., Butcher Pamela R, Polet Roeland, SPARKS ROSE); 4 officers or directors",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": 1.73,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": 0.08,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Industrial Organic Chemicals"
@@ -4483,11 +4548,11 @@
     {
      "symbol": "FRPH",
      "since": "2026-11-18",
-     "value": 1864.52,
-     "return_pct": -6.39,
+     "value": 1902.26,
+     "return_pct": -4.5,
      "why": "research setup: 2 insiders bought $203,501 in total within 30 days (BAKER JOHN D II, Baker John D. III); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": -1.32,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": -3.68,
      "size_x": 1.0,
      "stop_pct": 10.7,
      "industry": "Real Estate"
@@ -4495,11 +4560,11 @@
     {
      "symbol": "NGS",
      "since": "2026-11-18",
-     "value": 2139.05,
-     "return_pct": 7.37,
+     "value": 2238.58,
+     "return_pct": 12.36,
      "why": "research setup: 3 insiders bought $192,962 in total within 30 days (JACKSON JOHN EARL, Jacobs Justin, TRINGALI DONALD J); 3 officers or directors each bough",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 12.44,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 13.18,
      "size_x": 1.0,
      "stop_pct": 14.2,
      "industry": "Oil & Gas Field Services, NEC"
@@ -4507,11 +4572,11 @@
     {
      "symbol": "NPCE",
      "since": "2026-11-18",
-     "value": 2163.56,
-     "return_pct": 8.56,
+     "value": 2172.84,
+     "return_pct": 9.02,
      "why": "research setup: 2 insiders bought $198,441 in total within 30 days (Becker Joel, Williams Patrick F.); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 13.63,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 9.84,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -4519,11 +4584,11 @@
     {
      "symbol": "CRMD",
      "since": "2026-11-19",
-     "value": 2390.22,
-     "return_pct": 20.52,
+     "value": 2403.19,
+     "return_pct": 21.18,
      "why": "research setup: 2 insiders bought $513,200 in total within 30 days (Kaplan Myron, Todisco Joseph); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 26.12,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 22.54,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Pharmaceutical Preparations"
@@ -4531,11 +4596,11 @@
     {
      "symbol": "FBRT",
      "since": "2026-11-19",
-     "value": 1908.59,
-     "return_pct": -3.97,
+     "value": 2005.31,
+     "return_pct": 0.9,
      "why": "research setup: 2 insiders bought $1,146,000 in total within 30 days (Byrne Richard J, ORTALE BUFORD H); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 1.63,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 2.26,
      "size_x": 1.0,
      "stop_pct": 9.7,
      "industry": "Real Estate Investment Trusts"
@@ -4543,11 +4608,11 @@
     {
      "symbol": "OBK",
      "since": "2026-11-19",
-     "value": 1758.84,
-     "return_pct": -11.48,
+     "value": 1764.46,
+     "return_pct": -11.2,
      "why": "research setup: 2 insiders bought $306,850 in total within 30 days (Crotwell Jim, Jones Cecil W.); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": -5.88,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": -9.83,
      "size_x": 1.0,
      "stop_pct": 8.9,
      "industry": "State Commercial Banks"
@@ -4555,11 +4620,11 @@
     {
      "symbol": "CTGO",
      "since": "2026-11-20",
-     "value": 1841.66,
-     "return_pct": -6.16,
+     "value": 1979.38,
+     "return_pct": 0.86,
      "why": "research setup: 2 insiders bought $299,835 in total within 30 days (JUNEAU JOHN B, Van Nieuwenhuyse Rick); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -3.72,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -1.08,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Gold and Silver Ores"
@@ -4570,8 +4635,8 @@
      "value": 1668.04,
      "return_pct": -14.99,
      "why": "research setup: 3 insiders bought $260,097 in total within 30 days (Cornish Megan, Sachetta Eric, Sardano Joseph C); 2 officers or directors each bought $25",
-     "spy_same_days_pct": -2.44,
-     "excess_pct": -12.55,
+     "spy_same_days_pct": 1.94,
+     "excess_pct": -16.92,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -4579,11 +4644,11 @@
     {
      "symbol": "BCML",
      "since": "2026-11-23",
-     "value": 1770.09,
-     "return_pct": -10.58,
+     "value": 1787.42,
+     "return_pct": -9.7,
      "why": "research setup: 2 insiders bought $189,870 in total within 30 days (Laverne Robert G., PERDUE MICHAEL J); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": -6.69,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": -10.13,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "State Commercial Banks"
@@ -4591,11 +4656,11 @@
     {
      "symbol": "TLSI",
      "since": "2026-11-23",
-     "value": 1754.72,
-     "return_pct": -11.35,
+     "value": 1701.54,
+     "return_pct": -14.04,
      "why": "research setup: 3 insiders bought $294,206 in total within 30 days (Gordon Gary B., Szela Mary T, Wahlstrom Mats); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": -7.46,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": -14.46,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -4603,11 +4668,11 @@
     {
      "symbol": "REI",
      "since": "2026-11-23",
-     "value": 1674.76,
-     "return_pct": -15.29,
+     "value": 1816.84,
+     "return_pct": -8.11,
      "why": "research setup: 2 insiders bought $123,587 in total within 30 days (Johl Sundip Singh, Tharp Carla Todd); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -3.89,
-     "excess_pct": -11.4,
+     "spy_same_days_pct": 0.42,
+     "excess_pct": -8.53,
      "size_x": 1.0,
      "stop_pct": 18.0,
      "industry": "Crude Petroleum & Natural Gas"
@@ -4615,11 +4680,11 @@
     {
      "symbol": "BSM",
      "since": "2026-11-27",
-     "value": 1865.43,
-     "return_pct": -6.24,
+     "value": 1884.42,
+     "return_pct": -5.29,
      "why": "research setup: 2 insiders bought $1,319,137 in total within 30 days (Carter Thomas L Jr, DeWalch D Mark); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": -2.15,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": -5.5,
      "size_x": 1.0,
      "stop_pct": 6.1,
      "industry": "Crude Petroleum & Natural Gas"
@@ -4627,11 +4692,11 @@
     {
      "symbol": "UMH",
      "since": "2026-11-27",
-     "value": 1939.55,
-     "return_pct": -2.5,
+     "value": 1954.69,
+     "return_pct": -1.74,
      "why": "research setup: 5 insiders bought $140,703 in total within 30 days (Carus Jeffrey A, HIRSCH MATTHEW I, Miller Kevin S., Mitchell William Edward); 2 officers",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": 1.59,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": -1.95,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Real Estate Investment Trusts"
@@ -4639,11 +4704,11 @@
     {
      "symbol": "HBCP",
      "since": "2026-11-27",
-     "value": 1788.49,
-     "return_pct": -10.11,
+     "value": 1774.78,
+     "return_pct": -10.8,
      "why": "research setup: 2 insiders bought $345,638 in total within 30 days (Hill Darren M, RADER CHRIS P); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -4.09,
-     "excess_pct": -6.02,
+     "spy_same_days_pct": 0.21,
+     "excess_pct": -11.01,
      "size_x": 1.0,
      "stop_pct": 6.0,
      "industry": "Savings Institutions, Not Federally Chartered"
@@ -4651,11 +4716,11 @@
     {
      "symbol": "TMC",
      "since": "2026-11-30",
-     "value": 1796.06,
-     "return_pct": -9.75,
+     "value": 2028.71,
+     "return_pct": 1.94,
      "why": "research setup: 2 insiders bought $838,400 in total within 30 days (Barron Gerard, Karkar Andrei); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -4.88,
-     "excess_pct": -4.88,
+     "spy_same_days_pct": -0.61,
+     "excess_pct": 2.54,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Metal Mining"
@@ -4663,11 +4728,11 @@
     {
      "symbol": "INR",
      "since": "2026-12-01",
-     "value": 1695.21,
-     "return_pct": -15.52,
+     "value": 1760.16,
+     "return_pct": -12.29,
      "why": "research setup: 2 insiders bought $363,388 in total within 30 days (Cobb Steven Barrow, GRAY STEVEN D); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.35,
-     "excess_pct": -10.17,
+     "spy_same_days_pct": -1.11,
+     "excess_pct": -11.18,
      "size_x": 1.0,
      "stop_pct": 12.7,
      "industry": "Crude Petroleum & Natural Gas"
@@ -4675,11 +4740,11 @@
     {
      "symbol": "ABTC",
      "since": "2026-12-07",
-     "value": 1876.66,
-     "return_pct": -6.16,
+     "value": 1885.19,
+     "return_pct": -5.73,
      "why": "research setup: 2 insiders bought $4,307,674 in total within 30 days (Busch Richard, Mateen Justin); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -3.96,
-     "excess_pct": -2.2,
+     "spy_same_days_pct": 0.35,
+     "excess_pct": -6.08,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Finance Services"
@@ -4687,11 +4752,11 @@
     {
      "symbol": "BHR",
      "since": "2026-12-07",
-     "value": 1760.47,
-     "return_pct": -12.06,
+     "value": 1718.05,
+     "return_pct": -14.17,
      "why": "research setup: 4 insiders bought $470,264 in total within 30 days (Coe Justin, Haiman Robert G., Hirsch Daniel J., Stockton Richard J); 4 officers or direc",
-     "spy_same_days_pct": -3.96,
-     "excess_pct": -8.09,
+     "spy_same_days_pct": 0.35,
+     "excess_pct": -14.52,
      "size_x": 1.0,
      "stop_pct": 19.4,
      "industry": "Real Estate Investment Trusts"
@@ -4699,11 +4764,11 @@
     {
      "symbol": "PFLT",
      "since": "2026-12-14",
-     "value": 1974.18,
-     "return_pct": 1.05,
+     "value": 1971.03,
+     "return_pct": 0.89,
      "why": "research setup: 2 insiders bought $691,225 in total within 30 days (Briones Jose A, PENN ARTHUR H); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -1.61,
-     "excess_pct": 2.66,
+     "spy_same_days_pct": 2.8,
+     "excess_pct": -1.91,
      "size_x": 1.0,
      "stop_pct": 8.0,
      "industry": ""
@@ -4711,11 +4776,11 @@
     {
      "symbol": "LOGC",
      "since": "2026-12-16",
-     "value": 1990.39,
-     "return_pct": 1.8,
+     "value": 1993.02,
+     "return_pct": 1.93,
      "why": "research setup: 2 insiders bought $2,287,368 in total within 30 days (LEVY PAUL S, Ward Mark Joseph); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": 0.61,
-     "excess_pct": 1.18,
+     "spy_same_days_pct": 5.13,
+     "excess_pct": -3.2,
      "size_x": 1.0,
      "stop_pct": 10.8,
      "industry": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)"
@@ -4723,23 +4788,22 @@
     {
      "symbol": "CVGI",
      "since": "2026-12-17",
-     "value": 2025.24,
-     "return_pct": 1.08,
+     "value": 2002.99,
+     "return_pct": -0.03,
      "why": "research setup: 2 insiders bought $123,100 in total within 30 days (Levy Ari B., Niew Jeffrey); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": null,
-     "excess_pct": null,
+     "spy_same_days_pct": 3.19,
+     "excess_pct": -3.22,
      "size_x": 1.0,
      "stop_pct": 17.7,
      "industry": "Motor Vehicle Parts & Accessories"
     }
    ],
-   "invested_pct": 60.8,
-   "open_excess_pct": 4.01,
-   "skill_vs_spy_pct": 1.53,
-   "trades_measured": 30,
-   "trades_beating_spy_pct": 40.0,
+   "invested_pct": 61.7,
+   "open_excess_pct": 3.82,
+   "skill_vs_spy_pct": 1.21,
+   "trades_measured": 31,
+   "trades_beating_spy_pct": 35.5,
    "pending": [
-    "TFIN",
     "EQBK",
     "ASYS",
     "EML"
@@ -4870,14 +4934,13 @@
     [
      "2026-12-16",
      97817.85
+    ],
+    [
+     "2026-12-18",
+     100235.18
     ]
    ],
    "events": [
-    {
-     "date": "2026-12-05",
-     "sym": "LOOP",
-     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
-    },
     {
      "date": "2026-12-05",
      "sym": "ORBS",
@@ -4947,10 +5010,15 @@
      "date": "2026-12-18",
      "sym": "CVGI",
      "what": "TRADE: research setup: 2 insiders bought $123,100 in total within 30 days (Levy Ari B., Niew Jeffrey); 2 officers or directors each bought $25k+. Bought $2,003 (2.0% of the portfolio, the 2% cap) at the 2026-12-17 open, 2.69; RSI 40 is neutral"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "TFIN",
+     "what": "NO_TRADE: already 4 positions in the same industry (State Commercial Banks)"
     }
    ],
-   "margin_vs_spy_pct": 6.29,
-   "gbp100_now": 97.82,
+   "margin_vs_spy_pct": 4.61,
+   "gbp100_now": 100.24,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -4958,22 +5026,22 @@
    "label": "Research setup, but no new entries while the S&P 500 is below its 200-day average (added 4 Nov 2026)",
    "hold_days": 60,
    "started": "2026-11-04",
-   "value": 99663.85,
+   "value": 101657.34,
    "paused": false,
-   "drawdown_pct": -1.94,
+   "drawdown_pct": 0.0,
    "max_drawdown_pct": -2.2,
    "stops_hit": 0,
-   "return_pct": -0.34,
+   "return_pct": 1.66,
    "cash": 64046.79,
    "open": [
     {
      "symbol": "PRLB",
      "since": "2026-11-05",
-     "value": 2160.15,
-     "return_pct": 8.01,
+     "value": 2245.29,
+     "return_pct": 12.26,
      "why": "research setup: 2 insiders bought $101,230 in total within 30 days (Gawlick Rainer, Krishna Suresh); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -9.06,
-     "excess_pct": 17.06,
+     "spy_same_days_pct": -4.97,
+     "excess_pct": 17.24,
      "size_x": 1.0,
      "stop_pct": 19.6,
      "industry": "Fabricated Structural Metal Products"
@@ -4981,11 +5049,11 @@
     {
      "symbol": "PMN",
      "since": "2026-11-09",
-     "value": 1400.73,
-     "return_pct": -30.0,
+     "value": 1725.06,
+     "return_pct": -13.79,
      "why": "research setup: 2 insiders bought $134,746 in total within 30 days (Cashman Neil, Williams Eugene); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -6.17,
-     "excess_pct": -23.83,
+     "spy_same_days_pct": -1.96,
+     "excess_pct": -11.83,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Pharmaceutical Preparations"
@@ -4993,11 +5061,11 @@
     {
      "symbol": "FLOC",
      "since": "2026-11-10",
-     "value": 2013.74,
-     "return_pct": 0.8,
+     "value": 2170.19,
+     "return_pct": 8.63,
      "why": "research setup: 3 insiders bought $1,104,342 in total within 30 days (Chmelev Alexander, EDWARDS JOSEPH R, Fairbanks Jonathan B.); 2 officers or directors e",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 7.73,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 11.38,
      "size_x": 1.0,
      "stop_pct": 14.1,
      "industry": "Oil & Gas Field Machinery & Equipment"
@@ -5005,11 +5073,11 @@
     {
      "symbol": "OBIO",
      "since": "2026-11-10",
-     "value": 2913.59,
-     "return_pct": 45.9,
+     "value": 2992.06,
+     "return_pct": 49.83,
      "why": "research setup: 4 insiders bought $230,000 in total within 30 days (Fain Eric S, Hochman David P, Pacitti David, Taylor Andrew Lawrence); 2 officers or dire",
-     "spy_same_days_pct": -6.92,
-     "excess_pct": 52.82,
+     "spy_same_days_pct": -2.75,
+     "excess_pct": 52.57,
      "size_x": 1.0,
      "stop_pct": 17.1,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -5017,11 +5085,11 @@
     {
      "symbol": "ADTN",
      "since": "2026-11-11",
-     "value": 2674.29,
-     "return_pct": 33.91,
+     "value": 2992.55,
+     "return_pct": 49.84,
      "why": "research setup: 2 insiders bought $675,088 in total within 30 days (STANTON THOMAS R, Santo Timothy P); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": 41.92,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": 53.73,
      "size_x": 1.0,
      "stop_pct": 24.6,
      "industry": "Telephone & Telegraph Apparatus"
@@ -5029,11 +5097,11 @@
     {
      "symbol": "GOOD",
      "since": "2026-11-11",
-     "value": 1703.75,
-     "return_pct": -14.75,
+     "value": 1749.8,
+     "return_pct": -12.45,
      "why": "research setup: 2 insiders bought $186,263 in total within 30 days (Cooper Arthur S., Gerson Gary); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -8.01,
-     "excess_pct": -6.74,
+     "spy_same_days_pct": -3.89,
+     "excess_pct": -8.56,
      "size_x": 1.0,
      "stop_pct": 9.6,
      "industry": "Lessors of  Real Property, NEC"
@@ -5041,11 +5109,11 @@
     {
      "symbol": "MX",
      "since": "2026-11-12",
-     "value": 1603.16,
-     "return_pct": -19.75,
+     "value": 2061.21,
+     "return_pct": 3.18,
      "why": "research setup: 2 insiders bought $1,526,506 in total within 30 days (Amoruso Cristiano, LEE CHAE); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -7.67,
-     "excess_pct": -12.08,
+     "spy_same_days_pct": -3.53,
+     "excess_pct": 6.71,
      "size_x": 1.0,
      "stop_pct": 18.7,
      "industry": "Semiconductors & Related Devices"
@@ -5053,11 +5121,11 @@
     {
      "symbol": "EGBN",
      "since": "2026-11-13",
-     "value": 1653.39,
-     "return_pct": -17.29,
+     "value": 1700.77,
+     "return_pct": -14.92,
      "why": "research setup: 2 insiders bought $199,430 in total within 30 days (Curley Stephen Russell, Newell Eric R); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -8.88,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -10.62,
      "size_x": 1.0,
      "stop_pct": 6.4,
      "industry": "State Commercial Banks"
@@ -5065,11 +5133,11 @@
     {
      "symbol": "LRMR",
      "since": "2026-11-13",
-     "value": 1819.41,
-     "return_pct": -9.0,
+     "value": 1905.42,
+     "return_pct": -4.7,
      "why": "research setup: 6 insiders bought $195,004 in total within 30 days (BEN-MAIMON CAROLE, Celano Michael, Harlow John B. Jr., Shankar Gopi); 3 officers or dire",
-     "spy_same_days_pct": -8.41,
-     "excess_pct": -0.59,
+     "spy_same_days_pct": -4.3,
+     "excess_pct": -0.4,
      "size_x": 1.0,
      "stop_pct": 23.6,
      "industry": "Pharmaceutical Preparations"
@@ -5077,11 +5145,11 @@
     {
      "symbol": "FF",
      "since": "2026-11-16",
-     "value": 1883.46,
-     "return_pct": -5.4,
+     "value": 1933.52,
+     "return_pct": -2.89,
      "why": "research setup: 4 insiders bought $307,781 in total within 30 days (Bedell Donald C., Butcher Pamela R, Polet Roeland, SPARKS ROSE); 4 officers or directors",
-     "spy_same_days_pct": -7.14,
-     "excess_pct": 1.73,
+     "spy_same_days_pct": -2.97,
+     "excess_pct": 0.08,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Industrial Organic Chemicals"
@@ -5089,11 +5157,11 @@
     {
      "symbol": "FRPH",
      "since": "2026-11-18",
-     "value": 1864.52,
-     "return_pct": -6.39,
+     "value": 1902.26,
+     "return_pct": -4.5,
      "why": "research setup: 2 insiders bought $203,501 in total within 30 days (BAKER JOHN D II, Baker John D. III); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": -1.32,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": -3.68,
      "size_x": 1.0,
      "stop_pct": 10.7,
      "industry": "Real Estate"
@@ -5101,11 +5169,11 @@
     {
      "symbol": "NGS",
      "since": "2026-11-18",
-     "value": 2139.05,
-     "return_pct": 7.37,
+     "value": 2238.58,
+     "return_pct": 12.36,
      "why": "research setup: 3 insiders bought $192,962 in total within 30 days (JACKSON JOHN EARL, Jacobs Justin, TRINGALI DONALD J); 3 officers or directors each bough",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 12.44,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 13.18,
      "size_x": 1.0,
      "stop_pct": 14.2,
      "industry": "Oil & Gas Field Services, NEC"
@@ -5113,11 +5181,11 @@
     {
      "symbol": "NPCE",
      "since": "2026-11-18",
-     "value": 2163.56,
-     "return_pct": 8.56,
+     "value": 2172.84,
+     "return_pct": 9.02,
      "why": "research setup: 2 insiders bought $198,441 in total within 30 days (Becker Joel, Williams Patrick F.); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.08,
-     "excess_pct": 13.63,
+     "spy_same_days_pct": -0.82,
+     "excess_pct": 9.84,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Surgical & Medical Instruments & Apparatus"
@@ -5125,11 +5193,11 @@
     {
      "symbol": "CRMD",
      "since": "2026-11-19",
-     "value": 2390.22,
-     "return_pct": 20.52,
+     "value": 2403.19,
+     "return_pct": 21.18,
      "why": "research setup: 2 insiders bought $513,200 in total within 30 days (Kaplan Myron, Todisco Joseph); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 26.12,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 22.54,
      "size_x": 1.0,
      "stop_pct": 25.0,
      "industry": "Pharmaceutical Preparations"
@@ -5137,11 +5205,11 @@
     {
      "symbol": "FBRT",
      "since": "2026-11-19",
-     "value": 1908.59,
-     "return_pct": -3.97,
+     "value": 2005.31,
+     "return_pct": 0.9,
      "why": "research setup: 2 insiders bought $1,146,000 in total within 30 days (Byrne Richard J, ORTALE BUFORD H); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": 1.63,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": 2.26,
      "size_x": 1.0,
      "stop_pct": 9.7,
      "industry": "Real Estate Investment Trusts"
@@ -5149,11 +5217,11 @@
     {
      "symbol": "OBK",
      "since": "2026-11-19",
-     "value": 1758.84,
-     "return_pct": -11.48,
+     "value": 1764.46,
+     "return_pct": -11.2,
      "why": "research setup: 2 insiders bought $306,850 in total within 30 days (Crotwell Jim, Jones Cecil W.); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.6,
-     "excess_pct": -5.88,
+     "spy_same_days_pct": -1.37,
+     "excess_pct": -9.83,
      "size_x": 1.0,
      "stop_pct": 8.9,
      "industry": "State Commercial Banks"
@@ -5161,11 +5229,11 @@
     {
      "symbol": "INR",
      "since": "2026-12-01",
-     "value": 1697.44,
-     "return_pct": -15.52,
+     "value": 1762.48,
+     "return_pct": -12.29,
      "why": "research setup: 2 insiders bought $363,388 in total within 30 days (Cobb Steven Barrow, GRAY STEVEN D); 2 officers or directors each bought $25k+",
-     "spy_same_days_pct": -5.35,
-     "excess_pct": -10.17,
+     "spy_same_days_pct": -1.11,
+     "excess_pct": -11.18,
      "size_x": 1.0,
      "stop_pct": 12.7,
      "industry": "Crude Petroleum & Natural Gas"
@@ -5173,23 +5241,22 @@
     {
      "symbol": "CWBC",
      "since": "2026-12-03",
-     "value": 1869.14,
-     "return_pct": -7.95,
+     "value": 1885.58,
+     "return_pct": -7.14,
      "why": "research setup: 5 insiders bought $453,062 in total within 30 days (BARTLEIN ROBERT, CAGLE DAWN M, GILL JAGROOP, LIVINGSTON SHANNON R); 2 officers or direct",
-     "spy_same_days_pct": -5.04,
-     "excess_pct": -2.91,
+     "spy_same_days_pct": -0.78,
+     "excess_pct": -6.36,
      "size_x": 1.0,
      "stop_pct": 8.1,
      "industry": "State Commercial Banks"
     }
    ],
-   "invested_pct": 35.7,
-   "open_excess_pct": 9.21,
-   "skill_vs_spy_pct": 5.71,
+   "invested_pct": 37.0,
+   "open_excess_pct": 10.5,
+   "skill_vs_spy_pct": 7.06,
    "trades_measured": 18,
-   "trades_beating_spy_pct": 50.0,
+   "trades_beating_spy_pct": 55.6,
    "pending": [
-    "TFIN",
     "EQBK",
     "ASYS",
     "EML"
@@ -5320,14 +5387,13 @@
     [
      "2026-12-16",
      99663.85
+    ],
+    [
+     "2026-12-18",
+     101657.34
     ]
    ],
    "events": [
-    {
-     "date": "2026-12-05",
-     "sym": "LOOP",
-     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
-    },
     {
      "date": "2026-12-05",
      "sym": "ORBS",
@@ -5397,97 +5463,102 @@
      "date": "2026-12-18",
      "sym": "CVGI",
      "what": "NO_TRADE: trend brake: the S&P 500 (696) is below its 200-day average (733), so no new entries"
+    },
+    {
+     "date": "2026-12-19",
+     "sym": "TFIN",
+     "what": "NO_TRADE: trend brake: the S&P 500 (719) is below its 200-day average (734), so no new entries"
     }
    ],
-   "margin_vs_spy_pct": 8.13,
-   "gbp100_now": 99.66,
+   "margin_vs_spy_pct": 6.03,
+   "gbp100_now": 101.66,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   }
  },
- "spy_since_start_pct": -8.47,
+ "spy_since_start_pct": -4.37,
  "goal": {
   "aim": "Beat the S&P 500 by the largest possible margin after costs; turn GBP 100 into GBP 10,000 (100x)",
   "leaderboard": [
    {
     "strategy": "research_setup_trend",
-    "skill_vs_spy_pct": 5.71,
+    "skill_vs_spy_pct": 7.06,
     "trades_measured": 18,
-    "trades_beating_spy_pct": 50.0,
-    "invested_pct": 35.7,
-    "margin_vs_spy_pct": 8.13,
-    "gbp100_now": 99.66,
-    "days_live": 44
-   },
-   {
-    "strategy": "congress_cluster3",
-    "skill_vs_spy_pct": 3.55,
-    "trades_measured": 17,
-    "trades_beating_spy_pct": 58.8,
-    "invested_pct": 34.0,
-    "margin_vs_spy_pct": 8.43,
-    "gbp100_now": 99.96,
-    "days_live": 47
+    "trades_beating_spy_pct": 55.6,
+    "invested_pct": 37.0,
+    "margin_vs_spy_pct": 6.03,
+    "gbp100_now": 101.66,
+    "days_live": 45
    },
    {
     "strategy": "insider_big_250k",
-    "skill_vs_spy_pct": 2.67,
+    "skill_vs_spy_pct": 3.84,
     "trades_measured": 50,
-    "trades_beating_spy_pct": 60.0,
+    "trades_beating_spy_pct": 58.0,
     "invested_pct": 100.0,
-    "margin_vs_spy_pct": 3.57,
-    "gbp100_now": 95.1,
+    "margin_vs_spy_pct": 4.76,
+    "gbp100_now": 100.39,
+    "days_live": 48
+   },
+   {
+    "strategy": "congress_cluster3",
+    "skill_vs_spy_pct": 3.38,
+    "trades_measured": 17,
+    "trades_beating_spy_pct": 58.8,
+    "invested_pct": 34.9,
+    "margin_vs_spy_pct": 5.74,
+    "gbp100_now": 101.37,
+    "days_live": 48
+   },
+   {
+    "strategy": "insider_cluster3",
+    "skill_vs_spy_pct": 3.04,
+    "trades_measured": 50,
+    "trades_beating_spy_pct": 56.0,
+    "invested_pct": 98.4,
+    "margin_vs_spy_pct": 5.41,
+    "gbp100_now": 101.04,
+    "days_live": 48
+   },
+   {
+    "strategy": "insider_cluster2_smallcap",
+    "skill_vs_spy_pct": 1.84,
+    "trades_measured": 50,
+    "trades_beating_spy_pct": 48.0,
+    "invested_pct": 98.1,
+    "margin_vs_spy_pct": 5.04,
+    "gbp100_now": 100.67,
     "days_live": 47
    },
    {
     "strategy": "congress_big_100k",
-    "skill_vs_spy_pct": 2.41,
+    "skill_vs_spy_pct": 1.51,
     "trades_measured": 6,
-    "trades_beating_spy_pct": 66.7,
-    "invested_pct": 12.0,
-    "margin_vs_spy_pct": 8.47,
-    "gbp100_now": 100.0,
-    "days_live": 47
-   },
-   {
-    "strategy": "insider_cluster3",
-    "skill_vs_spy_pct": 1.61,
-    "trades_measured": 50,
-    "trades_beating_spy_pct": 52.0,
-    "invested_pct": 98.3,
-    "margin_vs_spy_pct": 3.96,
-    "gbp100_now": 95.49,
-    "days_live": 47
+    "trades_beating_spy_pct": 33.3,
+    "invested_pct": 12.3,
+    "margin_vs_spy_pct": 4.78,
+    "gbp100_now": 100.41,
+    "days_live": 48
    },
    {
     "strategy": "research_setup",
-    "skill_vs_spy_pct": 1.53,
-    "trades_measured": 30,
-    "trades_beating_spy_pct": 40.0,
-    "invested_pct": 60.8,
-    "margin_vs_spy_pct": 6.29,
-    "gbp100_now": 97.82,
-    "days_live": 44
-   },
-   {
-    "strategy": "insider_cluster2_smallcap",
-    "skill_vs_spy_pct": 1.41,
-    "trades_measured": 50,
-    "trades_beating_spy_pct": 46.0,
-    "invested_pct": 98.0,
-    "margin_vs_spy_pct": 4.55,
-    "gbp100_now": 96.08,
-    "days_live": 46
+    "skill_vs_spy_pct": 1.21,
+    "trades_measured": 31,
+    "trades_beating_spy_pct": 35.5,
+    "invested_pct": 61.7,
+    "margin_vs_spy_pct": 4.61,
+    "gbp100_now": 100.24,
+    "days_live": 45
    },
    {
     "strategy": "terminal_top_signals",
-    "skill_vs_spy_pct": -0.23,
-    "trades_measured": 86,
-    "trades_beating_spy_pct": 45.3,
-    "invested_pct": 74.4,
-    "margin_vs_spy_pct": 3.65,
-    "gbp100_now": 95.18,
-    "days_live": 47
+    "skill_vs_spy_pct": -0.32,
+    "trades_measured": 92,
+    "trades_beating_spy_pct": 42.4,
+    "invested_pct": 83.2,
+    "margin_vs_spy_pct": 2.55,
+    "gbp100_now": 98.18,
+    "days_live": 48
    }
   ],
   "leader": "research_setup_trend",
@@ -5507,238 +5578,6 @@
   "note": "Virtual money only. Rankings mean little before 90 days of live trading. Not financial advice."
  },
  "latest_decisions": [
-  {
-   "date": "2026-12-15",
-   "strategy": "insider_cluster2_smallcap",
-   "symbol": "AVD",
-   "decision": "NO_TRADE",
-   "rsi": "39.9",
-   "reason": "penny stock or too thinly traded (under $1 or under $1M a day)"
-  },
-  {
-   "date": "2026-12-15",
-   "strategy": "research_setup",
-   "symbol": "BY",
-   "decision": "NO_TRADE",
-   "rsi": "28.4",
-   "reason": "already 4 positions in the same industry (State Commercial Banks)"
-  },
-  {
-   "date": "2026-12-15",
-   "strategy": "research_setup",
-   "symbol": "MPB",
-   "decision": "NO_TRADE",
-   "rsi": "19.0",
-   "reason": "already 4 positions in the same industry (State Commercial Banks)"
-  },
-  {
-   "date": "2026-12-15",
-   "strategy": "research_setup",
-   "symbol": "PFLT",
-   "decision": "TRADE",
-   "rsi": "42.3",
-   "reason": "research setup: 2 insiders bought $691,225 in total within 30 days (Briones Jose A, PENN ARTHUR H); 2 officers or directors each bought $25k+. Bought $1,953 (2.0% of the portfolio, the 2% cap) at the 2026-12-14 open, 6.26; RSI 42 is neutral"
-  },
-  {
-   "date": "2026-12-15",
-   "strategy": "research_setup",
-   "symbol": "USCB",
-   "decision": "NO_TRADE",
-   "rsi": "16.9",
-   "reason": "already 4 positions in the same industry (State Commercial Banks)"
-  },
-  {
-   "date": "2026-12-15",
-   "strategy": "research_setup_trend",
-   "symbol": "BY",
-   "decision": "NO_TRADE",
-   "rsi": "28.4",
-   "reason": "trend brake: the S&P 500 (705) is below its 200-day average (733), so no new entries"
-  },
-  {
-   "date": "2026-12-15",
-   "strategy": "research_setup_trend",
-   "symbol": "MPB",
-   "decision": "NO_TRADE",
-   "rsi": "19.0",
-   "reason": "trend brake: the S&P 500 (705) is below its 200-day average (733), so no new entries"
-  },
-  {
-   "date": "2026-12-15",
-   "strategy": "research_setup_trend",
-   "symbol": "PFLT",
-   "decision": "NO_TRADE",
-   "rsi": "42.3",
-   "reason": "trend brake: the S&P 500 (705) is below its 200-day average (733), so no new entries"
-  },
-  {
-   "date": "2026-12-15",
-   "strategy": "research_setup_trend",
-   "symbol": "USCB",
-   "decision": "NO_TRADE",
-   "rsi": "16.9",
-   "reason": "trend brake: the S&P 500 (705) is below its 200-day average (733), so no new entries"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_big_250k",
-   "symbol": "BGH",
-   "decision": "NO_TRADE",
-   "rsi": "45.2",
-   "reason": "all 50 slots are full"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_cluster3",
-   "symbol": "BLBD",
-   "decision": "NO_TRADE",
-   "rsi": "25.8",
-   "reason": "all 50 slots are full"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_cluster3",
-   "symbol": "LFMD",
-   "decision": "NO_TRADE",
-   "rsi": "39.5",
-   "reason": "all 50 slots are full"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_cluster3",
-   "symbol": "GRNT",
-   "decision": "NO_TRADE",
-   "rsi": "34.9",
-   "reason": "all 50 slots are full"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_big_250k",
-   "symbol": "SYM",
-   "decision": "NO_TRADE",
-   "rsi": "37.7",
-   "reason": "all 50 slots are full"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_big_250k",
-   "symbol": "LOGC",
-   "decision": "NO_TRADE",
-   "rsi": "63.4",
-   "reason": "all 50 slots are full"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_big_250k",
-   "symbol": "QSI",
-   "decision": "NO_TRADE",
-   "rsi": "52.2",
-   "reason": "all 50 slots are full"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_big_250k",
-   "symbol": "LMND",
-   "decision": "NO_TRADE",
-   "rsi": "46.2",
-   "reason": "all 50 slots are full"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_big_250k",
-   "symbol": "CHMG",
-   "decision": "NO_TRADE",
-   "rsi": "16.3",
-   "reason": "all 50 slots are full"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "terminal_top_signals",
-   "symbol": "LFT",
-   "decision": "NO_TRADE",
-   "rsi": "39.5",
-   "reason": "penny stock or too thinly traded (under $1 or under $1M a day)"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "terminal_top_signals",
-   "symbol": "GRNT",
-   "decision": "TRADE",
-   "rsi": "34.9",
-   "reason": "score 12: 4 insiders bought $216,543 in 30 days (last 2026-12-11). Bought $1,895 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 4.82; RSI 35 is neutral"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "terminal_top_signals",
-   "symbol": "LOGC",
-   "decision": "TRADE",
-   "rsi": "63.4",
-   "reason": "score 12: 2 insiders bought $2,287,368 in 30 days (last 2026-12-11); Director LEVY PAUL S bought $1,888,577 on 2026-12-11. Bought $1,894 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 14.86; RSI 63 is neutral"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "terminal_top_signals",
-   "symbol": "LFMD",
-   "decision": "TRADE",
-   "rsi": "39.5",
-   "reason": "score 11: 3 insiders bought $150,070 in 30 days (last 2026-12-11); Director FEBBO WILLIAM J bought $100,470 on 2026-12-11. Bought $1,895 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 1.44; RSI 39 is neutral"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "terminal_top_signals",
-   "symbol": "SKYD",
-   "decision": "TRADE",
-   "rsi": "63.1",
-   "reason": "score 10: Director Cardinale Gerald J. bought $4,161,592 on 2026-12-10; Director Cardinale Gerald J. bought $11,000,056 on 2026-12-09. Bought $1,901 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 7.70; RSI 63 is neutral"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "terminal_top_signals",
-   "symbol": "PRFX",
-   "decision": "NO_TRADE",
-   "rsi": "53.8",
-   "reason": "penny stock or too thinly traded (under $1 or under $1M a day)"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "terminal_top_signals",
-   "symbol": "ETD",
-   "decision": "TRADE",
-   "rsi": "30.8",
-   "reason": "score 9: 3 insiders bought $192,910 in 30 days (last 2026-12-10). Bought $1,901 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 13.77; RSI 31 is neutral"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "terminal_top_signals",
-   "symbol": "SRTA",
-   "decision": "TRADE",
-   "rsi": "40.8",
-   "reason": "score 9: 3 insiders bought $148,547 in 30 days (last 2026-11-30). Bought $1,901 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 4.53; RSI 41 is neutral"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_cluster2_smallcap",
-   "symbol": "FRME",
-   "decision": "NO_TRADE",
-   "rsi": "13.5",
-   "reason": "already 4 positions in the same industry (National Commercial Banks)"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_cluster2_smallcap",
-   "symbol": "LFMD",
-   "decision": "TRADE",
-   "rsi": "39.5",
-   "reason": "2 insiders each bought $25k+ within 30 days. Bought $1,908 (2.0% of the portfolio, the 2% cap) at the 2026-12-16 open, 1.44; RSI 39 is neutral"
-  },
-  {
-   "date": "2026-12-17",
-   "strategy": "insider_cluster2_smallcap",
-   "symbol": "GRNT",
-   "decision": "NO_TRADE",
-   "rsi": "34.9",
-   "reason": "all 50 slots are full"
-  },
   {
    "date": "2026-12-17",
    "strategy": "insider_cluster2_smallcap",
@@ -5986,6 +5825,238 @@
    "decision": "NO_TRADE",
    "rsi": "40.1",
    "reason": "trend brake: the S&P 500 (696) is below its 200-day average (733), so no new entries"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster3",
+   "symbol": "CULP",
+   "decision": "NO_TRADE",
+   "rsi": "70.5",
+   "reason": "penny stock or too thinly traded (under $1 or under $1M a day)"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster3",
+   "symbol": "CBAN",
+   "decision": "NO_TRADE",
+   "rsi": "24.1",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster3",
+   "symbol": "FISI",
+   "decision": "NO_TRADE",
+   "rsi": "25.8",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster3",
+   "symbol": "NBBK",
+   "decision": "NO_TRADE",
+   "rsi": "34.6",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster3",
+   "symbol": "CBK",
+   "decision": "NO_TRADE",
+   "rsi": "29.2",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_big_250k",
+   "symbol": "ABSI",
+   "decision": "NO_TRADE",
+   "rsi": "46.6",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_big_250k",
+   "symbol": "BRSL",
+   "decision": "NO_TRADE",
+   "rsi": "52.1",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_big_250k",
+   "symbol": "CAPL",
+   "decision": "NO_TRADE",
+   "rsi": "24.9",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_big_250k",
+   "symbol": "KDP",
+   "decision": "NO_TRADE",
+   "rsi": "38.8",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_big_250k",
+   "symbol": "NTRS",
+   "decision": "NO_TRADE",
+   "rsi": "36.8",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_big_250k",
+   "symbol": "APA",
+   "decision": "NO_TRADE",
+   "rsi": "32.4",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_big_250k",
+   "symbol": "RBCAA",
+   "decision": "NO_TRADE",
+   "rsi": "20.4",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_big_250k",
+   "symbol": "LOBO",
+   "decision": "NO_TRADE",
+   "rsi": "16.4",
+   "reason": "penny stock or too thinly traded (under $1 or under $1M a day)"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "terminal_top_signals",
+   "symbol": "SIF",
+   "decision": "TRADE",
+   "rsi": "68.0",
+   "reason": "score 14: 2 insiders bought $4,212,744 in 30 days (last 2026-12-16); Insider Topline Capital Management, LLC bought $737,757 on 2026-12-16. Bought $1,965 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 21.76; RSI 68 is neutral"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "terminal_top_signals",
+   "symbol": "NKLR",
+   "decision": "TRADE",
+   "rsi": "52.2",
+   "reason": "score 14: 2 insiders bought $1,499,432 in 30 days (last 2026-12-14); Director NINENG S.R.L. bought $588,637 on 2026-12-10. Bought $1,965 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 1.80; RSI 52 is neutral"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "terminal_top_signals",
+   "symbol": "FISI",
+   "decision": "NO_TRADE",
+   "rsi": "25.8",
+   "reason": "RSI 26 is below 30: oversold with no strong contrarian reason"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "terminal_top_signals",
+   "symbol": "OSTX",
+   "decision": "NO_TRADE",
+   "rsi": "47.7",
+   "reason": "penny stock or too thinly traded (under $1 or under $1M a day)"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "terminal_top_signals",
+   "symbol": "USCB",
+   "decision": "TRADE",
+   "rsi": "30.6",
+   "reason": "score 12: 4 insiders bought $158,990 in 30 days (last 2026-12-16). Bought $1,964 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 17.21; RSI 31 is neutral"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "terminal_top_signals",
+   "symbol": "NBBK",
+   "decision": "TRADE",
+   "rsi": "34.6",
+   "reason": "score 11: 3 insiders bought $153,186 in 30 days (last 2026-12-16); President & CEO CAMPANELLI JOSEPH P bought $103,600 on 2026-12-03. Bought $1,963 (2.0% of the portfolio, the 2% cap) at the 2026-12-18 open, 19.88; RSI 35 is neutral"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "terminal_top_signals",
+   "symbol": "TFIN",
+   "decision": "NO_TRADE",
+   "rsi": "40.1",
+   "reason": "already 4 positions in the same industry (State Commercial Banks)"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster2_smallcap",
+   "symbol": "CE",
+   "decision": "NO_TRADE",
+   "rsi": "46.6",
+   "reason": "not a smaller company (trades $83M a day)"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster2_smallcap",
+   "symbol": "OPEN",
+   "decision": "NO_TRADE",
+   "rsi": "36.8",
+   "reason": "penny stock or too thinly traded (under $1 or under $1M a day)"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster2_smallcap",
+   "symbol": "TFIN",
+   "decision": "NO_TRADE",
+   "rsi": "40.1",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster2_smallcap",
+   "symbol": "DLHC",
+   "decision": "NO_TRADE",
+   "rsi": "41.7",
+   "reason": "penny stock or too thinly traded (under $1 or under $1M a day)"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster2_smallcap",
+   "symbol": "AOMC",
+   "decision": "NO_TRADE",
+   "rsi": "40.5",
+   "reason": "penny stock or too thinly traded (under $1 or under $1M a day)"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster2_smallcap",
+   "symbol": "FISI",
+   "decision": "NO_TRADE",
+   "rsi": "25.8",
+   "reason": "all 50 slots are full"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "insider_cluster2_smallcap",
+   "symbol": "OXM",
+   "decision": "NO_TRADE",
+   "rsi": "44.7",
+   "reason": "not a smaller company (trades $23M a day)"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "research_setup",
+   "symbol": "TFIN",
+   "decision": "NO_TRADE",
+   "rsi": "40.1",
+   "reason": "already 4 positions in the same industry (State Commercial Banks)"
+  },
+  {
+   "date": "2026-12-19",
+   "strategy": "research_setup_trend",
+   "symbol": "TFIN",
+   "decision": "NO_TRADE",
+   "rsi": "40.1",
+   "reason": "trend brake: the S&P 500 (719) is below its 200-day average (734), so no new entries"
   }
  ]
 }
