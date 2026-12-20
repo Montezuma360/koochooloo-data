@@ -1,9 +1,7 @@
 {
- "updated": "2026-12-20T13:06:08Z",
+ "updated": "2026-12-20T13:11:09Z",
  "healthy": false,
  "problems": [
-  "prices: 1 part(s) failed",
-  "treasury_rates: 1 part(s) failed",
   "alt_data: 5 part(s) failed",
   "intelligence: 1 part(s) failed"
  ],
@@ -12,19 +10,17 @@
  "repo_size_mb": 88.2,
  "feeds": {
   "prices": {
-   "updated": "2026-12-20T13:05:47Z",
-   "age_hours": 0.01,
+   "updated": "2026-12-20T13:11:02Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
-   "failed_parts": {
-    "treasury_rates": "HTTPError: HTTP Error 403: Forbidden"
-   },
-   "ok": false,
+   "failed_parts": {},
+   "ok": true,
    "target_minutes_when_market_open": 3,
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2026-12-20T13:06:02Z",
+   "updated": "2026-12-20T13:11:06Z",
    "age_hours": 0.0,
    "stale_after_hours": 55,
    "stale": false,
@@ -34,7 +30,7 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2026-12-20T13:06:08Z",
+   "updated": "2026-12-20T13:11:09Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
@@ -45,17 +41,15 @@
   },
   "treasury_rates": {
    "updated": "2026-12-20T13:05:47Z",
-   "age_hours": 0.01,
+   "age_hours": 0.09,
    "stale_after_hours": 26,
    "stale": false,
-   "failed_parts": {
-    "treasury_rates": "HTTPError: HTTP Error 403: Forbidden"
-   },
-   "ok": false
+   "failed_parts": {},
+   "ok": true
   },
   "alt_data": {
    "updated": "2026-12-19T18:10:25Z",
-   "age_hours": 18.93,
+   "age_hours": 19.01,
    "stale_after_hours": 84,
    "stale": false,
    "failed_parts": {
@@ -69,14 +63,14 @@
   },
   "paper_trading": {
    "updated": "2026-12-19T02:08:40+00:00",
-   "age_hours": 34.96,
+   "age_hours": 35.04,
    "stale_after_hours": 84,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-20T13:06:03Z",
+   "updated": "2026-12-20T13:11:06Z",
    "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
@@ -91,13 +85,13 @@
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-20T13:04:44Z",
+   "at": "2026-12-20T13:09:25Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 50
   },
   "Live market refresh": {
    "last": "success",
-   "at": "2026-12-20T13:04:42Z",
+   "at": "2026-12-20T13:09:22Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 49
   }
