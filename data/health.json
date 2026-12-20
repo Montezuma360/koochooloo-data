@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:41:01Z",
+ "updated": "2026-12-20T19:45:05Z",
  "healthy": false,
  "problems": [
   "alt_data: 5 part(s) failed",
@@ -11,7 +11,7 @@
  "feeds": {
   "prices": {
    "updated": "2026-12-20T19:40:53Z",
-   "age_hours": 0.0,
+   "age_hours": 0.07,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
@@ -21,7 +21,7 @@
   },
   "sec_insiders": {
    "updated": "2026-12-20T19:40:57Z",
-   "age_hours": 0.0,
+   "age_hours": 0.07,
    "stale_after_hours": 55,
    "stale": false,
    "failed_parts": {},
@@ -31,7 +31,7 @@
   },
   "signals": {
    "updated": "2026-12-20T19:41:00Z",
-   "age_hours": 0.0,
+   "age_hours": 0.07,
    "stale_after_hours": 3,
    "stale": false,
    "failed_parts": {},
@@ -41,7 +41,7 @@
   },
   "treasury_rates": {
    "updated": "2026-12-20T19:05:46Z",
-   "age_hours": 0.59,
+   "age_hours": 0.66,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -49,7 +49,7 @@
   },
   "alt_data": {
    "updated": "2026-12-19T18:10:25Z",
-   "age_hours": 25.51,
+   "age_hours": 25.58,
    "stale_after_hours": 84,
    "stale": false,
    "failed_parts": {
@@ -63,7 +63,7 @@
   },
   "paper_trading": {
    "updated": "2026-12-19T02:08:40+00:00",
-   "age_hours": 41.54,
+   "age_hours": 41.61,
    "stale_after_hours": 84,
    "stale": false,
    "failed_parts": {},
@@ -71,7 +71,7 @@
   },
   "intelligence": {
    "updated": "2026-12-20T19:40:58Z",
-   "age_hours": 0.0,
+   "age_hours": 0.07,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
@@ -85,13 +85,13 @@
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-20T19:39:31Z",
+   "at": "2026-12-20T19:44:41Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 50
+   "runs_in_last_100": 51
   },
   "Live market refresh": {
    "last": "success",
-   "at": "2026-12-20T19:39:21Z",
+   "at": "2026-12-20T19:44:31Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 48
   }
