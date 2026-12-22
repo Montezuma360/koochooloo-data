@@ -946,3 +946,51 @@ date,strategy,symbol,decision,rsi,reason
 2026-12-19,insider_cluster2_smallcap,OXM,NO_TRADE,44.7,not a smaller company (trades $23M a day)
 2026-12-19,research_setup,TFIN,NO_TRADE,40.1,already 4 positions in the same industry (State Commercial Banks)
 2026-12-19,research_setup_trend,TFIN,NO_TRADE,40.1,"trend brake: the S&P 500 (719) is below its 200-day average (734), so no new entries"
+2026-12-22,insider_cluster3,EQBK,NO_TRADE,25.1,all 50 slots are full
+2026-12-22,insider_cluster3,CMCL,NO_TRADE,46.6,all 50 slots are full
+2026-12-22,insider_cluster3,MAIA,NO_TRADE,46.5,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,insider_cluster3,COPR,NO_TRADE,37.2,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,insider_cluster3,NEPH,NO_TRADE,51.2,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,insider_cluster3,EML,NO_TRADE,63.8,all 50 slots are full
+2026-12-22,insider_cluster3,CLNE,NO_TRADE,39.3,all 50 slots are full
+2026-12-22,insider_cluster3,CMCT,NO_TRADE,51.7,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,insider_cluster3,ELUT,NO_TRADE,59.2,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,insider_cluster3,AWRE,NO_TRADE,48.7,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,insider_big_250k,JMIA,NO_TRADE,56.1,all 50 slots are full
+2026-12-22,insider_big_250k,LYCA,NO_TRADE,69.1,all 50 slots are full
+2026-12-22,insider_big_250k,JUSH,NO_TRADE,30.5,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,insider_big_250k,LIF,NO_TRADE,47.3,all 50 slots are full
+2026-12-22,insider_big_250k,XPRO,NO_TRADE,36.2,all 50 slots are full
+2026-12-22,insider_big_250k,BBCI,NO_TRADE,42.3,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,insider_big_250k,LX,NO_TRADE,74.8,"RSI 75 is above 70: overbought, buying now risks chasing a spike"
+2026-12-22,insider_big_250k,ELUT,NO_TRADE,59.2,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,terminal_top_signals,CMCL,TRADE,46.6,"score 16: 4 insiders bought $473,527 in 30 days (last 2026-12-16); Director Gapare Victor bought $249,998 on 2026-12-16. Bought $1,980 (2.0% of the portfolio, the 2% cap) at the 2026-12-21 open, 18.02; RSI 47 is neutral"
+2026-12-22,terminal_top_signals,EML,TRADE,63.8,"score 12: 4 insiders bought $119,605 in 30 days (last 2026-12-16). Bought $1,980 (2.0% of the portfolio, the 2% cap) at the 2026-12-21 open, 33.69; RSI 64 is neutral"
+2026-12-22,terminal_top_signals,EQBK,NO_TRADE,25.1,RSI 25 is below 30: oversold with no strong contrarian reason
+2026-12-22,terminal_top_signals,LIF,TRADE,47.3,"score 11: 2 insiders bought $682,758 in 30 days (last 2026-12-16); Chief Executive Officer Antonoff Lauren bought $515,700 on 2026-12-16. Bought $1,980 (2.0% of the portfolio, the 2% cap) at the 2026-12-21 open, 39.44; RSI 47 is neutral"
+2026-12-22,terminal_top_signals,ABSI,TRADE,47.0,"score 10: 2 insiders bought $507,333 in 30 days (last 2026-12-16); Director Pangalos Menelas N bought $150,833 on 2026-12-16. Bought $1,980 (2.0% of the portfolio, the 2% cap) at the 2026-12-21 open, 8.90; RSI 47 is neutral"
+2026-12-22,terminal_top_signals,XPRO,TRADE,36.2,"score 10: 2 insiders bought $359,714 in 30 days (last 2026-12-17); Director Drummond Robert Wayne Jr bought $102,089 on 2026-12-17. Bought $1,980 (2.0% of the portfolio, the 2% cap) at the 2026-12-21 open, 10.79; RSI 36 is neutral"
+2026-12-22,terminal_top_signals,YPF,TRADE,52.3,"score 9: 3 insiders bought $142,481 in 30 days (last 2026-12-09). Bought $1,980 (2.0% of the portfolio, the 2% cap) at the 2026-12-21 open, 36.81; RSI 52 is neutral"
+2026-12-22,terminal_top_signals,BORR,NO_TRADE,66.8,already 4 positions in the same industry (Drilling Oil & Gas Wells)
+2026-12-22,terminal_top_signals,ZVIA,NO_TRADE,43.1,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,terminal_top_signals,CBAN,NO_TRADE,23.4,RSI 23 is below 30: oversold with no strong contrarian reason
+2026-12-22,terminal_top_signals,COPR,NO_TRADE,37.2,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,terminal_top_signals,ELUT,NO_TRADE,59.2,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,terminal_top_signals,LIS,NO_TRADE,,"not enough price history to judge momentum, so the default is no trade"
+2026-12-22,terminal_top_signals,NRGV,TRADE,49.4,"score 9: 3 insiders bought $139,813 in 30 days (last 2026-11-30). Bought $1,981 (2.0% of the portfolio, the 2% cap) at the 2026-12-21 open, 3.20; RSI 49 is neutral"
+2026-12-22,terminal_top_signals,DAL,TRADE,48.5,"score 12: 10% owner BERKSHIRE HATHAWAY INC bought $22,490,354 on 2026-12-18; 10% owner BERKSHIRE HATHAWAY INC bought $160,086,116 on 2026-12-18. Bought $1,984 (2.0% of the portfolio, the 2% cap) at the 2026-12-21 open, 82.79; RSI 48 is neutral"
+2026-12-22,insider_cluster2_smallcap,ASYS,NO_TRADE,65.3,all 50 slots are full
+2026-12-22,insider_cluster2_smallcap,EQBK,NO_TRADE,25.1,all 50 slots are full
+2026-12-22,insider_cluster2_smallcap,ABSI,NO_TRADE,47.0,not a smaller company (trades $88M a day)
+2026-12-22,insider_cluster2_smallcap,LIF,NO_TRADE,47.3,not a smaller company (trades $30M a day)
+2026-12-22,insider_cluster2_smallcap,XPRO,NO_TRADE,36.2,all 50 slots are full
+2026-12-22,insider_cluster2_smallcap,EML,NO_TRADE,63.8,all 50 slots are full
+2026-12-22,insider_cluster2_smallcap,TMCR,NO_TRADE,63.1,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,insider_cluster2_smallcap,LIS,NO_TRADE,,"not enough price history to judge momentum, so the default is no trade"
+2026-12-22,insider_cluster2_smallcap,ELUT,NO_TRADE,59.2,penny stock or too thinly traded (under $1 or under $1M a day)
+2026-12-22,research_setup,EQBK,NO_TRADE,25.1,already 4 positions in the same industry (State Commercial Banks)
+2026-12-22,research_setup,ASYS,TRADE,65.3,"research setup: 2 insiders bought $61,926 in total within 30 days (SABOL THOMAS B, Shechter Guy); 2 officers or directors each bought $25k+. Bought $2,017 (2.0% of the portfolio, the 2% cap) at the 2026-12-21 open, 15.75; RSI 65 is neutral"
+2026-12-22,research_setup,EML,TRADE,63.8,"research setup: 4 insiders bought $119,605 in total within 30 days (EVERETS JOHN, Galbato Chan, MITAROTONDA JAMES A, Scott Peggy); 4 officers or directors e. Bought $2,014 (2.0% of the portfolio, the 2% cap) at the 2026-12-21 open, 33.69; RSI 64 is neutral"
+2026-12-22,research_setup_trend,EQBK,NO_TRADE,25.1,"trend brake: the S&P 500 (727) is below its 200-day average (732), so no new entries"
+2026-12-22,research_setup_trend,ASYS,NO_TRADE,65.3,"trend brake: the S&P 500 (727) is below its 200-day average (732), so no new entries"
+2026-12-22,research_setup_trend,EML,NO_TRADE,63.8,"trend brake: the S&P 500 (727) is below its 200-day average (732), so no new entries"
