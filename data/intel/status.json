@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-22T01:57:50Z",
+ "updated": "2026-12-22T01:58:45Z",
  "market_open": false,
  "failed": {
+  "sec_filings": "TimeoutError: The read operation timed out",
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
  },
  "sources": {
@@ -13,9 +14,9 @@
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-22T01:57:50Z",
+   "last_try": "2026-12-22T01:58:45Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-22T01:57:50Z",
+   "last_ok": "2026-12-22T01:58:45Z",
    "seconds": 0.1,
    "every_minutes": 1
   },
@@ -41,9 +42,9 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-22T01:57:50Z",
+   "last_try": "2026-12-22T01:58:45Z",
    "result": "30 quotes",
-   "last_ok": "2026-12-22T01:57:50Z",
+   "last_ok": "2026-12-22T01:58:45Z",
    "seconds": 1.4,
    "every_minutes": 1
   },
@@ -69,18 +70,19 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-22T01:57:50Z",
+   "last_try": "2026-12-22T01:58:45Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-12-22T01:57:50Z",
-   "seconds": 2.1,
+   "last_ok": "2026-12-22T01:58:45Z",
+   "seconds": 2.3,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-22T01:56:47Z",
+   "last_try": "2026-12-22T01:58:45Z",
    "result": "37 new filings (0 with a red flag)",
    "last_ok": "2026-12-22T01:56:47Z",
-   "seconds": 13.3,
-   "every_minutes": 2
+   "seconds": 58.2,
+   "every_minutes": 2,
+   "error": "TimeoutError: The read operation timed out"
   },
   "options": {
    "last_try": "2026-12-21T21:11:27Z",
@@ -126,9 +128,9 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-22T01:57:50Z",
-   "result": "BTC 44959.8, ETH 1485.74, SOL 57.53 from 3 exchanges",
-   "last_ok": "2026-12-22T01:57:50Z",
+   "last_try": "2026-12-22T01:58:45Z",
+   "result": "BTC 44924.07, ETH 1483.91, SOL 57.49 from 3 exchanges",
+   "last_ok": "2026-12-22T01:58:45Z",
    "seconds": 0.8,
    "every_minutes": 1
   }
