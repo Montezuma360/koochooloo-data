@@ -1,2155 +1,2175 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "days_in_average": 20,
- "market_short_ratio": 0.492,
+ "market_short_ratio": 0.479,
  "note": "Share of each stock's reported volume that was short selling (FINRA consolidated NMS). Above about 0.5 is high, but market makers short routinely, so compare a stock with its own 20-day average.",
  "highest_ratio_liquid": [
   {
-   "symbol": "CCLO",
-   "ratio": 0.997,
-   "avg20": 0.998,
-   "volume": 2100424
+   "symbol": "QSR",
+   "ratio": 0.989,
+   "avg20": 0.78,
+   "volume": 9930317
   },
   {
-   "symbol": "IBTL",
-   "ratio": 0.949,
-   "avg20": 0.789,
-   "volume": 2394590
+   "symbol": "FELC",
+   "ratio": 0.964,
+   "avg20": 0.71,
+   "volume": 6570205
+  },
+  {
+   "symbol": "IBTJ",
+   "ratio": 0.962,
+   "avg20": 0.828,
+   "volume": 2536349
+  },
+  {
+   "symbol": "FTQI",
+   "ratio": 0.957,
+   "avg20": 0.75,
+   "volume": 2139778
+  },
+  {
+   "symbol": "IBTI",
+   "ratio": 0.948,
+   "avg20": 0.814,
+   "volume": 2108461
+  },
+  {
+   "symbol": "IBDW",
+   "ratio": 0.916,
+   "avg20": 0.599,
+   "volume": 6411478
+  },
+  {
+   "symbol": "FLJP",
+   "ratio": 0.899,
+   "avg20": 0.644,
+   "volume": 3914857
+  },
+  {
+   "symbol": "QLD",
+   "ratio": 0.886,
+   "avg20": 0.62,
+   "volume": 8243667
+  },
+  {
+   "symbol": "SPTL",
+   "ratio": 0.882,
+   "avg20": 0.542,
+   "volume": 9919003
+  },
+  {
+   "symbol": "SSO",
+   "ratio": 0.854,
+   "avg20": 0.509,
+   "volume": 4946067
+  },
+  {
+   "symbol": "SPXL",
+   "ratio": 0.843,
+   "avg20": 0.573,
+   "volume": 3410531
+  },
+  {
+   "symbol": "ELDN",
+   "ratio": 0.841,
+   "avg20": 0.625,
+   "volume": 5008831
+  },
+  {
+   "symbol": "IBTH",
+   "ratio": 0.84,
+   "avg20": 0.702,
+   "volume": 2467819
+  },
+  {
+   "symbol": "IAGG",
+   "ratio": 0.839,
+   "avg20": 0.76,
+   "volume": 3507247
+  },
+  {
+   "symbol": "IMTM",
+   "ratio": 0.825,
+   "avg20": 0.505,
+   "volume": 4479632
+  },
+  {
+   "symbol": "BNDX",
+   "ratio": 0.817,
+   "avg20": 0.382,
+   "volume": 16211605
+  },
+  {
+   "symbol": "MDLN",
+   "ratio": 0.801,
+   "avg20": 0.568,
+   "volume": 2855810
+  },
+  {
+   "symbol": "JNK",
+   "ratio": 0.798,
+   "avg20": 0.67,
+   "volume": 2260542
+  },
+  {
+   "symbol": "UPRO",
+   "ratio": 0.791,
+   "avg20": 0.621,
+   "volume": 2162407
   },
   {
    "symbol": "XLRE",
-   "ratio": 0.892,
-   "avg20": 0.717,
-   "volume": 5411735
+   "ratio": 0.79,
+   "avg20": 0.726,
+   "volume": 2554184
   },
   {
-   "symbol": "FTMU",
-   "ratio": 0.861,
-   "avg20": 0.586,
-   "volume": 2116577
+   "symbol": "FTGC",
+   "ratio": 0.787,
+   "avg20": 0.283,
+   "volume": 2584752
   },
   {
-   "symbol": "ERAS",
-   "ratio": 0.858,
-   "avg20": 0.542,
-   "volume": 2612861
+   "symbol": "CGBL",
+   "ratio": 0.775,
+   "avg20": 0.738,
+   "volume": 2262630
   },
   {
-   "symbol": "SVM",
-   "ratio": 0.856,
-   "avg20": 0.51,
-   "volume": 4890666
+   "symbol": "ASAN",
+   "ratio": 0.762,
+   "avg20": 0.67,
+   "volume": 2218269
   },
   {
-   "symbol": "IQQ",
-   "ratio": 0.855,
-   "avg20": 0.628,
-   "volume": 2457467
-  },
-  {
-   "symbol": "ITM",
-   "ratio": 0.851,
-   "avg20": 0.539,
-   "volume": 2188050
-  },
-  {
-   "symbol": "XLB",
-   "ratio": 0.834,
-   "avg20": 0.597,
-   "volume": 5038829
-  },
-  {
-   "symbol": "DBMF",
-   "ratio": 0.814,
-   "avg20": 0.739,
-   "volume": 2771089
-  },
-  {
-   "symbol": "AOR",
-   "ratio": 0.803,
-   "avg20": 0.766,
-   "volume": 2172553
-  },
-  {
-   "symbol": "AUR",
-   "ratio": 0.795,
-   "avg20": 0.621,
-   "volume": 10975957
-  },
-  {
-   "symbol": "BKLN",
-   "ratio": 0.789,
-   "avg20": 0.598,
-   "volume": 6844934
-  },
-  {
-   "symbol": "SCHV",
-   "ratio": 0.785,
-   "avg20": 0.591,
-   "volume": 3374495
-  },
-  {
-   "symbol": "SPYM",
-   "ratio": 0.783,
-   "avg20": 0.659,
-   "volume": 11144909
-  },
-  {
-   "symbol": "DFAI",
-   "ratio": 0.78,
-   "avg20": 0.66,
-   "volume": 4707350
-  },
-  {
-   "symbol": "JHX",
-   "ratio": 0.777,
-   "avg20": 0.593,
-   "volume": 2410085
-  },
-  {
-   "symbol": "USHY",
-   "ratio": 0.774,
-   "avg20": 0.517,
-   "volume": 15614616
-  },
-  {
-   "symbol": "JMST",
-   "ratio": 0.768,
-   "avg20": 0.426,
-   "volume": 2643886
-  },
-  {
-   "symbol": "VBIL",
-   "ratio": 0.766,
-   "avg20": 0.657,
-   "volume": 4139516
-  },
-  {
-   "symbol": "DFAE",
-   "ratio": 0.761,
-   "avg20": 0.665,
-   "volume": 2843411
-  },
-  {
-   "symbol": "XLF",
-   "ratio": 0.758,
-   "avg20": 0.623,
-   "volume": 21309273
-  },
-  {
-   "symbol": "JBS",
+   "symbol": "IXUS",
    "ratio": 0.757,
-   "avg20": 0.64,
-   "volume": 2612396
+   "avg20": 0.678,
+   "volume": 3366175
   },
   {
-   "symbol": "IBKR",
+   "symbol": "SMH",
    "ratio": 0.756,
-   "avg20": 0.526,
-   "volume": 2018513
-  },
-  {
-   "symbol": "ALLO",
-   "ratio": 0.755,
-   "avg20": 0.581,
-   "volume": 7381794
+   "avg20": 0.582,
+   "volume": 3805872
   }
  ],
  "watch": {
   "AAPL": {
-   "ratio": 0.584,
-   "avg20": 0.515,
-   "volume": 27694270
+   "ratio": 0.443,
+   "avg20": 0.513,
+   "volume": 11666653
   },
   "ABBV": {
-   "ratio": 0.456,
-   "avg20": 0.399,
-   "volume": 1393485
+   "ratio": 0.422,
+   "avg20": 0.403,
+   "volume": 1544746
   },
   "ABSI": {
-   "ratio": 0.573,
-   "avg20": 0.569,
-   "volume": 3710094
+   "ratio": 0.52,
+   "avg20": 0.568,
+   "volume": 1944955
   },
   "ABT": {
-   "ratio": 0.538,
-   "avg20": 0.376,
-   "volume": 2696963
+   "ratio": 0.386,
+   "avg20": 0.382,
+   "volume": 2124120
   },
   "ABTC": {
-   "ratio": 0.39,
+   "ratio": 0.513,
    "avg20": 0.585,
-   "volume": 382053
+   "volume": 321417
   },
   "ACN": {
-   "ratio": 0.682,
-   "avg20": 0.64,
-   "volume": 2731176
+   "ratio": 0.477,
+   "avg20": 0.642,
+   "volume": 1648996
   },
   "ADBE": {
-   "ratio": 0.397,
+   "ratio": 0.359,
    "avg20": 0.451,
-   "volume": 1922429
+   "volume": 1521345
   },
   "ADIG": {
-   "ratio": 0.469,
-   "avg20": 0.586,
-   "volume": 297568
-  },
-  "ADPT": {
-   "ratio": 0.527,
-   "avg20": 0.436,
-   "volume": 456274
+   "ratio": 0.505,
+   "avg20": 0.587,
+   "volume": 308668
   },
   "ADTN": {
-   "ratio": 0.483,
-   "avg20": 0.481,
-   "volume": 1793325
+   "ratio": 0.403,
+   "avg20": 0.479,
+   "volume": 1971422
   },
-  "AGL": {
-   "ratio": 0.721,
-   "avg20": 0.568,
-   "volume": 83443
+  "AEVA": {
+   "ratio": 0.407,
+   "avg20": 0.498,
+   "volume": 558047
   },
-  "AHRT": {
-   "ratio": 0.544,
-   "avg20": 0.63,
-   "volume": 321954
+  "AGCO": {
+   "ratio": 0.715,
+   "avg20": 0.717,
+   "volume": 147815
+  },
+  "AGIG": {
+   "ratio": 0.418,
+   "avg20": 0.51,
+   "volume": 218672
   },
   "AKAM": {
-   "ratio": 0.614,
-   "avg20": 0.579,
-   "volume": 3377162
+   "ratio": 0.558,
+   "avg20": 0.582,
+   "volume": 2053238
   },
-  "ALH": {
-   "ratio": 0.383,
-   "avg20": 0.579,
-   "volume": 714807
-  },
-  "ALMR": {
-   "ratio": 0.623,
-   "avg20": 0.703,
-   "volume": 194553
+  "ALLT": {
+   "ratio": 0.287,
+   "avg20": 0.373,
+   "volume": 155831
   },
   "ALNY": {
-   "ratio": 0.365,
-   "avg20": 0.459,
-   "volume": 1017212
+   "ratio": 0.231,
+   "avg20": 0.453,
+   "volume": 848927
   },
   "ALT": {
-   "ratio": 0.62,
-   "avg20": 0.579,
-   "volume": 2485048
+   "ratio": 0.632,
+   "avg20": 0.59,
+   "volume": 9336413
   },
-  "AMBA": {
-   "ratio": 0.236,
-   "avg20": 0.435,
-   "volume": 564313
+  "AMBQ": {
+   "ratio": 0.708,
+   "avg20": 0.563,
+   "volume": 110635
   },
   "AMD": {
-   "ratio": 0.545,
-   "avg20": 0.484,
-   "volume": 12113890
-  },
-  "AMS": {
-   "ratio": 0.293,
-   "avg20": 0.469,
-   "volume": 26415
+   "ratio": 0.539,
+   "avg20": 0.482,
+   "volume": 8923397
   },
   "AMZN": {
-   "ratio": 0.417,
-   "avg20": 0.362,
-   "volume": 18359617
+   "ratio": 0.312,
+   "avg20": 0.356,
+   "volume": 12908683
   },
   "AN": {
-   "ratio": 0.485,
-   "avg20": 0.687,
-   "volume": 146333
+   "ratio": 0.348,
+   "avg20": 0.67,
+   "volume": 129291
   },
   "ANET": {
-   "ratio": 0.494,
-   "avg20": 0.413,
-   "volume": 3884673
+   "ratio": 0.56,
+   "avg20": 0.426,
+   "volume": 3508426
   },
   "ANGX": {
-   "ratio": 0.538,
-   "avg20": 0.498,
-   "volume": 771544
+   "ratio": 0.343,
+   "avg20": 0.491,
+   "volume": 2076311
   },
-  "APC": {
-   "ratio": 0.74,
-   "avg20": 0.599,
-   "volume": 44099
+  "AOSL": {
+   "ratio": 0.612,
+   "avg20": 0.533,
+   "volume": 147766
+  },
+  "API": {
+   "ratio": 0.753,
+   "avg20": 0.489,
+   "volume": 100148
   },
   "APLD": {
-   "ratio": 0.292,
-   "avg20": 0.406,
-   "volume": 11711540
+   "ratio": 0.479,
+   "avg20": 0.409,
+   "volume": 13283799
   },
   "APP": {
-   "ratio": 0.522,
-   "avg20": 0.523,
-   "volume": 3657168
+   "ratio": 0.537,
+   "avg20": 0.527,
+   "volume": 2203051
   },
   "ARE": {
-   "ratio": 0.647,
-   "avg20": 0.564,
-   "volume": 1434489
+   "ratio": 0.322,
+   "avg20": 0.553,
+   "volume": 1304646
+  },
+  "AROW": {
+   "ratio": 0.496,
+   "avg20": 0.523,
+   "volume": 77271
   },
   "ARR": {
-   "ratio": 0.565,
-   "avg20": 0.584,
-   "volume": 1360722
+   "ratio": 0.499,
+   "avg20": 0.58,
+   "volume": 1338341
   },
-  "ASPI": {
-   "ratio": 0.483,
-   "avg20": 0.585,
-   "volume": 1331563
+  "ARWR": {
+   "ratio": 0.452,
+   "avg20": 0.523,
+   "volume": 1286267
   },
   "ASYS": {
-   "ratio": 0.296,
-   "avg20": 0.46,
-   "volume": 142707
+   "ratio": 0.283,
+   "avg20": 0.447,
+   "volume": 77459
   },
   "ATEC": {
-   "ratio": 0.249,
-   "avg20": 0.449,
-   "volume": 868543
+   "ratio": 0.428,
+   "avg20": 0.446,
+   "volume": 940236
   },
-  "ATHM": {
-   "ratio": 0.468,
-   "avg20": 0.492,
-   "volume": 70438
+  "ATI": {
+   "ratio": 0.731,
+   "avg20": 0.685,
+   "volume": 357739
   },
   "ATLO": {
-   "ratio": 0.684,
-   "avg20": 0.446,
-   "volume": 7288
-  },
-  "AUGO": {
-   "ratio": 0.744,
-   "avg20": 0.608,
-   "volume": 126795
+   "ratio": 0.426,
+   "avg20": 0.43,
+   "volume": 5019
   },
   "AVGO": {
-   "ratio": 0.378,
-   "avg20": 0.27,
-   "volume": 14319803
+   "ratio": 0.497,
+   "avg20": 0.274,
+   "volume": 9891543
   },
   "AVTR": {
-   "ratio": 0.481,
-   "avg20": 0.55,
-   "volume": 1811755
-  },
-  "AWRE": {
-   "ratio": 0.12,
-   "avg20": 0.388,
-   "volume": 31145
+   "ratio": 0.553,
+   "avg20": 0.556,
+   "volume": 2346496
   },
   "AXP": {
-   "ratio": 0.47,
-   "avg20": 0.513,
-   "volume": 932819
+   "ratio": 0.409,
+   "avg20": 0.509,
+   "volume": 1210609
   },
   "BA": {
-   "ratio": 0.416,
-   "avg20": 0.34,
-   "volume": 3776294
-  },
-  "BBCI": {
-   "ratio": 0.415,
-   "avg20": 0.504,
-   "volume": 22167
+   "ratio": 0.458,
+   "avg20": 0.352,
+   "volume": 4321914
   },
   "BBNX": {
-   "ratio": 0.64,
-   "avg20": 0.614,
-   "volume": 441885
+   "ratio": 0.754,
+   "avg20": 0.62,
+   "volume": 243029
+  },
+  "BBT": {
+   "ratio": 0.756,
+   "avg20": 0.739,
+   "volume": 261177
   },
   "BCML": {
-   "ratio": 0.542,
-   "avg20": 0.324,
-   "volume": 24196
+   "ratio": 0.397,
+   "avg20": 0.346,
+   "volume": 58376
   },
-  "BETR": {
-   "ratio": 0.454,
-   "avg20": 0.602,
-   "volume": 159164
+  "BCV": {
+   "ratio": 0.186,
+   "avg20": 0.243,
+   "volume": 6259
   },
   "BG": {
-   "ratio": 0.605,
-   "avg20": 0.557,
-   "volume": 582132
+   "ratio": 0.623,
+   "avg20": 0.565,
+   "volume": 366453
   },
   "BHR": {
-   "ratio": 0.397,
-   "avg20": 0.378,
-   "volume": 119099
+   "ratio": 0.186,
+   "avg20": 0.361,
+   "volume": 464120
   },
   "BHRB": {
-   "ratio": 0.74,
-   "avg20": 0.652,
-   "volume": 34666
+   "ratio": 0.622,
+   "avg20": 0.67,
+   "volume": 35267
+  },
+  "BJRI": {
+   "ratio": 0.769,
+   "avg20": 0.682,
+   "volume": 116270
   },
   "BKD": {
-   "ratio": 0.441,
-   "avg20": 0.493,
-   "volume": 3236125
+   "ratio": 0.359,
+   "avg20": 0.483,
+   "volume": 2141165
+  },
+  "BKE": {
+   "ratio": 0.557,
+   "avg20": 0.561,
+   "volume": 212268
   },
   "BKR": {
-   "ratio": 0.27,
-   "avg20": 0.373,
-   "volume": 2390644
+   "ratio": 0.277,
+   "avg20": 0.377,
+   "volume": 2449327
   },
   "BKV": {
-   "ratio": 0.533,
-   "avg20": 0.512,
-   "volume": 1585850
+   "ratio": 0.588,
+   "avg20": 0.515,
+   "volume": 922014
   },
   "BLBD": {
-   "ratio": 0.31,
-   "avg20": 0.542,
-   "volume": 521007
+   "ratio": 0.596,
+   "avg20": 0.541,
+   "volume": 217876
+  },
+  "BLLN": {
+   "ratio": 0.676,
+   "avg20": 0.6,
+   "volume": 429068
   },
   "BLMN": {
-   "ratio": 0.514,
+   "ratio": 0.588,
    "avg20": 0.611,
-   "volume": 682667
+   "volume": 708437
   },
   "BLX": {
-   "ratio": 0.464,
-   "avg20": 0.402,
-   "volume": 27026
+   "ratio": 0.307,
+   "avg20": 0.403,
+   "volume": 51104
   },
   "BNGO": {
-   "ratio": 0.417,
-   "avg20": 0.474,
-   "volume": 33679
+   "ratio": 0.45,
+   "avg20": 0.486,
+   "volume": 36472
   },
   "BOOT": {
-   "ratio": 0.642,
-   "avg20": 0.733,
-   "volume": 155576
+   "ratio": 0.62,
+   "avg20": 0.725,
+   "volume": 359467
   },
   "BORR": {
-   "ratio": 0.569,
-   "avg20": 0.54,
-   "volume": 3336698
+   "ratio": 0.579,
+   "avg20": 0.557,
+   "volume": 3687579
   },
   "BPRE": {
-   "ratio": 0.1,
-   "avg20": 0.219,
-   "volume": 874611
+   "ratio": 0.146,
+   "avg20": 0.216,
+   "volume": 700615
+  },
+  "BRNX": {
+   "ratio": 0.237,
+   "avg20": 0.521,
+   "volume": 28145
   },
   "BSM": {
-   "ratio": 0.335,
-   "avg20": 0.442,
-   "volume": 286808
+   "ratio": 0.345,
+   "avg20": 0.436,
+   "volume": 188280
   },
   "BULL": {
-   "ratio": 0.374,
+   "ratio": 0.408,
    "avg20": 0.321,
-   "volume": 6863323
+   "volume": 4245517
   },
   "BW": {
-   "ratio": 0.334,
-   "avg20": 0.476,
-   "volume": 2420115
+   "ratio": 0.459,
+   "avg20": 0.478,
+   "volume": 1363615
+  },
+  "BWAY": {
+   "ratio": 0.358,
+   "avg20": 0.5,
+   "volume": 40955
   },
   "BWFG": {
-   "ratio": 0.619,
-   "avg20": 0.625,
-   "volume": 111387
+   "ratio": 0.67,
+   "avg20": 0.623,
+   "volume": 22426
   },
   "BXMT": {
-   "ratio": 0.572,
-   "avg20": 0.583,
-   "volume": 1421382
+   "ratio": 0.532,
+   "avg20": 0.579,
+   "volume": 1082135
   },
   "C": {
-   "ratio": 0.279,
-   "avg20": 0.311,
-   "volume": 3569059
+   "ratio": 0.178,
+   "avg20": 0.309,
+   "volume": 3177149
   },
   "CACC": {
-   "ratio": 0.633,
-   "avg20": 0.609,
-   "volume": 20980
+   "ratio": 0.649,
+   "avg20": 0.616,
+   "volume": 32029
   },
   "CAPL": {
-   "ratio": 0.3,
-   "avg20": 0.436,
-   "volume": 39158
+   "ratio": 0.338,
+   "avg20": 0.437,
+   "volume": 20118
+  },
+  "CASY": {
+   "ratio": 0.588,
+   "avg20": 0.665,
+   "volume": 117478
   },
   "CAT": {
-   "ratio": 0.627,
-   "avg20": 0.499,
-   "volume": 1085078
+   "ratio": 0.544,
+   "avg20": 0.507,
+   "volume": 1070527
   },
   "CBAN": {
-   "ratio": 0.535,
+   "ratio": 0.66,
    "avg20": 0.523,
-   "volume": 117896
+   "volume": 93660
   },
-  "CBIO": {
-   "ratio": 0.408,
-   "avg20": 0.411,
-   "volume": 308132
+  "CBK": {
+   "ratio": 0.576,
+   "avg20": 0.444,
+   "volume": 11782
   },
   "CCI": {
-   "ratio": 0.502,
-   "avg20": 0.568,
-   "volume": 1178258
+   "ratio": 0.496,
+   "avg20": 0.561,
+   "volume": 1112585
   },
-  "CDNA": {
-   "ratio": 0.677,
-   "avg20": 0.504,
-   "volume": 804652
+  "CHWY": {
+   "ratio": 0.444,
+   "avg20": 0.48,
+   "volume": 4141719
+  },
+  "CIVB": {
+   "ratio": 0.45,
+   "avg20": 0.46,
+   "volume": 42901
   },
   "CLF": {
-   "ratio": 0.426,
-   "avg20": 0.468,
-   "volume": 11881670
+   "ratio": 0.3,
+   "avg20": 0.46,
+   "volume": 10500479
   },
   "CLNE": {
-   "ratio": 0.326,
-   "avg20": 0.47,
-   "volume": 2191702
-  },
-  "CLOV": {
-   "ratio": 0.405,
-   "avg20": 0.382,
-   "volume": 2471277
+   "ratio": 0.445,
+   "avg20": 0.466,
+   "volume": 1098188
   },
   "CMCL": {
-   "ratio": 0.494,
+   "ratio": 0.367,
    "avg20": 0.441,
-   "volume": 66351
+   "volume": 29401
   },
   "CMCSA": {
-   "ratio": 0.581,
-   "avg20": 0.476,
-   "volume": 10845988
+   "ratio": 0.394,
+   "avg20": 0.471,
+   "volume": 9449980
   },
   "CMCT": {
-   "ratio": 0.289,
-   "avg20": 0.286,
-   "volume": 6594
+   "ratio": 0.719,
+   "avg20": 0.346,
+   "volume": 23637
   },
   "CME": {
-   "ratio": 0.336,
-   "avg20": 0.4,
-   "volume": 481206
+   "ratio": 0.318,
+   "avg20": 0.386,
+   "volume": 484553
+  },
+  "CMP": {
+   "ratio": 0.431,
+   "avg20": 0.448,
+   "volume": 89219
   },
   "CMS": {
-   "ratio": 0.647,
-   "avg20": 0.705,
-   "volume": 716983
+   "ratio": 0.536,
+   "avg20": 0.693,
+   "volume": 854090
   },
-  "CNS": {
-   "ratio": 0.384,
-   "avg20": 0.525,
-   "volume": 55007
-  },
-  "CNXN": {
-   "ratio": 0.463,
-   "avg20": 0.566,
-   "volume": 24479
+  "COCO": {
+   "ratio": 0.645,
+   "avg20": 0.67,
+   "volume": 940587
   },
   "COFS": {
-   "ratio": 0.654,
-   "avg20": 0.539,
-   "volume": 20653
+   "ratio": 0.608,
+   "avg20": 0.545,
+   "volume": 20711
   },
   "COHR": {
-   "ratio": 0.521,
-   "avg20": 0.47,
-   "volume": 2623755
+   "ratio": 0.505,
+   "avg20": 0.478,
+   "volume": 2028788
   },
   "COIN": {
-   "ratio": 0.398,
-   "avg20": 0.444,
-   "volume": 3128357
+   "ratio": 0.469,
+   "avg20": 0.441,
+   "volume": 3484800
   },
   "CON": {
-   "ratio": 0.284,
-   "avg20": 0.559,
-   "volume": 958105
-  },
-  "COOK": {
-   "ratio": 0.3,
-   "avg20": 0.557,
-   "volume": 18742
+   "ratio": 0.437,
+   "avg20": 0.55,
+   "volume": 299472
   },
   "COPR": {
-   "ratio": 0.043,
-   "avg20": 0.4,
-   "volume": 95777
+   "ratio": 0.53,
+   "avg20": 0.414,
+   "volume": 83202
+  },
+  "CORT": {
+   "ratio": 0.664,
+   "avg20": 0.608,
+   "volume": 502210
   },
   "COST": {
-   "ratio": 0.557,
-   "avg20": 0.559,
-   "volume": 669324
-  },
-  "CRDO": {
-   "ratio": 0.519,
-   "avg20": 0.414,
-   "volume": 2830702
+   "ratio": 0.417,
+   "avg20": 0.55,
+   "volume": 515223
   },
   "CRH": {
-   "ratio": 0.398,
-   "avg20": 0.378,
-   "volume": 1978054
+   "ratio": 0.346,
+   "avg20": 0.376,
+   "volume": 1443920
   },
   "CRM": {
-   "ratio": 0.461,
-   "avg20": 0.475,
-   "volume": 4173220
+   "ratio": 0.38,
+   "avg20": 0.473,
+   "volume": 4064899
   },
   "CRMD": {
-   "ratio": 0.618,
-   "avg20": 0.668,
-   "volume": 328002
+   "ratio": 0.483,
+   "avg20": 0.659,
+   "volume": 689436
   },
   "CRWD": {
-   "ratio": 0.454,
-   "avg20": 0.467,
-   "volume": 5315314
+   "ratio": 0.436,
+   "avg20": 0.468,
+   "volume": 3614127
   },
   "CSCO": {
-   "ratio": 0.566,
-   "avg20": 0.544,
-   "volume": 12898320
+   "ratio": 0.312,
+   "avg20": 0.531,
+   "volume": 10346691
   },
   "CSQR": {
-   "ratio": 0.587,
-   "avg20": 0.56,
-   "volume": 405365
+   "ratio": 0.546,
+   "avg20": 0.543,
+   "volume": 219497
   },
   "CTGO": {
-   "ratio": 0.558,
-   "avg20": 0.476,
-   "volume": 250415
+   "ratio": 0.571,
+   "avg20": 0.482,
+   "volume": 172152
   },
   "CTRN": {
-   "ratio": 0.457,
-   "avg20": 0.54,
-   "volume": 74739
+   "ratio": 0.44,
+   "avg20": 0.542,
+   "volume": 58065
   },
-  "CTSO": {
-   "ratio": 0.543,
-   "avg20": 0.522,
-   "volume": 15727
+  "CULP": {
+   "ratio": 0.438,
+   "avg20": 0.347,
+   "volume": 108173
   },
   "CVGI": {
-   "ratio": 0.318,
-   "avg20": 0.48,
-   "volume": 98210
+   "ratio": 0.242,
+   "avg20": 0.463,
+   "volume": 150677
+  },
+  "CVNA": {
+   "ratio": 0.578,
+   "avg20": 0.54,
+   "volume": 1964695
   },
   "CVS": {
-   "ratio": 0.288,
-   "avg20": 0.239,
-   "volume": 4323944
+   "ratio": 0.336,
+   "avg20": 0.243,
+   "volume": 2817103
   },
   "CVX": {
-   "ratio": 0.504,
-   "avg20": 0.494,
-   "volume": 2359912
+   "ratio": 0.525,
+   "avg20": 0.499,
+   "volume": 2133965
   },
   "CWBC": {
-   "ratio": 0.534,
-   "avg20": 0.365,
-   "volume": 68866
+   "ratio": 0.466,
+   "avg20": 0.368,
+   "volume": 57312
   },
-  "CZR": {
-   "ratio": 0.443,
-   "avg20": 0.52,
-   "volume": 1193047
+  "CWD": {
+   "ratio": 0.342,
+   "avg20": 0.505,
+   "volume": 173682
   },
   "DAL": {
-   "ratio": 0.569,
+   "ratio": 0.504,
    "avg20": 0.576,
-   "volume": 1892406
+   "volume": 1955994
   },
   "DDD": {
-   "ratio": 0.598,
+   "ratio": 0.439,
    "avg20": 0.536,
-   "volume": 1169148
+   "volume": 1529374
   },
   "DEI": {
-   "ratio": 0.335,
-   "avg20": 0.47,
-   "volume": 629990
+   "ratio": 0.27,
+   "avg20": 0.457,
+   "volume": 568815
   },
   "DELL": {
-   "ratio": 0.538,
-   "avg20": 0.47,
-   "volume": 2236593
+   "ratio": 0.516,
+   "avg20": 0.476,
+   "volume": 1640657
   },
   "DIA": {
-   "ratio": 0.627,
-   "avg20": 0.559,
-   "volume": 1636518
+   "ratio": 0.459,
+   "avg20": 0.552,
+   "volume": 596458
   },
   "DINO": {
-   "ratio": 0.535,
-   "avg20": 0.482,
-   "volume": 915625
+   "ratio": 0.512,
+   "avg20": 0.485,
+   "volume": 496122
   },
   "DKNG": {
-   "ratio": 0.449,
-   "avg20": 0.349,
-   "volume": 3425895
+   "ratio": 0.279,
+   "avg20": 0.344,
+   "volume": 2736725
+  },
+  "DLHC": {
+   "ratio": 0.45,
+   "avg20": 0.337,
+   "volume": 26869
+  },
+  "DORM": {
+   "ratio": 0.7,
+   "avg20": 0.595,
+   "volume": 66362
   },
   "DOX": {
-   "ratio": 0.476,
-   "avg20": 0.398,
-   "volume": 922330
-  },
-  "DPZ": {
-   "ratio": 0.626,
-   "avg20": 0.589,
-   "volume": 250068
+   "ratio": 0.487,
+   "avg20": 0.399,
+   "volume": 747806
   },
   "DRIO": {
-   "ratio": 0.347,
-   "avg20": 0.421,
-   "volume": 133013
+   "ratio": 0.275,
+   "avg20": 0.418,
+   "volume": 33664
+  },
+  "DRTS": {
+   "ratio": 0.715,
+   "avg20": 0.61,
+   "volume": 195740
   },
   "DSM": {
-   "ratio": 0.107,
-   "avg20": 0.245,
-   "volume": 450435
+   "ratio": 0.386,
+   "avg20": 0.256,
+   "volume": 208623
   },
-  "DTI": {
-   "ratio": 0.506,
-   "avg20": 0.626,
-   "volume": 95990
+  "DSP": {
+   "ratio": 0.439,
+   "avg20": 0.561,
+   "volume": 127904
   },
   "DXYZ": {
-   "ratio": 0.445,
-   "avg20": 0.326,
-   "volume": 398336
+   "ratio": 0.368,
+   "avg20": 0.32,
+   "volume": 336187
   },
   "ECC": {
-   "ratio": 0.509,
-   "avg20": 0.421,
-   "volume": 835664
+   "ratio": 0.42,
+   "avg20": 0.426,
+   "volume": 705179
   },
   "ECF": {
-   "ratio": 0.227,
-   "avg20": 0.33,
-   "volume": 33094
+   "ratio": 0.344,
+   "avg20": 0.318,
+   "volume": 39990
   },
   "ECVT": {
-   "ratio": 0.722,
-   "avg20": 0.533,
-   "volume": 194625
+   "ratio": 0.548,
+   "avg20": 0.534,
+   "volume": 188628
   },
   "EGBN": {
-   "ratio": 0.835,
-   "avg20": 0.602,
-   "volume": 105696
+   "ratio": 0.758,
+   "avg20": 0.62,
+   "volume": 97838
+  },
+  "ELMT": {
+   "ratio": 0.526,
+   "avg20": 0.568,
+   "volume": 134364
+  },
+  "ELTK": {
+   "ratio": 0.033,
+   "avg20": 0.194,
+   "volume": 3472
   },
   "ELUT": {
-   "ratio": 0.46,
-   "avg20": 0.385,
-   "volume": 40707
+   "ratio": 0.373,
+   "avg20": 0.387,
+   "volume": 388159
   },
   "ELWT": {
-   "ratio": 0.166,
-   "avg20": 0.281,
-   "volume": 13659
+   "ratio": 0.74,
+   "avg20": 0.301,
+   "volume": 411
   },
   "EML": {
-   "ratio": 0.54,
-   "avg20": 0.602,
-   "volume": 6490
+   "ratio": 0.792,
+   "avg20": 0.614,
+   "volume": 9307
   },
   "ENPH": {
-   "ratio": 0.295,
-   "avg20": 0.343,
-   "volume": 2348470
+   "ratio": 0.329,
+   "avg20": 0.344,
+   "volume": 2182165
   },
   "EONR": {
-   "ratio": 0.628,
-   "avg20": 0.522,
-   "volume": 268367
+   "ratio": 0.679,
+   "avg20": 0.528,
+   "volume": 274375
   },
   "EQBK": {
-   "ratio": 0.713,
-   "avg20": 0.667,
-   "volume": 57685
+   "ratio": 0.62,
+   "avg20": 0.671,
+   "volume": 52939
   },
   "EQPT": {
-   "ratio": 0.499,
-   "avg20": 0.49,
-   "volume": 860412
-  },
-  "ESQ": {
-   "ratio": 0.82,
-   "avg20": 0.723,
-   "volume": 27711
+   "ratio": 0.649,
+   "avg20": 0.486,
+   "volume": 465449
   },
   "ETD": {
-   "ratio": 0.79,
-   "avg20": 0.657,
-   "volume": 425764
+   "ratio": 0.694,
+   "avg20": 0.664,
+   "volume": 402819
   },
-  "ETN": {
-   "ratio": 0.352,
-   "avg20": 0.341,
-   "volume": 937438
+  "EXTR": {
+   "ratio": 0.333,
+   "avg20": 0.487,
+   "volume": 591802
   },
-  "EVH": {
-   "ratio": 0.412,
-   "avg20": 0.594,
-   "volume": 390462
+  "FA": {
+   "ratio": 0.672,
+   "avg20": 0.456,
+   "volume": 339320
+  },
+  "FBLG": {
+   "ratio": 0.585,
+   "avg20": 0.546,
+   "volume": 31069884
   },
   "FBRT": {
-   "ratio": 0.543,
-   "avg20": 0.385,
-   "volume": 365009
-  },
-  "FENC": {
-   "ratio": 0.543,
-   "avg20": 0.423,
-   "volume": 636678
+   "ratio": 0.573,
+   "avg20": 0.378,
+   "volume": 454521
   },
   "FF": {
-   "ratio": 0.646,
-   "avg20": 0.447,
-   "volume": 136042
+   "ratio": 0.504,
+   "avg20": 0.449,
+   "volume": 218039
   },
   "FFIN": {
-   "ratio": 0.606,
-   "avg20": 0.436,
-   "volume": 935179
-  },
-  "FINV": {
-   "ratio": 0.583,
-   "avg20": 0.693,
-   "volume": 176607
+   "ratio": 0.485,
+   "avg20": 0.441,
+   "volume": 450651
   },
   "FIS": {
-   "ratio": 0.306,
-   "avg20": 0.316,
-   "volume": 3241221
+   "ratio": 0.249,
+   "avg20": 0.314,
+   "volume": 3271034
   },
   "FISI": {
-   "ratio": 0.48,
-   "avg20": 0.539,
-   "volume": 38855
+   "ratio": 0.655,
+   "avg20": 0.554,
+   "volume": 38794
   },
   "FISN": {
-   "ratio": 0.568,
-   "avg20": 0.565,
-   "volume": 393838
+   "ratio": 0.706,
+   "avg20": 0.583,
+   "volume": 504514
   },
   "FIVN": {
-   "ratio": 0.557,
-   "avg20": 0.489,
-   "volume": 551324
+   "ratio": 0.564,
+   "avg20": 0.495,
+   "volume": 559022
   },
   "FIX": {
-   "ratio": 0.572,
-   "avg20": 0.591,
-   "volume": 103530
+   "ratio": 0.577,
+   "avg20": 0.596,
+   "volume": 129179
   },
   "FLNT": {
-   "ratio": 0.23,
-   "avg20": 0.236,
-   "volume": 152715
+   "ratio": 0.405,
+   "avg20": 0.205,
+   "volume": 53475
   },
   "FLOC": {
-   "ratio": 0.753,
-   "avg20": 0.613,
-   "volume": 139243
+   "ratio": 0.89,
+   "avg20": 0.637,
+   "volume": 236778
   },
-  "FMBM": {
-   "ratio": 0.287,
-   "avg20": 0.346,
-   "volume": 1394
+  "FLYW": {
+   "ratio": 0.264,
+   "avg20": 0.305,
+   "volume": 407403
   },
   "FPS": {
-   "ratio": 0.379,
-   "avg20": 0.321,
-   "volume": 3008203
-  },
-  "FRAF": {
-   "ratio": 0.47,
-   "avg20": 0.669,
-   "volume": 16750
+   "ratio": 0.365,
+   "avg20": 0.338,
+   "volume": 3193918
   },
   "FRPH": {
-   "ratio": 0.576,
-   "avg20": 0.558,
-   "volume": 77973
+   "ratio": 0.408,
+   "avg20": 0.529,
+   "volume": 176925
   },
-  "FSLY": {
-   "ratio": 0.412,
-   "avg20": 0.478,
-   "volume": 1484243
+  "FRST": {
+   "ratio": 0.521,
+   "avg20": 0.395,
+   "volume": 114072
+  },
+  "FSSL": {
+   "ratio": 0.352,
+   "avg20": 0.309,
+   "volume": 209522
   },
   "FUN": {
-   "ratio": 0.54,
-   "avg20": 0.464,
-   "volume": 1092625
+   "ratio": 0.586,
+   "avg20": 0.467,
+   "volume": 922738
   },
   "FUNC": {
-   "ratio": 0.38,
-   "avg20": 0.547,
-   "volume": 4969
+   "ratio": 0.346,
+   "avg20": 0.526,
+   "volume": 3646
   },
   "GAM": {
-   "ratio": 0.418,
-   "avg20": 0.299,
-   "volume": 55412
+   "ratio": 0.198,
+   "avg20": 0.286,
+   "volume": 31648
   },
   "GEHC": {
-   "ratio": 0.658,
-   "avg20": 0.621,
-   "volume": 941950
+   "ratio": 0.48,
+   "avg20": 0.615,
+   "volume": 920082
+  },
+  "GF": {
+   "ratio": 0.607,
+   "avg20": 0.341,
+   "volume": 21764
   },
   "GFS": {
-   "ratio": 0.344,
-   "avg20": 0.288,
-   "volume": 858374
+   "ratio": 0.395,
+   "avg20": 0.284,
+   "volume": 836025
   },
   "GIS": {
-   "ratio": 0.618,
-   "avg20": 0.596,
-   "volume": 7410428
+   "ratio": 0.578,
+   "avg20": 0.602,
+   "volume": 7370288
   },
   "GLD": {
-   "ratio": 0.396,
-   "avg20": 0.546,
-   "volume": 3205945
+   "ratio": 0.399,
+   "avg20": 0.543,
+   "volume": 2167300
+  },
+  "GLP": {
+   "ratio": 0.585,
+   "avg20": 0.333,
+   "volume": 12329
   },
   "GLRE": {
-   "ratio": 0.372,
-   "avg20": 0.437,
-   "volume": 64684
+   "ratio": 0.613,
+   "avg20": 0.453,
+   "volume": 51745
   },
   "GLW": {
-   "ratio": 0.314,
-   "avg20": 0.374,
-   "volume": 1974678
+   "ratio": 0.275,
+   "avg20": 0.38,
+   "volume": 2033211
   },
   "GLXY": {
-   "ratio": 0.4,
-   "avg20": 0.373,
-   "volume": 2929483
-  },
-  "GNL": {
-   "ratio": 0.62,
-   "avg20": 0.638,
-   "volume": 1407270
+   "ratio": 0.378,
+   "avg20": 0.37,
+   "volume": 2755729
   },
   "GOOD": {
-   "ratio": 0.52,
-   "avg20": 0.606,
-   "volume": 323434
+   "ratio": 0.528,
+   "avg20": 0.603,
+   "volume": 218269
   },
   "GOOGL": {
-   "ratio": 0.381,
-   "avg20": 0.347,
-   "volume": 12543469
+   "ratio": 0.316,
+   "avg20": 0.351,
+   "volume": 14109486
   },
   "GPRE": {
-   "ratio": 0.601,
-   "avg20": 0.499,
-   "volume": 684043
-  },
-  "GRND": {
-   "ratio": 0.305,
-   "avg20": 0.459,
-   "volume": 1048165
+   "ratio": 0.416,
+   "avg20": 0.498,
+   "volume": 301934
   },
   "GRNT": {
-   "ratio": 0.45,
-   "avg20": 0.447,
-   "volume": 343378
+   "ratio": 0.513,
+   "avg20": 0.451,
+   "volume": 519085
   },
-  "GTLB": {
-   "ratio": 0.44,
-   "avg20": 0.482,
-   "volume": 1184699
-  },
-  "GTN": {
-   "ratio": 0.349,
-   "avg20": 0.397,
-   "volume": 360242
-  },
-  "GWRE": {
-   "ratio": 0.588,
-   "avg20": 0.648,
-   "volume": 584631
+  "GSAT": {
+   "ratio": 0.363,
+   "avg20": 0.572,
+   "volume": 440284
   },
   "HAWK": {
-   "ratio": 0.339,
-   "avg20": 0.4,
-   "volume": 419433
+   "ratio": 0.383,
+   "avg20": 0.401,
+   "volume": 1301253
   },
   "HBCP": {
-   "ratio": 0.491,
-   "avg20": 0.62,
-   "volume": 21942
+   "ratio": 0.589,
+   "avg20": 0.616,
+   "volume": 18995
   },
   "HD": {
-   "ratio": 0.543,
-   "avg20": 0.542,
-   "volume": 1434530
+   "ratio": 0.293,
+   "avg20": 0.531,
+   "volume": 1255279
   },
   "HFFG": {
-   "ratio": 0.385,
+   "ratio": 0.334,
    "avg20": 0.485,
-   "volume": 62530
+   "volume": 10694
   },
   "HMH": {
-   "ratio": 0.339,
-   "avg20": 0.512,
-   "volume": 100077
+   "ratio": 0.198,
+   "avg20": 0.489,
+   "volume": 169021
   },
-  "HPE": {
-   "ratio": 0.433,
-   "avg20": 0.391,
-   "volume": 4273627
+  "HOOD": {
+   "ratio": 0.561,
+   "avg20": 0.425,
+   "volume": 6743122
   },
   "HPP": {
-   "ratio": 0.489,
-   "avg20": 0.527,
-   "volume": 212596
-  },
-  "HRL": {
-   "ratio": 0.504,
-   "avg20": 0.528,
-   "volume": 2265559
-  },
-  "HTFL": {
-   "ratio": 0.707,
-   "avg20": 0.485,
-   "volume": 267249
-  },
-  "HTLM": {
-   "ratio": 0.076,
-   "avg20": 0.505,
-   "volume": 145
+   "ratio": 0.349,
+   "avg20": 0.522,
+   "volume": 223313
   },
   "HYG": {
-   "ratio": 0.642,
-   "avg20": 0.475,
-   "volume": 22788990
+   "ratio": 0.41,
+   "avg20": 0.462,
+   "volume": 10698114
   },
-  "ICLR": {
-   "ratio": 0.269,
-   "avg20": 0.387,
-   "volume": 314515
+  "IBTA": {
+   "ratio": 0.56,
+   "avg20": 0.419,
+   "volume": 91978
   },
   "IESC": {
-   "ratio": 0.314,
-   "avg20": 0.377,
-   "volume": 179657
-  },
-  "IMXI": {
-   "ratio": 0.282,
-   "avg20": 0.358,
-   "volume": 248465
+   "ratio": 0.528,
+   "avg20": 0.401,
+   "volume": 120549
   },
   "INR": {
-   "ratio": 0.702,
-   "avg20": 0.646,
-   "volume": 82281
-  },
-  "INSM": {
-   "ratio": 0.221,
-   "avg20": 0.196,
-   "volume": 946226
+   "ratio": 0.772,
+   "avg20": 0.653,
+   "volume": 156880
   },
   "INTC": {
-   "ratio": 0.36,
-   "avg20": 0.343,
-   "volume": 32511983
+   "ratio": 0.39,
+   "avg20": 0.341,
+   "volume": 28294110
   },
   "ISRG": {
-   "ratio": 0.652,
-   "avg20": 0.501,
-   "volume": 985598
+   "ratio": 0.41,
+   "avg20": 0.502,
+   "volume": 740232
   },
   "ITG": {
-   "ratio": 0.422,
-   "avg20": 0.732,
-   "volume": 201439
+   "ratio": 0.45,
+   "avg20": 0.708,
+   "volume": 218635
+  },
+  "ITOC": {
+   "ratio": 0.428,
+   "avg20": 0.236,
+   "volume": 2821
   },
   "IWM": {
-   "ratio": 0.641,
-   "avg20": 0.604,
-   "volume": 16852180
+   "ratio": 0.454,
+   "avg20": 0.599,
+   "volume": 5128985
+  },
+  "JBL": {
+   "ratio": 0.498,
+   "avg20": 0.386,
+   "volume": 417034
   },
   "JBLU": {
-   "ratio": 0.474,
-   "avg20": 0.547,
-   "volume": 6630037
+   "ratio": 0.558,
+   "avg20": 0.548,
+   "volume": 6745752
   },
   "JBS": {
-   "ratio": 0.757,
-   "avg20": 0.64,
-   "volume": 2612396
+   "ratio": 0.671,
+   "avg20": 0.636,
+   "volume": 2296338
   },
-  "JMIA": {
-   "ratio": 0.458,
+  "JCTC": {
+   "ratio": 0.951,
    "avg20": 0.489,
-   "volume": 774934
+   "volume": 5200
   },
   "JNJ": {
-   "ratio": 0.289,
-   "avg20": 0.362,
-   "volume": 2679822
+   "ratio": 0.33,
+   "avg20": 0.366,
+   "volume": 1896009
   },
   "JPM": {
-   "ratio": 0.284,
-   "avg20": 0.349,
-   "volume": 2728737
+   "ratio": 0.39,
+   "avg20": 0.359,
+   "volume": 2450618
   },
   "KEEL": {
-   "ratio": 0.482,
-   "avg20": 0.441,
-   "volume": 10987928
+   "ratio": 0.546,
+   "avg20": 0.448,
+   "volume": 8423676
   },
-  "KEQU": {
-   "ratio": 0.741,
-   "avg20": 0.471,
-   "volume": 421
+  "KEYS": {
+   "ratio": 0.319,
+   "avg20": 0.467,
+   "volume": 413251
   },
   "KGS": {
-   "ratio": 0.647,
-   "avg20": 0.627,
-   "volume": 314691
+   "ratio": 0.677,
+   "avg20": 0.647,
+   "volume": 346337
   },
   "KLAC": {
-   "ratio": 0.538,
-   "avg20": 0.352,
-   "volume": 3033823
-  },
-  "KLIC": {
-   "ratio": 0.404,
-   "avg20": 0.355,
-   "volume": 133066
+   "ratio": 0.339,
+   "avg20": 0.351,
+   "volume": 2899292
   },
   "KMI": {
-   "ratio": 0.62,
-   "avg20": 0.627,
-   "volume": 3742466
+   "ratio": 0.544,
+   "avg20": 0.62,
+   "volume": 2746383
   },
   "KO": {
-   "ratio": 0.492,
-   "avg20": 0.417,
-   "volume": 5217899
+   "ratio": 0.395,
+   "avg20": 0.412,
+   "volume": 4889900
   },
   "KRT": {
-   "ratio": 0.501,
-   "avg20": 0.525,
-   "volume": 59577
+   "ratio": 0.473,
+   "avg20": 0.528,
+   "volume": 33583
   },
   "KYN": {
-   "ratio": 0.305,
-   "avg20": 0.348,
-   "volume": 147131
-  },
-  "LARK": {
-   "ratio": 0.186,
-   "avg20": 0.498,
-   "volume": 4740
+   "ratio": 0.272,
+   "avg20": 0.343,
+   "volume": 276149
   },
   "LBRT": {
-   "ratio": 0.203,
-   "avg20": 0.37,
-   "volume": 1288586
+   "ratio": 0.358,
+   "avg20": 0.358,
+   "volume": 785774
   },
   "LEO": {
-   "ratio": 0.166,
-   "avg20": 0.332,
-   "volume": 283464
+   "ratio": 0.271,
+   "avg20": 0.321,
+   "volume": 540273
   },
   "LFMD": {
-   "ratio": 0.527,
-   "avg20": 0.602,
-   "volume": 693898
-  },
-  "LFT": {
-   "ratio": 0.177,
-   "avg20": 0.528,
-   "volume": 18590
+   "ratio": 0.507,
+   "avg20": 0.583,
+   "volume": 702027
   },
   "LFTO": {
-   "ratio": 0.193,
-   "avg20": 0.461,
-   "volume": 1445294
-  },
-  "LI": {
-   "ratio": 0.603,
-   "avg20": 0.567,
-   "volume": 1494166
+   "ratio": 0.24,
+   "avg20": 0.453,
+   "volume": 697433
   },
   "LIF": {
-   "ratio": 0.775,
-   "avg20": 0.704,
-   "volume": 342081
-  },
-  "LIFE": {
-   "ratio": 0.511,
-   "avg20": 0.496,
-   "volume": 1200140
+   "ratio": 0.728,
+   "avg20": 0.707,
+   "volume": 221255
   },
   "LILA": {
-   "ratio": 0.372,
-   "avg20": 0.509,
-   "volume": 122495
+   "ratio": 0.451,
+   "avg20": 0.504,
+   "volume": 99192
   },
   "LIS": {
-   "ratio": 0.478,
-   "avg20": 0.444,
-   "volume": 876588
+   "ratio": 0.514,
+   "avg20": 0.461,
+   "volume": 566022
   },
   "LITE": {
-   "ratio": 0.374,
-   "avg20": 0.34,
-   "volume": 1770630
+   "ratio": 0.366,
+   "avg20": 0.342,
+   "volume": 1572538
   },
   "LKQ": {
-   "ratio": 0.389,
-   "avg20": 0.382,
-   "volume": 1283960
+   "ratio": 0.492,
+   "avg20": 0.391,
+   "volume": 1253524
   },
   "LLY": {
-   "ratio": 0.414,
-   "avg20": 0.443,
-   "volume": 1350855
-  },
-  "LND": {
-   "ratio": 0.485,
-   "avg20": 0.428,
-   "volume": 15777
+   "ratio": 0.278,
+   "avg20": 0.438,
+   "volume": 1181733
   },
   "LNT": {
-   "ratio": 0.557,
-   "avg20": 0.493,
-   "volume": 843225
+   "ratio": 0.361,
+   "avg20": 0.488,
+   "volume": 604939
+  },
+  "LOVE": {
+   "ratio": 0.56,
+   "avg20": 0.514,
+   "volume": 456705
   },
   "LOW": {
-   "ratio": 0.452,
-   "avg20": 0.412,
-   "volume": 801549
+   "ratio": 0.507,
+   "avg20": 0.421,
+   "volume": 746495
   },
   "LPTH": {
-   "ratio": 0.377,
-   "avg20": 0.396,
-   "volume": 1101811
+   "ratio": 0.461,
+   "avg20": 0.412,
+   "volume": 1080110
   },
   "LRMR": {
-   "ratio": 0.716,
-   "avg20": 0.713,
-   "volume": 426350
+   "ratio": 0.537,
+   "avg20": 0.717,
+   "volume": 232566
   },
   "LRN": {
-   "ratio": 0.617,
+   "ratio": 0.612,
    "avg20": 0.519,
-   "volume": 265897
+   "volume": 186196
   },
   "LSCC": {
-   "ratio": 0.427,
-   "avg20": 0.499,
-   "volume": 2527312
+   "ratio": 0.471,
+   "avg20": 0.502,
+   "volume": 1668721
   },
   "LSTR": {
-   "ratio": 0.393,
-   "avg20": 0.472,
-   "volume": 94703
+   "ratio": 0.512,
+   "avg20": 0.476,
+   "volume": 137940
   },
   "LUMN": {
-   "ratio": 0.423,
-   "avg20": 0.486,
-   "volume": 7243497
+   "ratio": 0.532,
+   "avg20": 0.488,
+   "volume": 6504176
   },
-  "LX": {
-   "ratio": 0.472,
-   "avg20": 0.463,
-   "volume": 1528191
-  },
-  "LYCA": {
-   "ratio": 0.752,
-   "avg20": 0.632,
-   "volume": 227320
+  "LXU": {
+   "ratio": 0.31,
+   "avg20": 0.476,
+   "volume": 198444
   },
   "MA": {
-   "ratio": 0.352,
-   "avg20": 0.455,
-   "volume": 962949
+   "ratio": 0.336,
+   "avg20": 0.452,
+   "volume": 658900
   },
-  "MAIA": {
-   "ratio": 0.738,
-   "avg20": 0.554,
-   "volume": 192094
+  "MBBC": {
+   "ratio": 0.093,
+   "avg20": 0.509,
+   "volume": 1124
   },
   "MCD": {
-   "ratio": 0.384,
-   "avg20": 0.359,
-   "volume": 1258899
+   "ratio": 0.201,
+   "avg20": 0.355,
+   "volume": 1230256
+  },
+  "MCHP": {
+   "ratio": 0.336,
+   "avg20": 0.445,
+   "volume": 2662312
   },
   "MDGL": {
-   "ratio": 0.59,
-   "avg20": 0.517,
-   "volume": 67310
+   "ratio": 0.598,
+   "avg20": 0.528,
+   "volume": 120412
   },
   "META": {
-   "ratio": 0.552,
-   "avg20": 0.455,
-   "volume": 4865751
+   "ratio": 0.534,
+   "avg20": 0.471,
+   "volume": 5632968
+  },
+  "MFM": {
+   "ratio": 0.301,
+   "avg20": 0.291,
+   "volume": 620582
   },
   "MGM": {
-   "ratio": 0.595,
-   "avg20": 0.532,
-   "volume": 1466874
+   "ratio": 0.666,
+   "avg20": 0.539,
+   "volume": 1289959
   },
-  "MGNI": {
-   "ratio": 0.493,
-   "avg20": 0.427,
-   "volume": 1798081
-  },
-  "MHK": {
-   "ratio": 0.641,
-   "avg20": 0.604,
-   "volume": 224434
-  },
-  "MIRA": {
-   "ratio": 0.525,
-   "avg20": 0.55,
-   "volume": 1891473
+  "MKZR": {
+   "ratio": 0.744,
+   "avg20": 0.276,
+   "volume": 17913
   },
   "MNR": {
-   "ratio": 0.464,
-   "avg20": 0.385,
-   "volume": 322860
+   "ratio": 0.376,
+   "avg20": 0.405,
+   "volume": 327559
   },
   "MOS": {
-   "ratio": 0.461,
-   "avg20": 0.457,
-   "volume": 4161068
+   "ratio": 0.307,
+   "avg20": 0.453,
+   "volume": 3315407
   },
   "MP": {
-   "ratio": 0.427,
-   "avg20": 0.444,
-   "volume": 3282527
+   "ratio": 0.507,
+   "avg20": 0.451,
+   "volume": 3342691
   },
   "MRVL": {
-   "ratio": 0.421,
-   "avg20": 0.345,
-   "volume": 8336007
+   "ratio": 0.414,
+   "avg20": 0.354,
+   "volume": 5489241
+  },
+  "MSC": {
+   "ratio": 0.006,
+   "avg20": 0.385,
+   "volume": 542
   },
   "MSFT": {
-   "ratio": 0.435,
-   "avg20": 0.364,
-   "volume": 11754391
+   "ratio": 0.413,
+   "avg20": 0.367,
+   "volume": 8871084
   },
   "MTDR": {
-   "ratio": 0.563,
-   "avg20": 0.597,
-   "volume": 834402
+   "ratio": 0.558,
+   "avg20": 0.602,
+   "volume": 611661
   },
   "MU": {
-   "ratio": 0.419,
-   "avg20": 0.343,
-   "volume": 28506767
+   "ratio": 0.32,
+   "avg20": 0.346,
+   "volume": 13599142
   },
   "MX": {
-   "ratio": 0.478,
-   "avg20": 0.442,
-   "volume": 503475
+   "ratio": 0.428,
+   "avg20": 0.44,
+   "volume": 343936
   },
   "MXF": {
-   "ratio": 0.28,
-   "avg20": 0.253,
-   "volume": 11022
-  },
-  "NAVN": {
-   "ratio": 0.613,
-   "avg20": 0.472,
-   "volume": 2182116
+   "ratio": 0.206,
+   "avg20": 0.26,
+   "volume": 25814
   },
   "NBBK": {
-   "ratio": 0.56,
+   "ratio": 0.427,
    "avg20": 0.492,
-   "volume": 86920
-  },
-  "NEGG": {
-   "ratio": 0.461,
-   "avg20": 0.412,
-   "volume": 23478
-  },
-  "NEPH": {
-   "ratio": 0.335,
-   "avg20": 0.541,
-   "volume": 12369
+   "volume": 98204
   },
   "NFLX": {
-   "ratio": 0.451,
-   "avg20": 0.314,
-   "volume": 14644809
+   "ratio": 0.368,
+   "avg20": 0.331,
+   "volume": 16525970
   },
   "NGS": {
-   "ratio": 0.458,
-   "avg20": 0.454,
-   "volume": 26048
+   "ratio": 0.413,
+   "avg20": 0.459,
+   "volume": 21977
   },
   "NKE": {
-   "ratio": 0.564,
-   "avg20": 0.466,
-   "volume": 27785318
+   "ratio": 0.364,
+   "avg20": 0.462,
+   "volume": 17044284
   },
   "NKLR": {
-   "ratio": 0.432,
-   "avg20": 0.316,
-   "volume": 212854
+   "ratio": 0.253,
+   "avg20": 0.312,
+   "volume": 324444
   },
   "NLY": {
-   "ratio": 0.35,
-   "avg20": 0.375,
-   "volume": 5765027
+   "ratio": 0.327,
+   "avg20": 0.373,
+   "volume": 4725901
+  },
+  "NNI": {
+   "ratio": 0.429,
+   "avg20": 0.565,
+   "volume": 29484
+  },
+  "NOV": {
+   "ratio": 0.512,
+   "avg20": 0.631,
+   "volume": 1982949
   },
   "NOW": {
-   "ratio": 0.235,
-   "avg20": 0.193,
-   "volume": 8100449
+   "ratio": 0.262,
+   "avg20": 0.197,
+   "volume": 7348247
   },
   "NPCE": {
-   "ratio": 0.233,
-   "avg20": 0.325,
-   "volume": 179008
+   "ratio": 0.292,
+   "avg20": 0.31,
+   "volume": 111785
   },
   "NRG": {
-   "ratio": 0.358,
-   "avg20": 0.419,
-   "volume": 856179
+   "ratio": 0.314,
+   "avg20": 0.426,
+   "volume": 850128
   },
   "NRGV": {
-   "ratio": 0.39,
-   "avg20": 0.446,
-   "volume": 1218992
+   "ratio": 0.484,
+   "avg20": 0.439,
+   "volume": 781397
+  },
+  "NRXS": {
+   "ratio": 0.228,
+   "avg20": 0.492,
+   "volume": 16790
   },
   "NSLR": {
-   "ratio": 0.578,
-   "avg20": 0.412,
-   "volume": 150423
+   "ratio": 0.531,
+   "avg20": 0.418,
+   "volume": 130985
   },
-  "NTSK": {
-   "ratio": 0.601,
-   "avg20": 0.539,
-   "volume": 5933678
+  "NTRA": {
+   "ratio": 0.461,
+   "avg20": 0.487,
+   "volume": 360217
   },
   "NVDA": {
    "ratio": 0.362,
-   "avg20": 0.322,
-   "volume": 111488951
+   "avg20": 0.33,
+   "volume": 103960993
+  },
+  "NWN": {
+   "ratio": 0.232,
+   "avg20": 0.419,
+   "volume": 56166
   },
   "NXG": {
-   "ratio": 0.658,
-   "avg20": 0.536,
-   "volume": 23486
+   "ratio": 0.425,
+   "avg20": 0.538,
+   "volume": 44731
+  },
+  "NYAX": {
+   "ratio": 0.569,
+   "avg20": 0.462,
+   "volume": 4536
   },
   "OBIO": {
-   "ratio": 0.468,
-   "avg20": 0.436,
-   "volume": 198728
+   "ratio": 0.389,
+   "avg20": 0.437,
+   "volume": 178117
   },
   "OBK": {
-   "ratio": 0.767,
-   "avg20": 0.578,
-   "volume": 38172
-  },
-  "OBT": {
-   "ratio": 0.414,
-   "avg20": 0.398,
-   "volume": 15659
+   "ratio": 0.612,
+   "avg20": 0.583,
+   "volume": 36467
   },
   "OCFC": {
-   "ratio": 0.708,
-   "avg20": 0.649,
-   "volume": 383479
+   "ratio": 0.53,
+   "avg20": 0.644,
+   "volume": 232203
   },
   "OFRM": {
-   "ratio": 0.481,
-   "avg20": 0.565,
-   "volume": 222342
+   "ratio": 0.53,
+   "avg20": 0.567,
+   "volume": 101786
   },
   "OIG": {
-   "ratio": 0.315,
-   "avg20": 0.408,
-   "volume": 342041
+   "ratio": 0.639,
+   "avg20": 0.419,
+   "volume": 212188
   },
-  "OKTA": {
-   "ratio": 0.589,
-   "avg20": 0.563,
-   "volume": 1292438
+  "OKLO": {
+   "ratio": 0.607,
+   "avg20": 0.452,
+   "volume": 6227201
   },
-  "ONMD": {
-   "ratio": 0.205,
-   "avg20": 0.47,
-   "volume": 1361
+  "OOMA": {
+   "ratio": 0.564,
+   "avg20": 0.522,
+   "volume": 184802
   },
   "OPAL": {
-   "ratio": 0.151,
-   "avg20": 0.615,
-   "volume": 122059
+   "ratio": 0.228,
+   "avg20": 0.593,
+   "volume": 498514
+  },
+  "OPTU": {
+   "ratio": 0.247,
+   "avg20": 0.477,
+   "volume": 7520808
   },
   "ORCL": {
-   "ratio": 0.326,
-   "avg20": 0.369,
-   "volume": 12692141
+   "ratio": 0.432,
+   "avg20": 0.374,
+   "volume": 12040452
   },
   "ORLY": {
-   "ratio": 0.499,
-   "avg20": 0.416,
-   "volume": 1959164
+   "ratio": 0.262,
+   "avg20": 0.408,
+   "volume": 1318214
   },
   "OSTX": {
-   "ratio": 0.773,
-   "avg20": 0.511,
-   "volume": 369337
+   "ratio": 0.245,
+   "avg20": 0.484,
+   "volume": 218552
   },
   "OTF": {
-   "ratio": 0.163,
-   "avg20": 0.256,
-   "volume": 1911777
+   "ratio": 0.086,
+   "avg20": 0.255,
+   "volume": 2009020
   },
   "PAL": {
-   "ratio": 0.266,
-   "avg20": 0.43,
-   "volume": 151347
-  },
-  "PAM": {
-   "ratio": 0.842,
-   "avg20": 0.671,
-   "volume": 125502
+   "ratio": 0.353,
+   "avg20": 0.409,
+   "volume": 109821
   },
   "PANW": {
-   "ratio": 0.515,
-   "avg20": 0.584,
-   "volume": 4037823
+   "ratio": 0.477,
+   "avg20": 0.582,
+   "volume": 2933365
+  },
+  "PCYO": {
+   "ratio": 0.389,
+   "avg20": 0.458,
+   "volume": 34954
   },
   "PED": {
-   "ratio": 0.595,
-   "avg20": 0.537,
-   "volume": 8824
+   "ratio": 0.336,
+   "avg20": 0.536,
+   "volume": 4385
   },
   "PEP": {
-   "ratio": 0.514,
-   "avg20": 0.474,
-   "volume": 4084621
+   "ratio": 0.402,
+   "avg20": 0.475,
+   "volume": 2814285
+  },
+  "PESI": {
+   "ratio": 0.508,
+   "avg20": 0.596,
+   "volume": 68830
   },
   "PFE": {
-   "ratio": 0.605,
-   "avg20": 0.439,
-   "volume": 22035165
+   "ratio": 0.442,
+   "avg20": 0.444,
+   "volume": 17896941
   },
   "PFLT": {
-   "ratio": 0.347,
-   "avg20": 0.548,
-   "volume": 362043
+   "ratio": 0.46,
+   "avg20": 0.549,
+   "volume": 378651
   },
   "PG": {
-   "ratio": 0.551,
-   "avg20": 0.539,
-   "volume": 2959264
+   "ratio": 0.487,
+   "avg20": 0.543,
+   "volume": 1907774
   },
-  "PGNY": {
-   "ratio": 0.637,
-   "avg20": 0.555,
-   "volume": 421221
+  "PGY": {
+   "ratio": 0.546,
+   "avg20": 0.393,
+   "volume": 640090
+  },
+  "PHVS": {
+   "ratio": 0.54,
+   "avg20": 0.553,
+   "volume": 73148
+  },
+  "PI": {
+   "ratio": 0.425,
+   "avg20": 0.594,
+   "volume": 194931
   },
   "PICS": {
-   "ratio": 0.401,
-   "avg20": 0.399,
-   "volume": 91925
+   "ratio": 0.138,
+   "avg20": 0.356,
+   "volume": 303944
   },
-  "PINS": {
-   "ratio": 0.379,
-   "avg20": 0.508,
-   "volume": 2929723
+  "PL": {
+   "ratio": 0.259,
+   "avg20": 0.499,
+   "volume": 5855036
   },
   "PLD": {
-   "ratio": 0.577,
-   "avg20": 0.491,
-   "volume": 1522293
+   "ratio": 0.576,
+   "avg20": 0.506,
+   "volume": 1400894
+  },
+  "PLMR": {
+   "ratio": 0.598,
+   "avg20": 0.671,
+   "volume": 75535
   },
   "PLTR": {
-   "ratio": 0.564,
-   "avg20": 0.576,
-   "volume": 12109133
+   "ratio": 0.624,
+   "avg20": 0.588,
+   "volume": 9526815
   },
   "PMN": {
-   "ratio": 0.499,
-   "avg20": 0.484,
-   "volume": 27786
+   "ratio": 0.505,
+   "avg20": 0.482,
+   "volume": 65623
   },
   "PNNT": {
-   "ratio": 0.592,
-   "avg20": 0.562,
-   "volume": 630051
+   "ratio": 0.467,
+   "avg20": 0.561,
+   "volume": 590443
   },
   "PRE": {
-   "ratio": 0.395,
-   "avg20": 0.485,
-   "volume": 194049
+   "ratio": 0.462,
+   "avg20": 0.491,
+   "volume": 66929
   },
   "PRFX": {
-   "ratio": 0.085,
-   "avg20": 0.341,
-   "volume": 9874
+   "ratio": 0.621,
+   "avg20": 0.347,
+   "volume": 32117
   },
   "PRLB": {
-   "ratio": 0.738,
-   "avg20": 0.623,
-   "volume": 69938
+   "ratio": 0.694,
+   "avg20": 0.637,
+   "volume": 70144
   },
   "PROK": {
-   "ratio": 0.65,
-   "avg20": 0.635,
-   "volume": 726921
+   "ratio": 0.58,
+   "avg20": 0.627,
+   "volume": 610003
+  },
+  "PRVA": {
+   "ratio": 0.333,
+   "avg20": 0.252,
+   "volume": 504004
   },
   "PSEC": {
-   "ratio": 0.413,
-   "avg20": 0.479,
-   "volume": 5190378
+   "ratio": 0.441,
+   "avg20": 0.469,
+   "volume": 5536962
   },
-  "PSX": {
-   "ratio": 0.259,
-   "avg20": 0.375,
-   "volume": 920727
+  "PTEN": {
+   "ratio": 0.461,
+   "avg20": 0.611,
+   "volume": 2119874
   },
-  "PUBM": {
-   "ratio": 0.545,
-   "avg20": 0.435,
-   "volume": 451857
-  },
-  "PW": {
-   "ratio": 0.385,
-   "avg20": 0.447,
-   "volume": 2540
+  "QBTS": {
+   "ratio": 0.602,
+   "avg20": 0.549,
+   "volume": 9704367
   },
   "QQQ": {
-   "ratio": 0.611,
-   "avg20": 0.542,
-   "volume": 25209233
+   "ratio": 0.49,
+   "avg20": 0.528,
+   "volume": 13702473
   },
   "QTRX": {
-   "ratio": 0.356,
-   "avg20": 0.485,
-   "volume": 139625
+   "ratio": 0.176,
+   "avg20": 0.473,
+   "volume": 184933
   },
   "RAPP": {
-   "ratio": 0.373,
-   "avg20": 0.614,
-   "volume": 152709
+   "ratio": 0.624,
+   "avg20": 0.616,
+   "volume": 126453
   },
-  "RCUS": {
-   "ratio": 0.613,
-   "avg20": 0.585,
-   "volume": 1122280
+  "RARE": {
+   "ratio": 0.523,
+   "avg20": 0.499,
+   "volume": 683426
   },
   "RDDT": {
-   "ratio": 0.669,
-   "avg20": 0.585,
-   "volume": 2871173
+   "ratio": 0.635,
+   "avg20": 0.591,
+   "volume": 1983110
+  },
+  "RDW": {
+   "ratio": 0.385,
+   "avg20": 0.404,
+   "volume": 8234516
+  },
+  "REF": {
+   "ratio": 0.436,
+   "avg20": 0.478,
+   "volume": 486355
   },
   "REI": {
-   "ratio": 0.393,
-   "avg20": 0.586,
-   "volume": 2036731
+   "ratio": 0.633,
+   "avg20": 0.593,
+   "volume": 1596257
+  },
+  "RENT": {
+   "ratio": 0.366,
+   "avg20": 0.551,
+   "volume": 137062
   },
   "RMIX": {
-   "ratio": 0.41,
-   "avg20": 0.49,
-   "volume": 268883
+   "ratio": 0.682,
+   "avg20": 0.492,
+   "volume": 116126
   },
   "RMNI": {
-   "ratio": 0.285,
-   "avg20": 0.319,
-   "volume": 151199
+   "ratio": 0.795,
+   "avg20": 0.358,
+   "volume": 279484
   },
   "ROK": {
-   "ratio": 0.68,
-   "avg20": 0.532,
-   "volume": 305001
+   "ratio": 0.529,
+   "avg20": 0.524,
+   "volume": 240305
   },
   "ROL": {
-   "ratio": 0.28,
-   "avg20": 0.475,
-   "volume": 1873589
+   "ratio": 0.165,
+   "avg20": 0.452,
+   "volume": 1738052
   },
-  "RPRX": {
-   "ratio": 0.498,
-   "avg20": 0.428,
-   "volume": 1014627
-  },
-  "RSKD": {
-   "ratio": 0.332,
-   "avg20": 0.344,
-   "volume": 512509
-  },
-  "RUN": {
-   "ratio": 0.467,
-   "avg20": 0.488,
-   "volume": 4787700
-  },
-  "SAIL": {
-   "ratio": 0.598,
-   "avg20": 0.465,
-   "volume": 2438592
-  },
-  "SBET": {
-   "ratio": 0.366,
-   "avg20": 0.398,
-   "volume": 2774582
+  "SATL": {
+   "ratio": 0.587,
+   "avg20": 0.58,
+   "volume": 3121379
   },
   "SBUX": {
-   "ratio": 0.691,
-   "avg20": 0.477,
-   "volume": 2259558
+   "ratio": 0.518,
+   "avg20": 0.486,
+   "volume": 2194515
   },
   "SCHW": {
-   "ratio": 0.47,
-   "avg20": 0.489,
-   "volume": 2681810
+   "ratio": 0.55,
+   "avg20": 0.495,
+   "volume": 2120696
   },
   "SCM": {
-   "ratio": 0.359,
-   "avg20": 0.329,
-   "volume": 144497
+   "ratio": 0.209,
+   "avg20": 0.314,
+   "volume": 126997
+  },
+  "SE": {
+   "ratio": 0.29,
+   "avg20": 0.312,
+   "volume": 1387200
   },
   "SEI": {
-   "ratio": 0.435,
-   "avg20": 0.563,
-   "volume": 733960
+   "ratio": 0.507,
+   "avg20": 0.569,
+   "volume": 727175
   },
   "SEVN": {
    "ratio": 0.434,
-   "avg20": 0.477,
-   "volume": 38059
+   "avg20": 0.474,
+   "volume": 90475
   },
   "SHEN": {
-   "ratio": 0.349,
-   "avg20": 0.456,
-   "volume": 202935
+   "ratio": 0.22,
+   "avg20": 0.445,
+   "volume": 271792
+  },
+  "SHMD": {
+   "ratio": 0.416,
+   "avg20": 0.461,
+   "volume": 866588
   },
   "SIF": {
-   "ratio": 0.321,
-   "avg20": 0.275,
-   "volume": 51959
+   "ratio": 0.21,
+   "avg20": 0.281,
+   "volume": 38848
   },
   "SKYD": {
-   "ratio": 0.635,
-   "avg20": 0.637,
-   "volume": 11700930
+   "ratio": 0.517,
+   "avg20": 0.631,
+   "volume": 8348467
+  },
+  "SLGL": {
+   "ratio": 0.43,
+   "avg20": 0.627,
+   "volume": 28730
   },
   "SLV": {
-   "ratio": 0.537,
-   "avg20": 0.49,
-   "volume": 5319800
+   "ratio": 0.588,
+   "avg20": 0.499,
+   "volume": 6764919
   },
-  "SMTC": {
-   "ratio": 0.456,
-   "avg20": 0.436,
-   "volume": 708815
+  "SMWB": {
+   "ratio": 0.429,
+   "avg20": 0.352,
+   "volume": 345554
   },
   "SNOW": {
-   "ratio": 0.4,
-   "avg20": 0.528,
-   "volume": 1792207
+   "ratio": 0.51,
+   "avg20": 0.53,
+   "volume": 1613227
   },
   "SO": {
-   "ratio": 0.432,
-   "avg20": 0.563,
-   "volume": 1959215
+   "ratio": 0.483,
+   "avg20": 0.556,
+   "volume": 1231162
+  },
+  "SONO": {
+   "ratio": 0.365,
+   "avg20": 0.532,
+   "volume": 886379
   },
   "SOPH": {
-   "ratio": 0.23,
-   "avg20": 0.533,
-   "volume": 117387
+   "ratio": 0.299,
+   "avg20": 0.538,
+   "volume": 87441
   },
   "SPGI": {
-   "ratio": 0.741,
-   "avg20": 0.623,
-   "volume": 548823
+   "ratio": 0.655,
+   "avg20": 0.631,
+   "volume": 349227
   },
   "SPXC": {
-   "ratio": 0.685,
-   "avg20": 0.483,
-   "volume": 223486
+   "ratio": 0.663,
+   "avg20": 0.5,
+   "volume": 395564
   },
   "SPY": {
-   "ratio": 0.624,
-   "avg20": 0.508,
-   "volume": 43705176
-  },
-  "SRE": {
-   "ratio": 0.381,
-   "avg20": 0.506,
-   "volume": 1804920
+   "ratio": 0.387,
+   "avg20": 0.485,
+   "volume": 13614974
   },
   "SRTA": {
-   "ratio": 0.428,
-   "avg20": 0.355,
-   "volume": 165341
+   "ratio": 0.451,
+   "avg20": 0.346,
+   "volume": 180744
   },
   "SRTS": {
-   "ratio": 0.317,
-   "avg20": 0.306,
-   "volume": 15909
+   "ratio": 0.252,
+   "avg20": 0.313,
+   "volume": 49393
+  },
+  "STRR": {
+   "ratio": 0.14,
+   "avg20": 0.129,
+   "volume": 6406
   },
   "STRZ": {
-   "ratio": 0.642,
-   "avg20": 0.557,
-   "volume": 45901
+   "ratio": 0.613,
+   "avg20": 0.567,
+   "volume": 86248
   },
   "STVN": {
-   "ratio": 0.436,
-   "avg20": 0.323,
-   "volume": 128499
+   "ratio": 0.446,
+   "avg20": 0.304,
+   "volume": 119668
   },
   "STWD": {
-   "ratio": 0.508,
-   "avg20": 0.513,
-   "volume": 2729802
+   "ratio": 0.56,
+   "avg20": 0.528,
+   "volume": 4446381
+  },
+  "SWBI": {
+   "ratio": 0.498,
+   "avg20": 0.57,
+   "volume": 344172
   },
   "T": {
-   "ratio": 0.562,
-   "avg20": 0.502,
-   "volume": 19214709
+   "ratio": 0.485,
+   "avg20": 0.513,
+   "volume": 15675984
+  },
+  "TARS": {
+   "ratio": 0.451,
+   "avg20": 0.592,
+   "volume": 234018
   },
   "TBBK": {
-   "ratio": 0.682,
-   "avg20": 0.551,
-   "volume": 169837
-  },
-  "TCPC": {
-   "ratio": 0.533,
-   "avg20": 0.56,
-   "volume": 637235
+   "ratio": 0.454,
+   "avg20": 0.547,
+   "volume": 164249
   },
   "TEAM": {
-   "ratio": 0.614,
-   "avg20": 0.463,
-   "volume": 1426779
+   "ratio": 0.631,
+   "avg20": 0.471,
+   "volume": 817532
   },
   "TFIN": {
-   "ratio": 0.599,
-   "avg20": 0.381,
-   "volume": 76337
-  },
-  "TGEN": {
-   "ratio": 0.493,
-   "avg20": 0.422,
-   "volume": 206878
+   "ratio": 0.403,
+   "avg20": 0.377,
+   "volume": 128125
   },
   "TH": {
-   "ratio": 0.524,
-   "avg20": 0.519,
-   "volume": 317691
+   "ratio": 0.307,
+   "avg20": 0.504,
+   "volume": 267372
   },
   "TLSI": {
-   "ratio": 0.571,
-   "avg20": 0.563,
-   "volume": 113809
+   "ratio": 0.301,
+   "avg20": 0.542,
+   "volume": 196054
   },
   "TLT": {
-   "ratio": 0.605,
-   "avg20": 0.626,
-   "volume": 10907743
-  },
-  "TLYS": {
-   "ratio": 0.509,
-   "avg20": 0.506,
-   "volume": 55732
+   "ratio": 0.512,
+   "avg20": 0.619,
+   "volume": 11974420
   },
   "TMC": {
-   "ratio": 0.314,
-   "avg20": 0.395,
-   "volume": 8756077
-  },
-  "TMCR": {
-   "ratio": 0.388,
-   "avg20": 0.33,
-   "volume": 315588
+   "ratio": 0.34,
+   "avg20": 0.389,
+   "volume": 5488194
   },
   "TMO": {
-   "ratio": 0.646,
-   "avg20": 0.541,
-   "volume": 1003471
+   "ratio": 0.531,
+   "avg20": 0.543,
+   "volume": 476062
   },
   "TMS": {
-   "ratio": 0.631,
-   "avg20": 0.621,
-   "volume": 154752
+   "ratio": 0.511,
+   "avg20": 0.616,
+   "volume": 81824
   },
-  "TNL": {
-   "ratio": 0.548,
-   "avg20": 0.62,
-   "volume": 186543
+  "TRBG": {
+   "ratio": 0.769,
+   "avg20": 0.583,
+   "volume": 507
   },
   "TRIN": {
-   "ratio": 0.777,
-   "avg20": 0.623,
-   "volume": 885984
-  },
-  "TRMB": {
-   "ratio": 0.551,
-   "avg20": 0.489,
-   "volume": 917618
+   "ratio": 0.664,
+   "avg20": 0.634,
+   "volume": 701669
   },
   "TROX": {
-   "ratio": 0.568,
-   "avg20": 0.548,
-   "volume": 567985
+   "ratio": 0.24,
+   "avg20": 0.517,
+   "volume": 2047861
   },
   "TRTX": {
-   "ratio": 0.451,
-   "avg20": 0.565,
-   "volume": 360575
+   "ratio": 0.518,
+   "avg20": 0.55,
+   "volume": 531016
   },
   "TSLA": {
-   "ratio": 0.497,
+   "ratio": 0.535,
    "avg20": 0.501,
-   "volume": 15683506
+   "volume": 11479456
   },
   "TSM": {
-   "ratio": 0.355,
-   "avg20": 0.243,
-   "volume": 4344946
+   "ratio": 0.304,
+   "avg20": 0.251,
+   "volume": 4413231
+  },
+  "TTAN": {
+   "ratio": 0.772,
+   "avg20": 0.584,
+   "volume": 889133
+  },
+  "TTEC": {
+   "ratio": 0.391,
+   "avg20": 0.381,
+   "volume": 223370
   },
   "TTMI": {
-   "ratio": 0.547,
-   "avg20": 0.326,
-   "volume": 2334541
-  },
-  "TXG": {
-   "ratio": 0.637,
-   "avg20": 0.543,
-   "volume": 1026620
+   "ratio": 0.444,
+   "avg20": 0.345,
+   "volume": 1042347
   },
   "TXN": {
-   "ratio": 0.438,
-   "avg20": 0.468,
-   "volume": 2310075
+   "ratio": 0.318,
+   "avg20": 0.456,
+   "volume": 1413581
   },
   "TXO": {
-   "ratio": 0.379,
-   "avg20": 0.335,
-   "volume": 43710
-  },
-  "UAVS": {
-   "ratio": 0.646,
-   "avg20": 0.509,
-   "volume": 537032
+   "ratio": 0.446,
+   "avg20": 0.343,
+   "volume": 138732
   },
   "UEC": {
-   "ratio": 0.408,
-   "avg20": 0.414,
-   "volume": 4556266
+   "ratio": 0.492,
+   "avg20": 0.419,
+   "volume": 4966790
   },
   "UMH": {
-   "ratio": 0.74,
-   "avg20": 0.589,
-   "volume": 121630
+   "ratio": 0.509,
+   "avg20": 0.581,
+   "volume": 87354
   },
   "UNH": {
-   "ratio": 0.278,
-   "avg20": 0.325,
-   "volume": 1701510
+   "ratio": 0.337,
+   "avg20": 0.327,
+   "volume": 1905047
   },
   "UNP": {
-   "ratio": 0.394,
-   "avg20": 0.436,
-   "volume": 1284497
-  },
-  "UPST": {
-   "ratio": 0.404,
-   "avg20": 0.435,
-   "volume": 1859377
+   "ratio": 0.266,
+   "avg20": 0.439,
+   "volume": 957968
   },
   "USCB": {
-   "ratio": 0.848,
-   "avg20": 0.526,
-   "volume": 48305
+   "ratio": 0.692,
+   "avg20": 0.55,
+   "volume": 35219
   },
-  "UVE": {
-   "ratio": 0.628,
-   "avg20": 0.56,
-   "volume": 86405
+  "UTI": {
+   "ratio": 0.761,
+   "avg20": 0.607,
+   "volume": 504744
   },
   "UVV": {
-   "ratio": 0.747,
-   "avg20": 0.66,
-   "volume": 138362
+   "ratio": 0.699,
+   "avg20": 0.664,
+   "volume": 176170
   },
   "V": {
-   "ratio": 0.541,
-   "avg20": 0.446,
-   "volume": 1988799
+   "ratio": 0.59,
+   "avg20": 0.462,
+   "volume": 1560208
   },
-  "VIA": {
-   "ratio": 0.301,
-   "avg20": 0.457,
-   "volume": 370936
+  "VANI": {
+   "ratio": 0.328,
+   "avg20": 0.466,
+   "volume": 27705
   },
-  "VTSI": {
-   "ratio": 0.437,
-   "avg20": 0.37,
-   "volume": 26824
+  "VCYT": {
+   "ratio": 0.504,
+   "avg20": 0.475,
+   "volume": 839805
+  },
+  "VOR": {
+   "ratio": 0.237,
+   "avg20": 0.338,
+   "volume": 760375
+  },
+  "VRA": {
+   "ratio": 0.463,
+   "avg20": 0.494,
+   "volume": 203392
   },
   "VZ": {
    "ratio": 0.504,
-   "avg20": 0.441,
-   "volume": 8546713
-  },
-  "WAB": {
-   "ratio": 0.552,
-   "avg20": 0.581,
-   "volume": 254189
+   "avg20": 0.448,
+   "volume": 7163012
   },
   "WCC": {
-   "ratio": 0.555,
-   "avg20": 0.38,
-   "volume": 147055
+   "ratio": 0.419,
+   "avg20": 0.378,
+   "volume": 138027
   },
   "WFC": {
-   "ratio": 0.472,
-   "avg20": 0.456,
-   "volume": 5419555
-  },
-  "WGS": {
-   "ratio": 0.568,
-   "avg20": 0.637,
-   "volume": 651053
+   "ratio": 0.345,
+   "avg20": 0.446,
+   "volume": 4771951
   },
   "WKHS": {
-   "ratio": 0.629,
+   "ratio": 0.517,
+   "avg20": 0.586,
+   "volume": 24401
+  },
+  "WLTH": {
+   "ratio": 0.484,
    "avg20": 0.585,
-   "volume": 38516
+   "volume": 392674
   },
   "WMT": {
-   "ratio": 0.482,
-   "avg20": 0.502,
-   "volume": 6004713
+   "ratio": 0.555,
+   "avg20": 0.5,
+   "volume": 6133850
   },
   "WVVI": {
-   "ratio": 0.575,
-   "avg20": 0.522,
-   "volume": 365
+   "ratio": 0.096,
+   "avg20": 0.511,
+   "volume": 3226
   },
   "WW": {
-   "ratio": 0.553,
-   "avg20": 0.639,
-   "volume": 68973
+   "ratio": 0.499,
+   "avg20": 0.638,
+   "volume": 85154
   },
-  "XE": {
-   "ratio": 0.538,
-   "avg20": 0.571,
-   "volume": 2928205
-  },
-  "XGPU": {
-   "ratio": 0.201,
-   "avg20": 0.4,
-   "volume": 14838
+  "XBP": {
+   "ratio": 0.597,
+   "avg20": 0.373,
+   "volume": 23827
   },
   "XLB": {
-   "ratio": 0.834,
-   "avg20": 0.597,
-   "volume": 5038829
+   "ratio": 0.67,
+   "avg20": 0.598,
+   "volume": 2689235
   },
   "XLC": {
-   "ratio": 0.411,
-   "avg20": 0.553,
-   "volume": 2324962
+   "ratio": 0.725,
+   "avg20": 0.579,
+   "volume": 4080305
   },
   "XLE": {
-   "ratio": 0.53,
-   "avg20": 0.563,
-   "volume": 14109165
+   "ratio": 0.409,
+   "avg20": 0.555,
+   "volume": 11650707
   },
   "XLF": {
-   "ratio": 0.758,
-   "avg20": 0.623,
-   "volume": 21309273
+   "ratio": 0.521,
+   "avg20": 0.617,
+   "volume": 11634806
   },
   "XLI": {
-   "ratio": 0.549,
-   "avg20": 0.516,
-   "volume": 2560668
+   "ratio": 0.691,
+   "avg20": 0.514,
+   "volume": 2491434
   },
   "XLK": {
-   "ratio": 0.59,
-   "avg20": 0.419,
-   "volume": 4811442
+   "ratio": 0.519,
+   "avg20": 0.431,
+   "volume": 3021238
   },
   "XLP": {
-   "ratio": 0.656,
-   "avg20": 0.637,
-   "volume": 7093815
+   "ratio": 0.613,
+   "avg20": 0.633,
+   "volume": 4216191
+  },
+  "XLRE": {
+   "ratio": 0.79,
+   "avg20": 0.726,
+   "volume": 2554184
   },
   "XLU": {
-   "ratio": 0.58,
-   "avg20": 0.566,
-   "volume": 5688189
+   "ratio": 0.686,
+   "avg20": 0.579,
+   "volume": 4571473
   },
   "XLV": {
-   "ratio": 0.601,
-   "avg20": 0.609,
-   "volume": 4328416
+   "ratio": 0.624,
+   "avg20": 0.618,
+   "volume": 2838062
   },
   "XLY": {
-   "ratio": 0.663,
-   "avg20": 0.583,
-   "volume": 2762879
+   "ratio": 0.657,
+   "avg20": 0.592,
+   "volume": 1830414
+  },
+  "XNCR": {
+   "ratio": 0.674,
+   "avg20": 0.606,
+   "volume": 313008
   },
   "XOM": {
-   "ratio": 0.381,
-   "avg20": 0.329,
-   "volume": 4666833
+   "ratio": 0.31,
+   "avg20": 0.328,
+   "volume": 3356104
   },
   "XPRO": {
-   "ratio": 0.294,
-   "avg20": 0.347,
-   "volume": 878024
+   "ratio": 0.203,
+   "avg20": 0.333,
+   "volume": 774754
   },
   "XRN": {
-   "ratio": 0.765,
-   "avg20": 0.69,
-   "volume": 91914
+   "ratio": 0.7,
+   "avg20": 0.695,
+   "volume": 76864
+  },
+  "XTIA": {
+   "ratio": 0.634,
+   "avg20": 0.546,
+   "volume": 973217
   },
   "XYL": {
-   "ratio": 0.422,
-   "avg20": 0.413,
-   "volume": 750475
+   "ratio": 0.434,
+   "avg20": 0.421,
+   "volume": 646580
+  },
+  "YEXT": {
+   "ratio": 0.614,
+   "avg20": 0.68,
+   "volume": 177398
   },
   "YPF": {
-   "ratio": 0.546,
-   "avg20": 0.351,
-   "volume": 422579
+   "ratio": 0.522,
+   "avg20": 0.364,
+   "volume": 478878
   },
-  "ZS": {
-   "ratio": 0.444,
-   "avg20": 0.418,
-   "volume": 750425
-  },
-  "ZUMZ": {
-   "ratio": 0.474,
-   "avg20": 0.498,
-   "volume": 72843
+  "YSG": {
+   "ratio": 0.258,
+   "avg20": 0.285,
+   "volume": 21500
   },
   "ZVIA": {
-   "ratio": 0.503,
-   "avg20": 0.434,
-   "volume": 688501
+   "ratio": 0.307,
+   "avg20": 0.407,
+   "volume": 815778
   }
  }
 }
