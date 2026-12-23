@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 77,
+ "runs": 78,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -243,7 +243,7 @@
      "stop_pct": 0.095,
      "industry": "65",
      "rsi": 21.0,
-     "last_value": 1792.6380147436976
+     "last_value": 1792.6378395026422
     },
     {
      "sym": "DOX",
@@ -720,6 +720,24 @@
      "signal": "2026-12-22",
      "event": "2026-12-21",
      "note": "4 insiders bought within 30 days"
+    },
+    {
+     "sym": "FRME",
+     "signal": "2026-12-23",
+     "event": "2026-12-21",
+     "note": "3 insiders bought within 30 days"
+    },
+    {
+     "sym": "JUSH",
+     "signal": "2026-12-23",
+     "event": "2026-12-22",
+     "note": "3 insiders bought within 30 days"
+    },
+    {
+     "sym": "UBCP",
+     "signal": "2026-12-23",
+     "event": "2026-12-21",
+     "note": "7 insiders bought within 30 days"
     }
    ],
    "closed": [],
@@ -930,7 +948,11 @@
     "AWRE": "2026-12-19",
     "AROW": "2026-12-22",
     "AGIG": "2026-12-22",
-    "BRNX": "2026-12-22"
+    "BRNX": "2026-12-22",
+    "FRME": "2026-12-23",
+    "JUSH": "2026-12-23",
+    "UBCP": "2026-12-23",
+    "XZO": "2026-12-23"
    },
    "events": [
     {
@@ -2161,7 +2183,7 @@
      "stop_pct": 0.0644,
      "industry": null,
      "rsi": 31.9,
-     "last_value": 2149.074113443808
+     "last_value": 2167.587296647072
     },
     {
      "sym": "CVS",
@@ -4039,11 +4061,11 @@
     ],
     [
      "2026-12-21",
-     101350.69
+     101369.2
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -0.97,
+   "drawdown_pct": -0.96,
    "paused": false
   },
   "congress_cluster3": {
@@ -4350,7 +4372,22 @@
     "SPGI": "2026-12-10",
     "AMZN": "2026-12-11",
     "MRVL": "2026-12-11",
-    "PFE": "2026-12-11"
+    "PFE": "2026-12-11",
+    "CMCSA": "2026-12-23",
+    "LRCX": "2026-12-23",
+    "LITE": "2026-12-23",
+    "FIX": "2026-12-23",
+    "SCHW": "2026-12-23",
+    "TMO": "2026-12-23",
+    "LOW": "2026-12-23",
+    "NKE": "2026-12-23",
+    "NXPI": "2026-12-23",
+    "GEHC": "2026-12-23",
+    "SO": "2026-12-23",
+    "ARE": "2026-12-23",
+    "ORLY": "2026-12-23",
+    "ADI": "2026-12-23",
+    "PPG": "2026-12-23"
    },
    "events": [
     {
@@ -4806,7 +4843,23 @@
     "CME": "2026-11-19",
     "PEP": "2026-11-19",
     "NRG": "2026-11-19",
-    "ATMP": "2026-12-08"
+    "ATMP": "2026-12-08",
+    "TJX": "2026-12-23",
+    "APH": "2026-12-23",
+    "PGR": "2026-12-23",
+    "OXY": "2026-12-23",
+    "EXE": "2026-12-23",
+    "IWM": "2026-12-23",
+    "EFA": "2026-12-23",
+    "GOVT": "2026-12-23",
+    "AJG": "2026-12-23",
+    "TXN": "2026-12-23",
+    "FIS": "2026-12-23",
+    "WSO": "2026-12-23",
+    "PPG": "2026-12-23",
+    "CHD": "2026-12-23",
+    "CARR": "2026-12-23",
+    "IWB": "2026-12-23"
    },
    "events": [
     {
@@ -5087,7 +5140,7 @@
      "stop_pct": 0.0677,
      "industry": "00",
      "rsi": 51.0,
-     "last_value": 1899.891463947625
+     "last_value": 1895.7394889521008
     },
     {
      "sym": "APLD",
@@ -5353,7 +5406,7 @@
      "stop_pct": 0.1282,
      "industry": null,
      "rsi": 44.6,
-     "last_value": 2032.2626667369707
+     "last_value": 2025.5555355560814
     },
     {
      "sym": "CLF",
@@ -5605,7 +5658,7 @@
      "stop_pct": 0.1256,
      "industry": "34",
      "rsi": 63.8,
-     "last_value": 1953.5134247462552
+     "last_value": 2003.4079843369448
     },
     {
      "sym": "LIF",
@@ -5794,6 +5847,42 @@
      "signal": "2026-12-22",
      "event": "2026-12-22",
      "note": "score 9: 3 insiders bought $24,794 in 30 days (last 2026-12-01)"
+    },
+    {
+     "sym": "UBCP",
+     "signal": "2026-12-23",
+     "event": "2026-12-23",
+     "note": "score 21: 7 insiders bought $155,377 in 30 days (last 2026-12-21)"
+    },
+    {
+     "sym": "JUSH",
+     "signal": "2026-12-23",
+     "event": "2026-12-23",
+     "note": "score 16: 4 insiders bought $10,361,438 in 30 days (last 2026-12-22); Chief Executive Officer Cacioppo James bought $175,708 on 2026-12-22"
+    },
+    {
+     "sym": "XZO",
+     "signal": "2026-12-23",
+     "event": "2026-12-23",
+     "note": "score 15: 3 insiders bought $453,747 in 30 days (last 2026-12-18); General Counsel Baker Brook Armstrong bought $139,679 on 2026-12-18"
+    },
+    {
+     "sym": "LX",
+     "signal": "2026-12-23",
+     "event": "2026-12-23",
+     "note": "score 12: Chief Executive Officer Xiao Wenjie bought $103,100 on 2026-12-21; Chief Executive Officer Xiao Wenjie bought $144,150 on 2026-12-18"
+    },
+    {
+     "sym": "KTTA",
+     "signal": "2026-12-23",
+     "event": "2026-12-23",
+     "note": "score 11: 3 insiders bought $699,400 in 30 days (last 2026-12-21); 10% owner Coastlands Capital LP bought $620,796 on 2026-12-18"
+    },
+    {
+     "sym": "FRME",
+     "signal": "2026-12-23",
+     "event": "2026-12-23",
+     "note": "score 9: 3 insiders bought $440,595 in 30 days (last 2026-12-21)"
     }
    ],
    "closed": [
@@ -6947,7 +7036,13 @@
     "PCYO": "2026-12-22",
     "AGIG": "2026-12-22",
     "PESI": "2026-12-22",
-    "CWD": "2026-12-22"
+    "CWD": "2026-12-22",
+    "UBCP": "2026-12-23",
+    "JUSH": "2026-12-23",
+    "XZO": "2026-12-23",
+    "LX": "2026-12-23",
+    "KTTA": "2026-12-23",
+    "FRME": "2026-12-23"
    },
    "events": [
     {
@@ -8090,11 +8185,11 @@
     ],
     [
      "2026-12-21",
-     99192.44
+     99231.47
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -2.0,
+   "drawdown_pct": -1.96,
    "paused": false
   },
   "spy_benchmark": {
@@ -8346,7 +8441,7 @@
      "stop_pct": 0.0644,
      "industry": null,
      "rsi": 31.9,
-     "last_value": 2130.0042833732864
+     "last_value": 2148.353189665139
     },
     {
      "sym": "PMN",
@@ -8710,7 +8805,7 @@
      "stop_pct": 0.1654,
      "industry": null,
      "rsi": 41.5,
-     "last_value": 2129.209223289424
+     "last_value": 2086.9630485109933
     },
     {
      "sym": "SRTS",
@@ -8822,7 +8917,7 @@
      "stop_pct": 0.1502,
      "industry": null,
      "rsi": 31.2,
-     "last_value": 2094.822743353706
+     "last_value": 2085.0295359590336
     },
     {
      "sym": "PICS",
@@ -8984,6 +9079,24 @@
      "sym": "FSSL",
      "signal": "2026-12-22",
      "event": "2026-12-18",
+     "note": "2 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "VRA",
+     "signal": "2026-12-23",
+     "event": "2026-12-22",
+     "note": "2 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "JUSH",
+     "signal": "2026-12-23",
+     "event": "2026-12-22",
+     "note": "2 insiders each bought $25k+ within 30 days"
+    },
+    {
+     "sym": "UBCP",
+     "signal": "2026-12-23",
+     "event": "2026-12-21",
      "note": "2 insiders each bought $25k+ within 30 days"
     }
    ],
@@ -9254,7 +9367,12 @@
     "TMCR": "2026-12-18",
     "LIS": "2026-12-19",
     "ELUT": "2026-12-19",
-    "FSSL": "2026-12-22"
+    "FSSL": "2026-12-22",
+    "VRA": "2026-12-23",
+    "IE": "2026-12-23",
+    "JUSH": "2026-12-23",
+    "UBCP": "2026-12-23",
+    "XZO": "2026-12-23"
    },
    "events": [
     {
@@ -10397,11 +10515,11 @@
     ],
     [
      "2026-12-21",
-     102431.41
+     102397.72
     ]
    ],
    "started": "2026-11-02",
-   "drawdown_pct": 0.0,
+   "drawdown_pct": -0.03,
    "paused": false
   },
   "research_setup": {
@@ -10869,10 +10987,17 @@
      "stop_pct": 0.1256,
      "industry": "34",
      "rsi": 63.8,
-     "last_value": 1987.0840404284454
+     "last_value": 2037.8360249354082
     }
    ],
-   "pending": [],
+   "pending": [
+    {
+     "sym": "VRA",
+     "signal": "2026-12-23",
+     "event": "2026-12-22",
+     "note": "research setup: 2 insiders bought $131,317 in total within 30 days (Brockman Ivan, Meslow Andrew); 2 officers or directors each bought $25k+"
+    }
+   ],
    "closed": [],
    "seen": {
     "IMSR": "2026-11-04",
@@ -10942,7 +11067,9 @@
     "TFIN": "2026-12-17",
     "EQBK": "2026-12-18",
     "ASYS": "2026-12-18",
-    "EML": "2026-12-18"
+    "EML": "2026-12-18",
+    "IE": "2026-12-23",
+    "VRA": "2026-12-23"
    },
    "events": [
     {
@@ -11353,11 +11480,11 @@
     ],
     [
      "2026-12-21",
-     100701.81
+     100752.56
     ]
    ],
    "started": "2026-11-04",
-   "drawdown_pct": -1.04,
+   "drawdown_pct": -0.99,
    "paused": false
   },
   "research_setup_trend": {
@@ -11618,7 +11745,14 @@
      "last_value": 1880.392261755019
     }
    ],
-   "pending": [],
+   "pending": [
+    {
+     "sym": "VRA",
+     "signal": "2026-12-23",
+     "event": "2026-12-22",
+     "note": "research setup: 2 insiders bought $131,317 in total within 30 days (Brockman Ivan, Meslow Andrew); 2 officers or directors each bought $25k+"
+    }
+   ],
    "closed": [],
    "seen": {
     "IMSR": "2026-11-04",
@@ -11688,7 +11822,9 @@
     "TFIN": "2026-12-17",
     "EQBK": "2026-12-18",
     "ASYS": "2026-12-18",
-    "EML": "2026-12-18"
+    "EML": "2026-12-18",
+    "IE": "2026-12-23",
+    "VRA": "2026-12-23"
    },
    "events": [
     {
@@ -12107,7 +12243,7 @@
    "paused": false
   }
  },
- "updated": "2026-12-22T03:55:40+00:00",
+ "updated": "2026-12-23T01:44:33+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
@@ -14012,6 +14148,22 @@
   "FSSL": {
    "sic": null,
    "name": ""
+  },
+  "UBCP": {
+   "sic": "60",
+   "name": "State Commercial Banks"
+  },
+  "VRA": {
+   "sic": "31",
+   "name": "Leather & Leather Products"
+  },
+  "XZO": {
+   "sic": "73",
+   "name": "Services-Prepackaged Software"
+  },
+  "KTTA": {
+   "sic": "28",
+   "name": "Pharmaceutical Preparations"
   }
  }
 }
