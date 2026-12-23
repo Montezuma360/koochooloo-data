@@ -1,7 +1,7 @@
-# Koochooloo Morning Brief · Tue 22 Dec 2026
+# Koochooloo Morning Brief · Wed 23 Dec 2026
 
 ## The market in one line
-Risk-off. S&P 500 -0.5% against its 200-day average; VIX 17.54; Fear & Greed 40.5 (Fear).
+Risk-off. S&P 500 -0.1% against its 200-day average; VIX 17.29; Fear & Greed 45.2 (Neutral).
 
 ## Insider-buying setups the data flags today
 Smaller companies where two or more officers or directors each bought $25,000+ of their own stock within 30 days, and the business makes more cash than its reported profit. In our 2014–2026 tests this pattern beat the S&P 500 by about 2.5% per trade on average over 60 days. That is an average, not a promise: many such trades lost.
@@ -18,10 +18,10 @@ Smaller companies where two or more officers or directors each bought $25,000+ o
 RSI above 70 or below 30 means the price has moved fast; our own paper rules skip those until it settles.
 
 ## Warning signs filed with the SEC
-- **EFOR** (Everforth Inc): Impairment (write-down)
-- **SLSN** (SOLESENCE, INC.): Delisting warning
-- **SOC** (Sable Offshore Corp.): Delisting warning
-- **EDGM** (Edgemode, Inc.): Debt acceleration
+- **OXSQ** (Oxford Square Capital Corp.): Delisting warning
+- **ALLR** (Allarity Therapeutics, Inc.): Delisting warning
+- **AMZE** (AMAZE HOLDINGS, INC.): Bankruptcy
+- **MAMO** (Massimo Group): Auditor changed
 
 ## Our public paper-trading scorecard
 Virtual money, real rules: every trade is compared with the S&P 500 over the same days, so sitting in cash earns no credit.
@@ -29,20 +29,20 @@ Virtual money, real rules: every trade is compared with the S&P 500 over the sam
 | Strategy | Average per trade vs S&P | Trades beating S&P | Trades measured |
 |---|---|---|---|
 | Research setup + trend brake | +8.28% | 55.6% | 18 |
-| Big insider buys | +3.93% | 60.0% | 50 |
+| Big insider buys | +3.95% | 60.0% | 50 |
 | Insiders buying together | +3.14% | 56.0% | 50 |
-| Small-company insider buying | +2.75% | 52.0% | 50 |
+| Small-company insider buying | +2.71% | 52.0% | 50 |
 | Congress buying together | +2.45% | 52.9% | 17 |
 | Big Congress buys | +1.26% | 33.3% | 6 |
 | Research setup | +1.02% | 33.3% | 33 |
-| Terminal top signals | -0.13% | 45.0% | 100 |
+| Terminal top signals | -0.14% | 45.0% | 100 |
 
 Started 1 November 2026. Rankings mean little before 90 days.
 
 ## Headlines
-- [Chinese semiconductor body calls for countermeasures against US action](https://www.investing.com/news/economy-news/chinese-semiconductor-body-calls-for-countermeasures-against-us-action-5100472) · Investing.com
-- [Flowers Foods responds to Hestia Capital pressure campaign](https://www.investing.com/news/company-news/flowers-foods-responds-to-hestia-capital-pressure-campaign-93CH-5100470) · Investing.com
-- [Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing](https://www.investing.com/news/stock-market-news/mexico-watchdog-backs-vivavolaris-merger-with-conditions-to-shield-domestic-flights-pricing-5100471) · Investing.com
+- [What's Going On With ParaZero Stock Wednesday?](https://www.benzinga.com/trading-ideas/movers/26/12/64401479/whats-going-on-with-parazero-stock-wednesday-2) · Benzinga
+- [Arch Insurance names Matt Olsen as head of surety unit](https://www.investing.com/news/company-news/arch-insurance-names-matt-olsen-as-head-of-surety-unit-93CH-5102462) · Investing.com
+- [Telos extends executive PSU performance period and increases CEO awards](https://www.investing.com/news/sec-filings/telos-extends-executive-psu-performance-period-and-increases-ceo-awards-93CH-5102458) · Investing.com
 
 ---
 *This is general research produced automatically from public data (SEC and Congress filings, market prices). It is not personal advice or a recommendation to buy or sell anything. Prices can fall as well as rise; many trades that match these patterns lose money. Do your own research and, if needed, take regulated advice.*
