@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 78,
+ "runs": 79,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -243,7 +243,7 @@
      "stop_pct": 0.095,
      "industry": "65",
      "rsi": 21.0,
-     "last_value": 1792.6378395026422
+     "last_value": 1792.6380147436976
     },
     {
      "sym": "DOX",
@@ -2918,7 +2918,8 @@
     "ELUT": "2026-12-19",
     "MCHP": "2026-12-22",
     "TROX": "2026-12-22",
-    "NNI": "2026-12-22"
+    "NNI": "2026-12-22",
+    "CMCT": "2026-12-23"
    },
    "events": [
     {
@@ -5658,7 +5659,7 @@
      "stop_pct": 0.1256,
      "industry": "34",
      "rsi": 63.8,
-     "last_value": 2003.4079843369448
+     "last_value": 1953.5134247462552
     },
     {
      "sym": "LIF",
@@ -8185,11 +8186,11 @@
     ],
     [
      "2026-12-21",
-     99231.47
+     99181.58
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -1.96,
+   "drawdown_pct": -2.01,
    "paused": false
   },
   "spy_benchmark": {
@@ -9372,7 +9373,8 @@
     "IE": "2026-12-23",
     "JUSH": "2026-12-23",
     "UBCP": "2026-12-23",
-    "XZO": "2026-12-23"
+    "XZO": "2026-12-23",
+    "CMCT": "2026-12-23"
    },
    "events": [
     {
@@ -10519,7 +10521,7 @@
     ]
    ],
    "started": "2026-11-02",
-   "drawdown_pct": -0.03,
+   "drawdown_pct": 0.0,
    "paused": false
   },
   "research_setup": {
@@ -10987,7 +10989,7 @@
      "stop_pct": 0.1256,
      "industry": "34",
      "rsi": 63.8,
-     "last_value": 2037.8360249354082
+     "last_value": 1987.0840404284454
     }
    ],
    "pending": [
@@ -11480,11 +11482,11 @@
     ],
     [
      "2026-12-21",
-     100752.56
+     100701.81
     ]
    ],
    "started": "2026-11-04",
-   "drawdown_pct": -0.99,
+   "drawdown_pct": -1.04,
    "paused": false
   },
   "research_setup_trend": {
@@ -12243,7 +12245,7 @@
    "paused": false
   }
  },
- "updated": "2026-12-23T01:44:33+00:00",
+ "updated": "2026-12-23T03:19:40+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
