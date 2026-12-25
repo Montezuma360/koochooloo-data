@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-25T18:32:27Z",
+ "updated": "2026-12-25T18:33:39Z",
  "market_open": true,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
  },
  "sources": {
   "crypto": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "100 coins, 15 trending, 3 exchanges",
-   "last_ok": "2026-12-25T18:32:27Z",
-   "seconds": 1.0,
+   "last_ok": "2026-12-25T18:33:39Z",
+   "seconds": 0.9,
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-25T18:32:27Z",
+   "last_ok": "2026-12-25T18:33:39Z",
    "seconds": 0.2,
    "every_minutes": 1
   },
@@ -27,10 +27,10 @@
    "every_minutes": 60
   },
   "onchain": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "block 981586, 1 sat/vB",
-   "last_ok": "2026-12-25T18:32:27Z",
-   "seconds": 2.1,
+   "last_ok": "2026-12-25T18:33:39Z",
+   "seconds": 1.0,
    "every_minutes": 2
   },
   "onchain_daily": {
@@ -41,10 +41,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "30 quotes",
-   "last_ok": "2026-12-25T18:32:27Z",
-   "seconds": 1.5,
+   "last_ok": "2026-12-25T18:33:39Z",
+   "seconds": 1.2,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -62,28 +62,28 @@
    "every_minutes": 30
   },
   "calendar": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "51 events, 0 high-impact still to come",
-   "last_ok": "2026-12-25T18:32:27Z",
-   "seconds": 0.1,
+   "last_ok": "2026-12-25T18:33:39Z",
+   "seconds": 0.4,
    "every_minutes": 15
   },
   "news": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-12-25T18:32:27Z",
-   "seconds": 2.2,
+   "last_ok": "2026-12-25T18:33:39Z",
+   "seconds": 2.8,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "6 new filings (0 with a red flag)",
-   "last_ok": "2026-12-25T18:32:27Z",
-   "seconds": 12.8,
+   "last_ok": "2026-12-25T18:33:39Z",
+   "seconds": 1.7,
    "every_minutes": 1
   },
   "options": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "7 chains, put/call 0.724, 58 unusual",
    "last_ok": "2026-11-19T21:10:24Z",
    "seconds": 0.8,
@@ -91,24 +91,24 @@
    "error": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
   },
   "fear_greed": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "58.0 (Greed), 6 parts",
-   "last_ok": "2026-12-25T18:32:27Z",
-   "seconds": 1.0,
+   "last_ok": "2026-12-25T18:33:39Z",
+   "seconds": 0.7,
    "every_minutes": 5
   },
   "stocktwits": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "30 trending",
-   "last_ok": "2026-12-25T18:32:27Z",
-   "seconds": 0.1,
+   "last_ok": "2026-12-25T18:33:39Z",
+   "seconds": 0.2,
    "every_minutes": 5
   },
   "reddit_forums": {
-   "last_try": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
    "result": "5 forums",
-   "last_ok": "2026-12-25T18:32:27Z",
-   "seconds": 1.1,
+   "last_ok": "2026-12-25T18:33:39Z",
+   "seconds": 1.5,
    "every_minutes": 15
   },
   "finnhub": {
@@ -126,9 +126,9 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-25T18:32:27Z",
-   "result": "BTC 49442.95, ETH 1574.88, SOL 61.1 from 3 exchanges",
-   "last_ok": "2026-12-25T18:32:27Z",
+   "last_try": "2026-12-25T18:33:39Z",
+   "result": "BTC 49437.63, ETH 1574.81, SOL 61.06 from 3 exchanges",
+   "last_ok": "2026-12-25T18:33:39Z",
    "seconds": 0.8,
    "every_minutes": 1
   }
