@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-25T08:06:50Z",
+  "updated": "2026-12-25T08:07:51Z",
   "ok": {
+    "congress_source": 5000,
+    "congress_trades": 4548,
     "congress_clusters": 239,
     "signals": 100,
-    "dashboard_bytes": 63507
+    "dashboard_bytes": 71003
   },
-  "failed": {
-    "congress_source": "HTTPError: HTTP Error 503: Backend.max_conn reached"
-  },
+  "failed": {},
   "dashboard_changed": true,
   "layers": {
     "gainers": 42,
