@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-25T18:49:45Z",
+ "updated": "2026-12-25T18:50:39Z",
  "market_open": true,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
  },
  "sources": {
   "crypto": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "100 coins, 15 trending, 3 exchanges",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 1.1,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 0.9,
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 0.9,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 0.4,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "15 (Extreme Fear)",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 0.2,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 0.1,
    "every_minutes": 60
   },
   "onchain": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "block 981587, 1 sat/vB",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 1.6,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 1.8,
    "every_minutes": 2
   },
   "onchain_daily": {
@@ -41,94 +41,94 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "30 quotes",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 1.4,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 1.6,
    "every_minutes": 1
   },
   "ecb_fx": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "2026-12-24, 30 currencies",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 0.6,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 0.5,
    "every_minutes": 60
   },
   "macro_global": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "11 series",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 5.2,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 10.3,
    "every_minutes": 30
   },
   "calendar": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "51 events, 0 high-impact still to come",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 0.1,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 0.3,
    "every_minutes": 15
   },
   "news": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "2 new headlines from 15 feeds",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 2.5,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 1.9,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "6 new filings (0 with a red flag)",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 10.0,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 4.6,
    "every_minutes": 1
   },
   "options": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "7 chains, put/call 0.724, 58 unusual",
    "last_ok": "2026-11-19T21:10:24Z",
-   "seconds": 1.0,
+   "seconds": 0.6,
    "every_minutes": 5,
    "error": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
   },
   "fear_greed": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "58.0 (Greed), 6 parts",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 0.9,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 1.2,
    "every_minutes": 5
   },
   "stocktwits": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "30 trending",
-   "last_ok": "2026-12-25T18:49:45Z",
+   "last_ok": "2026-12-25T18:50:39Z",
    "seconds": 0.1,
    "every_minutes": 5
   },
   "reddit_forums": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "5 forums",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 1.2,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 1.0,
    "every_minutes": 15
   },
   "finnhub": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "skipped: add FINNHUB_KEY secret to switch on",
-   "last_ok": "2026-12-25T18:49:45Z",
+   "last_ok": "2026-12-25T18:50:39Z",
    "seconds": 0.0,
    "every_minutes": 60
   },
   "crypto_sectors": {
-   "last_try": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
    "result": "382 sectors; best SocialFi +7.3%, worst Tokenized Exchange-Traded Product (ETPs) -5.5%",
-   "last_ok": "2026-12-25T18:49:45Z",
-   "seconds": 0.1,
+   "last_ok": "2026-12-25T18:50:39Z",
+   "seconds": 0.0,
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-25T18:49:45Z",
-   "result": "BTC 49420.1, ETH 1574.74, SOL 61.01 from 3 exchanges",
-   "last_ok": "2026-12-25T18:49:45Z",
+   "last_try": "2026-12-25T18:50:39Z",
+   "result": "BTC 49420.0, ETH 1574.72, SOL 60.99 from 3 exchanges",
+   "last_ok": "2026-12-25T18:50:39Z",
    "seconds": 0.7,
    "every_minutes": 1
   }
