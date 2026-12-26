@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 83,
+ "runs": 84,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -6208,6 +6208,30 @@
      "signal": "2026-12-25",
      "event": "2026-12-25",
      "note": "score 8: 2 insiders bought $208,270 in 30 days (last 2026-12-17); Director Lewis Jon Slade bought $157,700 on 2026-12-17"
+    },
+    {
+     "sym": "KLXE",
+     "signal": "2026-12-26",
+     "event": "2026-12-26",
+     "note": "score 8: 2 insiders bought $178,750 in 30 days (last 2026-12-15); Director Edmonds Franklin S. Jr. bought $166,000 on 2026-12-15"
+    },
+    {
+     "sym": "AOMC",
+     "signal": "2026-12-26",
+     "event": "2026-12-26",
+     "note": "score 8: 2 insiders bought $174,813 in 30 days (last 2026-12-16); CEO Justh Mark B bought $124,773 on 2026-12-15"
+    },
+    {
+     "sym": "CE",
+     "signal": "2026-12-26",
+     "event": "2026-12-26",
+     "note": "score 8: 2 insiders bought $174,369 in 30 days (last 2026-12-15); SVP & CFO Kyrish Chuck bought $124,515 on 2026-12-15"
+    },
+    {
+     "sym": "BUSE",
+     "signal": "2026-12-26",
+     "event": "2026-12-26",
+     "note": "score 8: 2 insiders bought $146,300 in 30 days (last 2026-12-15); Director Jensen Karen M bought $121,000 on 2026-12-15"
     }
    ],
    "closed": [
@@ -7385,7 +7409,11 @@
     "OXM": "2026-12-25",
     "TMCR": "2026-12-25",
     "IE": "2026-12-25",
-    "FBLG": "2026-12-25"
+    "FBLG": "2026-12-25",
+    "KLXE": "2026-12-26",
+    "AOMC": "2026-12-26",
+    "CE": "2026-12-26",
+    "BUSE": "2026-12-26"
    },
    "events": [
     {
@@ -8544,7 +8572,7 @@
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": 0.0,
+   "drawdown_pct": -0.0,
    "paused": false
   },
   "spy_benchmark": {
@@ -10898,7 +10926,7 @@
     ]
    ],
    "started": "2026-11-02",
-   "drawdown_pct": 0.0,
+   "drawdown_pct": -0.0,
    "paused": false
   },
   "research_setup": {
@@ -11896,7 +11924,7 @@
     ]
    ],
    "started": "2026-11-04",
-   "drawdown_pct": -0.82,
+   "drawdown_pct": -0.81,
    "paused": false
   },
   "research_setup_trend": {
@@ -12688,7 +12716,7 @@
    "paused": false
   }
  },
- "updated": "2026-12-25T03:05:00+00:00",
+ "updated": "2026-12-26T01:45:19+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
@@ -14785,6 +14813,14 @@
   "SPCX": {
    "sic": "73",
    "name": "Services-Computer Programming, Data Processing, Etc."
+  },
+  "KLXE": {
+   "sic": "13",
+   "name": "Oil & Gas Field Services, NEC"
+  },
+  "BUSE": {
+   "sic": "60",
+   "name": "State Commercial Banks"
   }
  }
 }
