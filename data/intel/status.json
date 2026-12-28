@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:53:09Z",
+ "updated": "2026-12-28T09:04:45Z",
  "market_open": false,
  "failed": {
   "onchain": "URLError: <urlopen error [Errno 101] Network is unreachable>",
@@ -7,33 +7,32 @@
  },
  "sources": {
   "crypto": {
-   "last_try": "2026-12-28T08:47:14Z",
+   "last_try": "2026-12-28T09:04:45Z",
    "result": "100 coins, 15 trending, 3 exchanges",
-   "last_ok": "2026-12-28T08:47:14Z",
-   "seconds": 1.0,
+   "last_ok": "2026-12-28T09:04:45Z",
+   "seconds": 1.1,
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-28T08:53:09Z",
+   "last_try": "2026-12-28T09:04:45Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-28T08:53:09Z",
+   "last_ok": "2026-12-28T09:04:45Z",
    "seconds": 0.2,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
-   "last_try": "2026-12-28T08:02:28Z",
+   "last_try": "2026-12-28T09:04:45Z",
    "result": "13 (Extreme Fear)",
-   "last_ok": "2026-12-28T08:02:28Z",
-   "seconds": 0.3,
+   "last_ok": "2026-12-28T09:04:45Z",
+   "seconds": 0.2,
    "every_minutes": 60
   },
   "onchain": {
-   "last_try": "2026-12-28T08:53:09Z",
-   "result": "block 981972, 1 sat/vB",
-   "last_ok": "2026-12-28T08:47:14Z",
-   "seconds": 642.7,
-   "every_minutes": 5,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "last_try": "2026-12-28T09:04:45Z",
+   "result": "block 981976, 1 sat/vB",
+   "last_ok": "2026-12-28T09:04:45Z",
+   "seconds": 2.3,
+   "every_minutes": 5
   },
   "onchain_daily": {
    "last_try": "2026-12-28T08:39:32Z",
@@ -43,17 +42,17 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-28T08:53:09Z",
+   "last_try": "2026-12-28T09:04:45Z",
    "result": "30 quotes",
-   "last_ok": "2026-12-28T08:53:09Z",
-   "seconds": 1.0,
+   "last_ok": "2026-12-28T09:04:45Z",
+   "seconds": 6.6,
    "every_minutes": 1
   },
   "ecb_fx": {
-   "last_try": "2026-12-28T06:59:35Z",
+   "last_try": "2026-12-28T09:04:45Z",
    "result": "2026-12-24, 30 currencies",
-   "last_ok": "2026-12-28T06:59:35Z",
-   "seconds": 0.5,
+   "last_ok": "2026-12-28T09:04:45Z",
+   "seconds": 0.6,
    "every_minutes": 120
   },
   "macro_global": {
@@ -71,17 +70,17 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-28T08:53:09Z",
-   "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-12-28T08:53:09Z",
-   "seconds": 2.1,
+   "last_try": "2026-12-28T09:04:45Z",
+   "result": "1 new headlines from 15 feeds",
+   "last_ok": "2026-12-28T09:04:45Z",
+   "seconds": 2.7,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-28T08:53:09Z",
+   "last_try": "2026-12-28T09:04:45Z",
    "result": "175 new filings (11 with a red flag)",
-   "last_ok": "2026-12-28T08:53:09Z",
-   "seconds": 1.6,
+   "last_ok": "2026-12-28T09:04:45Z",
+   "seconds": 1.4,
    "every_minutes": 2
   },
   "options": {
@@ -100,10 +99,10 @@
    "every_minutes": 60
   },
   "stocktwits": {
-   "last_try": "2026-12-28T08:47:14Z",
+   "last_try": "2026-12-28T09:04:45Z",
    "result": "30 trending",
-   "last_ok": "2026-12-28T08:47:14Z",
-   "seconds": 0.1,
+   "last_ok": "2026-12-28T09:04:45Z",
+   "seconds": 0.2,
    "every_minutes": 15
   },
   "reddit_forums": {
@@ -121,17 +120,17 @@
    "every_minutes": 360
   },
   "crypto_sectors": {
-   "last_try": "2026-12-28T08:02:28Z",
-   "result": "381 sectors; best Tokenized Exchange-Traded Funds (ETFs) +17.4%, worst Bitcoin Sidechains -10.1%",
-   "last_ok": "2026-12-28T08:02:28Z",
-   "seconds": 0.1,
+   "last_try": "2026-12-28T09:04:45Z",
+   "result": "381 sectors; best Tokenized Exchange-Traded Funds (ETFs) +17.9%, worst Bitcoin Sidechains -9.6%",
+   "last_ok": "2026-12-28T09:04:45Z",
+   "seconds": 0.2,
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-28T08:53:09Z",
-   "result": "BTC 48209.0, ETH 1531.98, SOL 58.61 from 3 exchanges",
-   "last_ok": "2026-12-28T08:53:09Z",
-   "seconds": 0.7,
+   "last_try": "2026-12-28T09:04:45Z",
+   "result": "BTC 48159.99, ETH 1532.44, SOL 58.58 from 3 exchanges",
+   "last_ok": "2026-12-28T09:04:45Z",
+   "seconds": 1.2,
    "every_minutes": 1
   }
  }
