@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:16:10Z",
+ "updated": "2026-12-28T12:16:22Z",
  "healthy": false,
  "problems": [
   "intelligence: 1 part(s) failed"
@@ -9,8 +9,8 @@
  "repo_size_mb": 124.1,
  "feeds": {
   "prices": {
-   "updated": "2026-12-28T12:16:03Z",
-   "age_hours": 0.0,
+   "updated": "2026-12-28T12:14:41Z",
+   "age_hours": 0.03,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
@@ -19,8 +19,8 @@
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2026-12-28T12:16:06Z",
-   "age_hours": 0.0,
+   "updated": "2026-12-28T12:14:45Z",
+   "age_hours": 0.03,
    "stale_after_hours": 73,
    "stale": false,
    "failed_parts": {},
@@ -29,8 +29,8 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2026-12-28T12:16:10Z",
-   "age_hours": 0.0,
+   "updated": "2026-12-28T12:14:48Z",
+   "age_hours": 0.03,
    "stale_after_hours": 3,
    "stale": false,
    "failed_parts": {},
@@ -40,7 +40,7 @@
   },
   "treasury_rates": {
    "updated": "2026-12-28T11:53:44Z",
-   "age_hours": 0.37,
+   "age_hours": 0.38,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -48,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2026-12-26T18:41:44Z",
-   "age_hours": 41.57,
+   "age_hours": 41.58,
    "stale_after_hours": 102,
    "stale": false,
    "failed_parts": {},
@@ -63,8 +63,8 @@
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-28T12:16:07Z",
-   "age_hours": 0.0,
+   "updated": "2026-12-28T12:14:45Z",
+   "age_hours": 0.03,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
@@ -76,17 +76,17 @@
   }
  },
  "workflows": {
+  "Live market refresh": {
+   "last": "success",
+   "at": "2026-12-28T12:16:20Z",
+   "failures_in_last_100": 0,
+   "runs_in_last_100": 46
+  },
   "Caesar's voice": {
    "last": "skipped",
    "at": "2026-12-28T12:15:03Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 48
-  },
-  "Live market refresh": {
-   "last": "success",
-   "at": "2026-12-28T12:15:00Z",
-   "failures_in_last_100": 0,
-   "runs_in_last_100": 46
+   "runs_in_last_100": 47
   },
   "Refresh signals and dashboard": {
    "last": "success",
