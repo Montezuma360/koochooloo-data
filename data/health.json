@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:11:30Z",
+ "updated": "2026-12-28T17:12:46Z",
  "healthy": false,
  "problems": [
   "intelligence: 1 part(s) failed"
@@ -9,7 +9,7 @@
  "repo_size_mb": 135.0,
  "feeds": {
   "prices": {
-   "updated": "2026-12-28T17:11:21Z",
+   "updated": "2026-12-28T17:12:29Z",
    "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
@@ -19,7 +19,7 @@
    "on_target": true
   },
   "sec_insiders": {
-   "updated": "2026-12-28T17:11:25Z",
+   "updated": "2026-12-28T17:12:32Z",
    "age_hours": 0.0,
    "stale_after_hours": 73,
    "stale": false,
@@ -29,7 +29,7 @@
    "on_target": true
   },
   "signals": {
-   "updated": "2026-12-28T17:11:29Z",
+   "updated": "2026-12-28T17:12:45Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
@@ -40,7 +40,7 @@
   },
   "treasury_rates": {
    "updated": "2026-12-28T16:57:58Z",
-   "age_hours": 0.23,
+   "age_hours": 0.25,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -48,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2026-12-26T18:41:44Z",
-   "age_hours": 46.5,
+   "age_hours": 46.52,
    "stale_after_hours": 102,
    "stale": false,
    "failed_parts": {},
@@ -56,14 +56,14 @@
   },
   "paper_trading": {
    "updated": "2026-12-26T02:59:03+00:00",
-   "age_hours": 62.21,
+   "age_hours": 62.23,
    "stale_after_hours": 102,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-28T17:11:26Z",
+   "updated": "2026-12-28T17:12:33Z",
    "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
@@ -78,15 +78,21 @@
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2026-12-28T17:10:57Z",
+   "at": "2026-12-28T17:11:51Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 49
   },
+  "Morning brief": {
+   "last": "success",
+   "at": "2026-12-28T17:12:00Z",
+   "failures_in_last_100": 0,
+   "runs_in_last_100": 1
+  },
   "Live market refresh": {
    "last": "success",
-   "at": "2026-12-28T17:10:53Z",
+   "at": "2026-12-28T17:11:41Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 49
+   "runs_in_last_100": 48
   }
  }
 }
