@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:57:40Z",
+ "updated": "2026-12-29T12:59:04Z",
  "healthy": false,
  "problems": [
   "intelligence: 1 part(s) failed"
@@ -9,8 +9,8 @@
  "repo_size_mb": 135.0,
  "feeds": {
   "prices": {
-   "updated": "2026-12-29T12:56:54Z",
-   "age_hours": 0.01,
+   "updated": "2026-12-29T12:58:53Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
@@ -19,8 +19,8 @@
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2026-12-29T12:56:59Z",
-   "age_hours": 0.01,
+   "updated": "2026-12-29T12:58:57Z",
+   "age_hours": 0.0,
    "stale_after_hours": 1,
    "stale": false,
    "failed_parts": {},
@@ -29,8 +29,8 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2026-12-29T12:57:03Z",
-   "age_hours": 0.01,
+   "updated": "2026-12-29T12:59:04Z",
+   "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
    "failed_parts": {},
@@ -40,7 +40,7 @@
   },
   "treasury_rates": {
    "updated": "2026-12-29T12:21:52Z",
-   "age_hours": 0.6,
+   "age_hours": 0.62,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -48,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2026-12-29T04:48:27Z",
-   "age_hours": 8.15,
+   "age_hours": 8.18,
    "stale_after_hours": 30,
    "stale": false,
    "failed_parts": {},
@@ -56,15 +56,15 @@
   },
   "paper_trading": {
    "updated": "2026-12-29T04:38:55+00:00",
-   "age_hours": 8.31,
+   "age_hours": 8.34,
    "stale_after_hours": 30,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2026-12-29T12:56:59Z",
-   "age_hours": 0.01,
+   "updated": "2026-12-29T12:59:01Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
@@ -77,22 +77,22 @@
  },
  "workflows": {
   "Caesar's voice": {
-   "last": "skipped",
-   "at": "2026-12-29T12:57:14Z",
-   "failures_in_last_100": 0,
-   "runs_in_last_100": 49
-  },
-  "Live market refresh": {
    "last": "success",
-   "at": "2026-12-29T12:57:11Z",
+   "at": "2026-12-29T12:58:58Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 47
+   "runs_in_last_100": 50
   },
   "Refresh signals and dashboard": {
    "last": "success",
-   "at": "2026-12-29T12:31:32Z",
+   "at": "2026-12-29T12:58:09Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 1
+   "runs_in_last_100": 2
+  },
+  "Live market refresh": {
+   "last": "success",
+   "at": "2026-12-29T12:57:56Z",
+   "failures_in_last_100": 0,
+   "runs_in_last_100": 46
   },
   "Refresh SEC insider data": {
    "last": "success",
