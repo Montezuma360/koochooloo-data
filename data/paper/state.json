@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 87,
+ "runs": 88,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -927,7 +927,8 @@
     "OWLS": "2026-12-29",
     "DOLE": "2026-12-29",
     "TPYTX": "2026-12-29",
-    "CLDI": "2026-12-29"
+    "CLDI": "2026-12-29",
+    "BY": "2026-12-30"
    },
    "events": [
     {
@@ -2209,7 +2210,7 @@
      "stop_pct": 0.0644,
      "industry": null,
      "rsi": 31.9,
-     "last_value": 2193.8143429674546
+     "last_value": 2206.156465102964
     },
     {
      "sym": "CVS",
@@ -2941,7 +2942,8 @@
     "PRLD": "2026-12-24",
     "MITT": "2026-12-29",
     "CLDI": "2026-12-29",
-    "GEMI": "2026-12-29"
+    "GEMI": "2026-12-29",
+    "MDXG": "2026-12-30"
    },
    "events": [
     {
@@ -4100,11 +4102,11 @@
     ],
     [
      "2026-12-28",
-     101800.22
+     101812.56
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -0.54,
+   "drawdown_pct": -0.52,
    "paused": false
   },
   "congress_cluster3": {
@@ -5559,7 +5561,8 @@
     "PPG": "2026-12-23",
     "CHD": "2026-12-23",
     "CARR": "2026-12-23",
-    "IWB": "2026-12-23"
+    "IWB": "2026-12-23",
+    "XMHQ": "2026-12-30"
    },
    "events": [
     {
@@ -5856,7 +5859,7 @@
      "stop_pct": 0.0677,
      "industry": "00",
      "rsi": 51.0,
-     "last_value": 1917.5374566702826
+     "last_value": 1915.8074780878894
     },
     {
      "sym": "APLD",
@@ -6374,7 +6377,7 @@
      "stop_pct": 0.1256,
      "industry": "34",
      "rsi": 63.8,
-     "last_value": 1971.1234010254102
+     "last_value": 1922.4028547813407
     },
     {
      "sym": "LIF",
@@ -6491,6 +6494,24 @@
      "signal": "2026-12-29",
      "event": "2026-12-29",
      "note": "score 9: 4 politicians bought (~$177,000, last filed 2026-12-22); top gainer today: +3.8%"
+    },
+    {
+     "sym": "MITT",
+     "signal": "2026-12-30",
+     "event": "2026-12-30",
+     "note": "score 10: 2 insiders bought $1,240,756 in 30 days (last 2026-12-29); CEO and President Durkin Thomas bought $448,000 on 2026-12-29"
+    },
+    {
+     "sym": "APP",
+     "signal": "2026-12-30",
+     "event": "2026-12-30",
+     "note": "score 10: 5 politicians bought (~$131,000, last filed 2026-12-22)"
+    },
+    {
+     "sym": "XIVYX",
+     "signal": "2026-12-30",
+     "event": "2026-12-30",
+     "note": "score 8: 2 insiders bought $170,774 in 30 days (last 2026-12-16); Director O'Neil Brian Stephen bought $170,673 on 2026-12-16"
     }
    ],
    "closed": [
@@ -7677,7 +7698,10 @@
     "BNC": "2026-12-29",
     "TPYTX": "2026-12-29",
     "OWLS": "2026-12-29",
-    "LRCX": "2026-12-29"
+    "LRCX": "2026-12-29",
+    "MITT": "2026-12-30",
+    "APP": "2026-12-30",
+    "XIVYX": "2026-12-30"
    },
    "events": [
     {
@@ -8836,11 +8860,11 @@
     ],
     [
      "2026-12-28",
-     100815.32
+     100764.86
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -0.45,
+   "drawdown_pct": -0.5,
    "paused": false
   },
   "spy_benchmark": {
@@ -9108,7 +9132,7 @@
      "stop_pct": 0.0644,
      "industry": null,
      "rsi": 31.9,
-     "last_value": 2174.347510034633
+     "last_value": 2186.5801142292016
     },
     {
      "sym": "PMN",
@@ -9472,7 +9496,7 @@
      "stop_pct": 0.1654,
      "industry": null,
      "rsi": 41.5,
-     "last_value": 2137.65845824511
+     "last_value": 2112.3107533780517
     },
     {
      "sym": "SRTS",
@@ -9584,7 +9608,7 @@
      "stop_pct": 0.1502,
      "industry": null,
      "rsi": 31.2,
-     "last_value": 2189.490948525313
+     "last_value": 2173.168758304267
     },
     {
      "sym": "PICS",
@@ -9741,7 +9765,14 @@
      "last_value": 2771.932193178704
     }
    ],
-   "pending": [],
+   "pending": [
+    {
+     "sym": "MITT",
+     "signal": "2026-12-30",
+     "event": "2026-12-29",
+     "note": "2 insiders each bought $25k+ within 30 days"
+    }
+   ],
    "closed": [],
    "seen": {
     "BBT": "2026-11-02",
@@ -10021,7 +10052,8 @@
     "RCT": "2026-12-24",
     "ESOA": "2026-12-24",
     "PRLD": "2026-12-24",
-    "CLDI": "2026-12-29"
+    "CLDI": "2026-12-29",
+    "MITT": "2026-12-30"
    },
    "events": [
     {
@@ -11180,11 +11212,11 @@
     ],
     [
      "2026-12-28",
-     103030.15
+     103000.71
     ]
    ],
    "started": "2026-11-02",
-   "drawdown_pct": -0.0,
+   "drawdown_pct": -0.03,
    "paused": false
   },
   "research_setup": {
@@ -11652,7 +11684,7 @@
      "stop_pct": 0.1256,
      "industry": "34",
      "rsi": 63.8,
-     "last_value": 2004.99663952982
+     "last_value": 1955.4388434808266
     },
     {
      "sym": "VRA",
@@ -11669,7 +11701,14 @@
      "last_value": 2033.1583283849761
     }
    ],
-   "pending": [],
+   "pending": [
+    {
+     "sym": "MITT",
+     "signal": "2026-12-30",
+     "event": "2026-12-29",
+     "note": "research setup: 2 insiders bought $1,240,756 in total within 30 days (Durkin Thomas, Smith Nicholas P); 2 officers or directors each bought $25k+"
+    }
+   ],
    "closed": [],
    "seen": {
     "IMSR": "2026-11-04",
@@ -11743,7 +11782,8 @@
     "IE": "2026-12-23",
     "VRA": "2026-12-23",
     "PRLD": "2026-12-24",
-    "FBLG": "2026-12-24"
+    "FBLG": "2026-12-24",
+    "MITT": "2026-12-30"
    },
    "events": [
     {
@@ -12180,11 +12220,11 @@
     ],
     [
      "2026-12-28",
-     100845.43
+     100795.87
     ]
    ],
    "started": "2026-11-04",
-   "drawdown_pct": -0.9,
+   "drawdown_pct": -0.95,
    "paused": false
   },
   "research_setup_trend": {
@@ -12459,7 +12499,14 @@
      "last_value": 2053.052317178424
     }
    ],
-   "pending": [],
+   "pending": [
+    {
+     "sym": "MITT",
+     "signal": "2026-12-30",
+     "event": "2026-12-29",
+     "note": "research setup: 2 insiders bought $1,240,756 in total within 30 days (Durkin Thomas, Smith Nicholas P); 2 officers or directors each bought $25k+"
+    }
+   ],
    "closed": [],
    "seen": {
     "IMSR": "2026-11-04",
@@ -12533,7 +12580,8 @@
     "IE": "2026-12-23",
     "VRA": "2026-12-23",
     "PRLD": "2026-12-24",
-    "FBLG": "2026-12-24"
+    "FBLG": "2026-12-24",
+    "MITT": "2026-12-30"
    },
    "events": [
     {
@@ -12978,7 +13026,7 @@
    "paused": false
   }
  },
- "updated": "2026-12-29T04:38:55+00:00",
+ "updated": "2026-12-30T02:14:05+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
@@ -15103,6 +15151,18 @@
   "TPYTX": {
    "sic": null,
    "name": "unknown"
+  },
+  "XIVYX": {
+   "sic": null,
+   "name": "unknown"
+  },
+  "MITT": {
+   "sic": "67",
+   "name": "Real Estate Investment Trusts"
+  },
+  "APP": {
+   "sic": "73",
+   "name": "Services-Computer Programming, Data Processing, Etc."
   }
  }
 }
