@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-30T09:08:16Z",
+ "updated": "2026-12-30T09:09:24Z",
  "market_open": false,
  "failed": {
+  "onchain": "URLError: <urlopen error [Errno 101] Network is unreachable>",
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
  },
  "sources": {
@@ -13,10 +14,10 @@
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2026-12-30T09:08:16Z",
+   "last_try": "2026-12-30T09:09:24Z",
    "result": "3 perpetuals",
-   "last_ok": "2026-12-30T09:08:16Z",
-   "seconds": 0.3,
+   "last_ok": "2026-12-30T09:09:24Z",
+   "seconds": 0.2,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
@@ -27,11 +28,12 @@
    "every_minutes": 60
   },
   "onchain": {
-   "last_try": "2026-12-30T09:08:16Z",
+   "last_try": "2026-12-30T09:09:24Z",
    "result": "block 982283, 1 sat/vB",
-   "last_ok": "2026-12-30T09:08:16Z",
-   "seconds": 2.9,
-   "every_minutes": 5
+   "last_ok": "2026-12-30T09:03:20Z",
+   "seconds": 642.8,
+   "every_minutes": 5,
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "onchain_daily": {
    "last_try": "2026-12-30T03:34:59Z",
@@ -41,9 +43,9 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2026-12-30T09:08:16Z",
+   "last_try": "2026-12-30T09:09:24Z",
    "result": "30 quotes",
-   "last_ok": "2026-12-30T09:08:16Z",
+   "last_ok": "2026-12-30T09:09:24Z",
    "seconds": 1.0,
    "every_minutes": 1
   },
@@ -69,17 +71,17 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2026-12-30T09:08:16Z",
+   "last_try": "2026-12-30T09:09:24Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2026-12-30T09:08:16Z",
-   "seconds": 2.1,
+   "last_ok": "2026-12-30T09:09:24Z",
+   "seconds": 1.9,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2026-12-30T09:08:16Z",
+   "last_try": "2026-12-30T09:09:24Z",
    "result": "20 new filings (0 with a red flag)",
-   "last_ok": "2026-12-30T09:08:16Z",
-   "seconds": 1.6,
+   "last_ok": "2026-12-30T09:09:24Z",
+   "seconds": 3.2,
    "every_minutes": 2
   },
   "options": {
@@ -126,9 +128,9 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2026-12-30T09:08:16Z",
-   "result": "BTC 48773.65, ETH 1577.15, SOL 60.64 from 3 exchanges",
-   "last_ok": "2026-12-30T09:08:16Z",
+   "last_try": "2026-12-30T09:09:24Z",
+   "result": "BTC 48727.56, ETH 1574.78, SOL 60.59 from 3 exchanges",
+   "last_ok": "2026-12-30T09:09:24Z",
    "seconds": 0.7,
    "every_minutes": 1
   }
