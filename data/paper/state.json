@@ -1,6 +1,6 @@
 {
  "created": "2026-11-01T23:04:15+00:00",
- "runs": 89,
+ "runs": 90,
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -708,7 +708,14 @@
      "last_value": 1864.9692414981794
     }
    ],
-   "pending": [],
+   "pending": [
+    {
+     "sym": "RCG",
+     "signal": "2026-12-31",
+     "event": "2026-12-29",
+     "note": "3 insiders bought within 30 days"
+    }
+   ],
    "closed": [],
    "seen": {
     "BBT": "2026-11-02",
@@ -928,7 +935,8 @@
     "DOLE": "2026-12-29",
     "TPYTX": "2026-12-29",
     "CLDI": "2026-12-29",
-    "BY": "2026-12-30"
+    "BY": "2026-12-30",
+    "RCG": "2026-12-31"
    },
    "events": [
     {
@@ -2214,7 +2222,7 @@
      "stop_pct": 0.0644,
      "industry": null,
      "rsi": 31.9,
-     "last_value": 2206.156465102964
+     "last_value": 2237.011770441737
     },
     {
      "sym": "CVS",
@@ -2609,10 +2617,17 @@
      "last_value": 2159.1981778959193
     }
    ],
-   "pending": [],
+   "pending": [
+    {
+     "sym": "VRNO",
+     "signal": "2026-12-31",
+     "event": "2026-12-29",
+     "note": "Archos George Peter (CEO, President) bought $1,110,000"
+    }
+   ],
    "closed": [],
    "seen": {
-    "RAPP": "2026-11-01",
+    "RAPP": "2026-12-31",
     "LSTR": "2026-11-02",
     "ATEC": "2026-11-02",
     "ENPH": "2026-11-02",
@@ -2947,7 +2962,9 @@
     "MITT": "2026-12-29",
     "CLDI": "2026-12-29",
     "GEMI": "2026-12-29",
-    "MDXG": "2026-12-30"
+    "MDXG": "2026-12-30",
+    "VRNO": "2026-12-31",
+    "STRL": "2026-12-31"
    },
    "events": [
     {
@@ -4110,11 +4127,11 @@
     ],
     [
      "2026-12-29",
-     101592.99
+     101623.84
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -0.74,
+   "drawdown_pct": -0.71,
    "paused": false
   },
   "congress_cluster3": {
@@ -4770,46 +4787,46 @@
    "pending": [],
    "closed": [],
    "seen": {
-    "T": "2026-11-01",
+    "T": "2026-12-31",
     "CSCO": "2026-11-01",
-    "TSM": "2026-11-01",
-    "NVDA": "2026-11-01",
+    "TSM": "2026-12-31",
+    "NVDA": "2026-12-31",
     "BRK.B": "2026-11-01",
-    "ACN": "2026-11-01",
-    "MSFT": "2026-11-01",
-    "ZTS": "2026-11-01",
-    "VZ": "2026-11-01",
-    "APP": "2026-11-01",
-    "ABT": "2026-11-01",
+    "ACN": "2026-12-31",
+    "MSFT": "2026-12-31",
+    "ZTS": "2026-12-31",
+    "VZ": "2026-12-31",
+    "APP": "2026-12-31",
+    "ABT": "2026-12-31",
     "MRNA": "2026-11-01",
     "PODD": "2026-11-01",
-    "PG": "2026-11-01",
-    "META": "2026-11-01",
-    "ORCL": "2026-11-01",
-    "MCD": "2026-11-01",
-    "AVGO": "2026-11-01",
-    "CVX": "2026-11-01",
-    "PLTR": "2026-11-01",
-    "NFLX": "2026-11-01",
-    "WMT": "2026-11-01",
-    "GOOGL": "2026-11-01",
-    "NOW": "2026-11-01",
-    "CRM": "2026-11-01",
-    "PEP": "2026-11-01",
+    "PG": "2026-12-31",
+    "META": "2026-12-31",
+    "ORCL": "2026-12-31",
+    "MCD": "2026-12-31",
+    "AVGO": "2026-12-31",
+    "CVX": "2026-12-31",
+    "PLTR": "2026-12-31",
+    "NFLX": "2026-12-31",
+    "WMT": "2026-12-31",
+    "GOOGL": "2026-12-31",
+    "NOW": "2026-12-31",
+    "CRM": "2026-12-31",
+    "PEP": "2026-12-31",
     "LIN": "2026-11-01",
-    "WFC": "2026-11-01",
-    "JNJ": "2026-11-01",
-    "IBM": "2026-11-01",
-    "AMD": "2026-11-01",
-    "HD": "2026-11-01",
+    "WFC": "2026-12-31",
+    "JNJ": "2026-12-31",
+    "IBM": "2026-12-31",
+    "AMD": "2026-12-31",
+    "HD": "2026-12-31",
     "SNOW": "2026-11-01",
     "GS": "2026-11-01",
     "AMGN": "2026-11-01",
-    "AAPL": "2026-11-01",
-    "JPM": "2026-11-01",
+    "AAPL": "2026-12-31",
+    "JPM": "2026-12-31",
     "INTU": "2026-11-01",
-    "AMAT": "2026-11-01",
-    "CRWD": "2026-11-01",
+    "AMAT": "2026-12-31",
+    "CRWD": "2026-12-31",
     "PYPL": "2026-11-01",
     "LLY": "2026-11-12",
     "CMS": "2026-11-19",
@@ -5435,12 +5452,12 @@
    "closed": [],
    "seen": {
     "VVV": "2026-11-01",
-    "MSFT": "2026-11-01",
+    "MSFT": "2026-12-31",
     "ZTS": "2026-11-01",
     "STZ": "2026-11-01",
     "CMCSA": "2026-11-01",
-    "MCD": "2026-11-01",
-    "NVDA": "2026-11-01",
+    "MCD": "2026-12-31",
+    "NVDA": "2026-12-31",
     "EOG": "2026-11-01",
     "CEG": "2026-11-01",
     "MA": "2026-11-01",
@@ -5463,8 +5480,8 @@
     "ABT": "2026-11-01",
     "COP": "2026-11-01",
     "META": "2026-11-01",
-    "GOOGL": "2026-11-01",
-    "AMZN": "2026-11-01",
+    "GOOGL": "2026-12-31",
+    "AMZN": "2026-12-31",
     "AXP": "2026-11-01",
     "BNS": "2026-11-01",
     "TFC": "2026-11-01",
@@ -5493,8 +5510,8 @@
     "CRL": "2026-11-01",
     "ANET": "2026-11-01",
     "NOW": "2026-11-01",
-    "TSLA": "2026-11-01",
-    "COST": "2026-11-01",
+    "TSLA": "2026-12-31",
+    "COST": "2026-12-31",
     "LII": "2026-11-01",
     "DPZ": "2026-11-01",
     "KMB": "2026-11-01",
@@ -5522,12 +5539,12 @@
     "ZBRA": "2026-11-01",
     "TYL": "2026-11-01",
     "FTNT": "2026-11-01",
-    "ISRG": "2026-11-01",
+    "ISRG": "2026-12-31",
     "PEG": "2026-11-01",
     "ADSK": "2026-11-01",
     "HONA": "2026-11-01",
     "VST": "2026-11-01",
-    "BSX": "2026-11-01",
+    "BSX": "2026-12-31",
     "COHR": "2026-11-01",
     "INVH": "2026-11-01",
     "MRVL": "2026-11-01",
@@ -5539,7 +5556,7 @@
     "RSG": "2026-11-01",
     "CTAS": "2026-11-01",
     "QCOM": "2026-11-01",
-    "IBM": "2026-11-01",
+    "IBM": "2026-12-31",
     "GS": "2026-11-01",
     "MCK": "2026-11-01",
     "ACN": "2026-11-01",
@@ -5847,7 +5864,7 @@
      "stop_pct": 0.0677,
      "industry": "00",
      "rsi": 51.0,
-     "last_value": 1915.8074780878894
+     "last_value": 1900.9294246992797
     },
     {
      "sym": "APLD",
@@ -6113,7 +6130,7 @@
      "stop_pct": 0.1282,
      "industry": null,
      "rsi": 44.6,
-     "last_value": 2032.2626667369707
+     "last_value": 2052.384060279639
     },
     {
      "sym": "CLF",
@@ -6365,7 +6382,7 @@
      "stop_pct": 0.1256,
      "industry": "34",
      "rsi": 63.8,
-     "last_value": 1922.4028547813407
+     "last_value": 1928.2726975942924
     },
     {
      "sym": "LIF",
@@ -6500,6 +6517,78 @@
      "signal": "2026-12-30",
      "event": "2026-12-30",
      "note": "score 8: 2 insiders bought $170,774 in 30 days (last 2026-12-16); Director O'Neil Brian Stephen bought $170,673 on 2026-12-16"
+    },
+    {
+     "sym": "KYMR",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 14: Director BAKER BROS. ADVISORS LP bought $5,597,813 on 2026-12-29; Director BAKER BROS. ADVISORS LP bought $394,574 on 2026-12-29"
+    },
+    {
+     "sym": "NVDA",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 14: 7 politicians bought (~$547,000, last filed 2026-12-22); heavy trading today: -2.5%"
+    },
+    {
+     "sym": "MSFT",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 12: 6 politicians bought (~$1,831,000, last filed 2026-12-22); heavy trading today: +0.1%"
+    },
+    {
+     "sym": "AVGO",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 12: 6 politicians bought (~$168,000, last filed 2026-12-22); heavy trading today: -1.1%"
+    },
+    {
+     "sym": "FUND",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 10: Director GEORGE W WHITNEY bought $2,121,840 on 2026-12-29; Director GEORGE W WHITNEY bought $216,967 on 2026-12-29"
+    },
+    {
+     "sym": "RCG",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 9: 3 insiders bought $80 in 30 days (last 2026-12-29)"
+    },
+    {
+     "sym": "CRWD",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 9: 4 politicians bought (~$64,500, last filed 2026-12-22); top gainer today: +3.4%"
+    },
+    {
+     "sym": "LEE",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 8: 2 insiders bought $1,109,431 in 30 days (last 2026-12-29); 10% owner Quint Digital Ltd bought $308,860 on 2026-12-29"
+    },
+    {
+     "sym": "ORCL",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 8: 4 politicians bought (~$486,500, last filed 2026-12-22); heavy trading today: -1.6%"
+    },
+    {
+     "sym": "AAPL",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 8: 4 politicians bought (~$448,000, last filed 2026-12-22); heavy trading today: -1.0%"
+    },
+    {
+     "sym": "TSLA",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 8: 4 politicians bought (~$410,500, last filed 2026-12-22); heavy trading today: +0.9%"
+    },
+    {
+     "sym": "PEP",
+     "signal": "2026-12-31",
+     "event": "2026-12-31",
+     "note": "score 8: 4 politicians bought (~$395,000, last filed 2026-12-22)"
     }
    ],
    "closed": [
@@ -7389,12 +7478,12 @@
     }
    ],
    "seen": {
-    "MSFT": "2026-11-01",
+    "MSFT": "2026-12-31",
     "ACN": "2026-11-01",
-    "NVDA": "2026-11-01",
+    "NVDA": "2026-12-31",
     "NFLX": "2026-11-01",
     "PG": "2026-11-01",
-    "AVGO": "2026-11-01",
+    "AVGO": "2026-12-31",
     "BRK.B": "2026-11-01",
     "HD": "2026-11-01",
     "CSCO": "2026-11-01",
@@ -7723,7 +7812,16 @@
     "LRCX": "2026-12-29",
     "MITT": "2026-12-30",
     "APP": "2026-12-30",
-    "XIVYX": "2026-12-30"
+    "XIVYX": "2026-12-30",
+    "KYMR": "2026-12-31",
+    "FUND": "2026-12-31",
+    "RCG": "2026-12-31",
+    "CRWD": "2026-12-31",
+    "LEE": "2026-12-31",
+    "ORCL": "2026-12-31",
+    "AAPL": "2026-12-31",
+    "TSLA": "2026-12-31",
+    "PEP": "2026-12-31"
    },
    "events": [
     {
@@ -8886,11 +8984,11 @@
     ],
     [
      "2026-12-29",
-     100239.35
+     100250.46
     ]
    ],
    "started": "2026-11-01",
-   "drawdown_pct": -1.02,
+   "drawdown_pct": -1.01,
    "paused": false
   },
   "spy_benchmark": {
@@ -9162,7 +9260,7 @@
      "stop_pct": 0.0644,
      "industry": null,
      "rsi": 31.9,
-     "last_value": 2186.5801142292016
+     "last_value": 2217.1616247156226
     },
     {
      "sym": "PMN",
@@ -9526,7 +9624,7 @@
      "stop_pct": 0.1654,
      "industry": null,
      "rsi": 41.5,
-     "last_value": 2112.3107533780517
+     "last_value": 2070.0645785996207
     },
     {
      "sym": "SRTS",
@@ -9638,7 +9736,7 @@
      "stop_pct": 0.1502,
      "industry": null,
      "rsi": 31.2,
-     "last_value": 2173.168758304267
+     "last_value": 2195.553486487221
     },
     {
      "sym": "PICS",
@@ -11246,11 +11344,11 @@
     ],
     [
      "2026-12-29",
-     102616.44
+     102627.16
     ]
    ],
    "started": "2026-11-02",
-   "drawdown_pct": -0.37,
+   "drawdown_pct": -0.36,
    "paused": false
   },
   "research_setup": {
@@ -11718,7 +11816,7 @@
      "stop_pct": 0.1256,
      "industry": "34",
      "rsi": 63.8,
-     "last_value": 1955.4388434808266
+     "last_value": 1961.4095580025116
     },
     {
      "sym": "VRA",
@@ -12258,11 +12356,11 @@
     ],
     [
      "2026-12-29",
-     100761.78
+     100767.75
     ]
    ],
    "started": "2026-11-04",
-   "drawdown_pct": -0.98,
+   "drawdown_pct": -0.97,
    "paused": false
   },
   "research_setup_trend": {
@@ -13068,7 +13166,7 @@
    "paused": false
   }
  },
- "updated": "2026-12-30T03:30:50+00:00",
+ "updated": "2026-12-31T01:56:24+00:00",
  "sic": {
   "NVDA": {
    "sic": "36",
@@ -15205,6 +15303,30 @@
   "APP": {
    "sic": "73",
    "name": "Services-Computer Programming, Data Processing, Etc."
+  },
+  "LEE": {
+   "sic": "27",
+   "name": "Newspapers: Publishing or  Publishing & Printing"
+  },
+  "FUND": {
+   "sic": "00",
+   "name": ""
+  },
+  "RCG": {
+   "sic": null,
+   "name": ""
+  },
+  "VRNO": {
+   "sic": "01",
+   "name": "Agricultural Production-Crops"
+  },
+  "KYMR": {
+   "sic": "28",
+   "name": "Biological Products, (No Diagnostic Substances)"
+  },
+  "CRWD": {
+   "sic": "73",
+   "name": "Services-Prepackaged Software"
   }
  }
 }
