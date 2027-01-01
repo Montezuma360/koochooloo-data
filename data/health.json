@@ -1,35 +1,35 @@
 {
- "updated": "2027-01-01T17:34:32Z",
+ "updated": "2027-01-01T17:35:07Z",
  "healthy": false,
  "problems": [
-  "intelligence: 2 part(s) failed"
+  "intelligence: 1 part(s) failed"
  ],
  "market_open": true,
  "warnings": [],
  "repo_size_mb": 200.5,
  "feeds": {
   "prices": {
-   "updated": "2027-01-01T17:33:58Z",
-   "age_hours": 0.01,
+   "updated": "2027-01-01T17:34:57Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
    "ok": true,
    "target_minutes_when_market_open": 3,
-   "on_target": false
+   "on_target": true
   },
   "sec_insiders": {
-   "updated": "2027-01-01T17:34:03Z",
-   "age_hours": 0.01,
+   "updated": "2027-01-01T17:35:01Z",
+   "age_hours": 0.0,
    "stale_after_hours": 1,
    "stale": false,
    "failed_parts": {},
    "ok": true,
    "target_minutes_when_market_open": 3,
-   "on_target": false
+   "on_target": true
   },
   "signals": {
-   "updated": "2027-01-01T17:34:31Z",
+   "updated": "2027-01-01T17:35:07Z",
    "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
@@ -40,7 +40,7 @@
   },
   "treasury_rates": {
    "updated": "2027-01-01T17:18:33Z",
-   "age_hours": 0.27,
+   "age_hours": 0.28,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -56,36 +56,35 @@
   },
   "paper_trading": {
    "updated": "2027-01-01T03:48:36+00:00",
-   "age_hours": 13.77,
+   "age_hours": 13.78,
    "stale_after_hours": 30,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2027-01-01T17:34:27Z",
+   "updated": "2027-01-01T17:35:02Z",
    "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
-    "onchain": "URLError: <urlopen error [Errno 101] Network is unreachable>",
     "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
    },
    "ok": false,
    "target_minutes_when_market_open": 3,
-   "on_target": false
+   "on_target": true
   }
  },
  "workflows": {
   "Caesar's voice": {
    "last": "skipped",
-   "at": "2027-01-01T17:33:46Z",
+   "at": "2027-01-01T17:34:44Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 50
+   "runs_in_last_100": 51
   },
   "Live market refresh": {
-   "last": "cancelled",
-   "at": "2027-01-01T17:33:13Z",
+   "last": "success",
+   "at": "2027-01-01T17:34:42Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 48
   }
