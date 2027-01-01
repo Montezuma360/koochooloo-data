@@ -1107,3 +1107,8 @@ date,strategy,symbol,decision,rsi,reason
 2026-12-31,terminal_top_signals,TPYTX,NO_TRADE,48.0,penny stock or too thinly traded (under $1 or under $1M a day)
 2026-12-31,terminal_top_signals,OWLS,NO_TRADE,27.5,penny stock or too thinly traded (under $1 or under $1M a day)
 2026-12-31,terminal_top_signals,LRCX,TRADE,43.3,"score 9: 4 politicians bought (~$177,000, last filed 2026-12-22); top gainer today: +3.8%. Bought $1,981 (2.0% of the portfolio, the 2% cap) at the 2026-12-30 open, 181.57; RSI 43 is neutral"
+2027-01-01,terminal_top_signals,MITT,TRADE,56.1,"score 10: 2 insiders bought $1,240,756 in 30 days (last 2026-12-29); CEO and President Durkin Thomas bought $448,000 on 2026-12-29. Bought $1,955 (2.0% of the portfolio, the 2% cap) at the 2026-12-31 open, 4.30; RSI 56 is neutral"
+2027-01-01,terminal_top_signals,APP,TRADE,69.0,"score 10: 5 politicians bought (~$131,000, last filed 2026-12-22). Bought $1,955 (2.0% of the portfolio, the 2% cap) at the 2026-12-31 open, 489.83; RSI 69 is neutral"
+2027-01-01,insider_cluster2_smallcap,MITT,NO_TRADE,56.1,all 50 slots are full
+2027-01-01,research_setup,MITT,TRADE,56.1,"research setup: 2 insiders bought $1,240,756 in total within 30 days (Durkin Thomas, Smith Nicholas P); 2 officers or directors each bought $25k+. Bought $1,976 (2.0% of the portfolio, the 2% cap) at the 2026-12-31 open, 4.30; RSI 56 is neutral"
+2027-01-01,research_setup_trend,MITT,NO_TRADE,56.1,"trend brake: the S&P 500 (730) is below its 200-day average (734), so no new entries"
