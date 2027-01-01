@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T03:42:01+00:00",
+ "updated": "2027-01-01T02:07:33+00:00",
  "priced_to": "2026-12-30",
  "rules": "Each strategy starts with $100,000 and follows fixed rules:\n- A signal counts from the first run that sees it, and only if it is at most 4 days old (no hindsight).\n- Orders fill at the open of the next trading day after the signal; sells happen at the close once the holding period ends.\n- Costs per side: 0.15% for stocks priced $10+, 0.40% below $10. Stocks under $1 or trading under $1M a day are skipped.\n- 50 equal slots of 2% per strategy, so no single trade can lose more than 2% of the portfolio. A volatility size (0.5x-1.5x) and a stop-loss distance (2.5x average daily range, 6-25%) are recorded\n  for every position but NOT applied: in round 3 research the stop-loss halved returns in both test periods, and volatility\n  sizing cut returns by more than it cut risk. Switch on with USE_STOP / USE_VOL_SIZE if later research says otherwise.\n- No new entries while a strategy is 15%+ below its own peak value, or while markets are stressed (VIX above 30, or high-yield credit spreads up 1+ point in a month).\n- At most 4 positions in the same industry (SEC 2-digit SIC code) per strategy.\n- Trading rules: only at regular-session prices (9:30 open, 4:00 close ET); no new trade when RSI(14) is above 70 (overbought) or\n  below 30 (oversold) unless there is a strong contrarian reason (insiders buying their own stock after a fall); when the\n  data is in doubt (stale feeds or too little price history) the default is NO_TRADE. Every decision is logged with its\n  reason in plain language in data/paper/decisions.csv.\n- Two strategies were added on 4 Nov 2026 and follow every rule above: \"research_setup\" (smaller company, 2+ insiders at $25k+, cash flow above\n  profit) and \"research_setup_trend\" (the same, but no new entries while the S&P 500 is below its 200-day average). The older strategies are unchanged.\n- Goal: beat the S&P 500 by the largest possible margin after costs, and turn a virtual GBP 100 into GBP 10,000. Strategies\n  are ranked by their margin over the S&P 500; summary.json \"goal\" shows what GBP 100 has become in each and how long\n  GBP 10,000 would take at the live pace (after 90 days) and at the paces measured in research.\nWrites data/paper/state.json, data/paper/summary.json, data/paper/decisions.csv and appends closed trades to data/paper/trades.csv.",
  "market_stress": false,
- "market_note": "calm (VIX 15.43, high-yield spread 3.52)",
+ "market_note": "calm (VIX 15.55, high-yield spread 3.51)",
  "strategies": {
   "insider_cluster3": {
    "label": "3+ company insiders buy the same stock within 30 days",
@@ -624,7 +624,10 @@
    "trades_measured": 50,
    "trades_beating_spy_pct": 50.0,
    "pending": [
-    "RCG"
+    "RCG",
+    "BORR",
+    "WVVI",
+    "GAM"
    ],
    "closed_trades": 0,
    "win_pct": null,
@@ -884,12 +887,12 @@
    "label": "A director or officer buys $250k+ on the open market",
    "hold_days": 60,
    "started": "2026-11-01",
-   "value": 100172.03,
+   "value": 100151.97,
    "paused": false,
-   "drawdown_pct": -2.13,
+   "drawdown_pct": -2.15,
    "max_drawdown_pct": -10.09,
    "stops_hit": 0,
-   "return_pct": 0.17,
+   "return_pct": 0.15,
    "cash": 0.0,
    "open": [
     {
@@ -1147,11 +1150,11 @@
     {
      "symbol": "KYN",
      "since": "2026-11-09",
-     "value": 2237.01,
-     "return_pct": 10.81,
+     "value": 2216.96,
+     "return_pct": 9.82,
      "why": "Baker James C (President) bought $331,085",
      "spy_same_days_pct": -1.34,
-     "excess_pct": 12.15,
+     "excess_pct": 11.16,
      "size_x": 1.0,
      "stop_pct": 6.4,
      "industry": ""
@@ -1494,12 +1497,16 @@
     }
    ],
    "invested_pct": 100.0,
-   "open_excess_pct": 5.45,
-   "skill_vs_spy_pct": 3.04,
+   "open_excess_pct": 5.42,
+   "skill_vs_spy_pct": 3.02,
    "trades_measured": 50,
    "trades_beating_spy_pct": 60.0,
    "pending": [
-    "VRNO"
+    "VRNO",
+    "BPRE",
+    "NESR",
+    "BORR",
+    "FUND"
    ],
    "closed_trades": 0,
    "win_pct": null,
@@ -1670,7 +1677,7 @@
     ],
     [
      "2026-12-30",
-     100172.03
+     100151.97
     ]
    ],
    "events": [
@@ -1750,8 +1757,8 @@
      "what": "NO_TRADE: all 50 slots are full"
     }
    ],
-   "margin_vs_spy_pct": 3.93,
-   "gbp100_now": 100.17,
+   "margin_vs_spy_pct": 3.91,
+   "gbp100_now": 100.15,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -1759,12 +1766,12 @@
    "label": "3+ members of Congress disclose buying the same stock within 60 days",
    "hold_days": 60,
    "started": "2026-11-01",
-   "value": 99683.63,
+   "value": 99696.87,
    "paused": false,
-   "drawdown_pct": -1.7,
+   "drawdown_pct": -1.69,
    "max_drawdown_pct": -1.96,
    "stops_hit": 0,
-   "return_pct": -0.32,
+   "return_pct": -0.3,
    "cash": 7188.42,
    "open": [
     {
@@ -2010,11 +2017,11 @@
     {
      "symbol": "STX",
      "since": "2026-12-28",
-     "value": 2088.66,
-     "return_pct": 3.1,
+     "value": 2101.89,
+     "return_pct": 3.76,
      "why": "3 members bought within 60 days",
      "spy_same_days_pct": -0.94,
-     "excess_pct": 4.05,
+     "excess_pct": 4.7,
      "size_x": 1.0,
      "stop_pct": 14.8,
      "industry": "Computer Storage Devices"
@@ -2321,8 +2328,8 @@
     }
    ],
    "invested_pct": 92.8,
-   "open_excess_pct": -0.07,
-   "skill_vs_spy_pct": -0.21,
+   "open_excess_pct": -0.05,
+   "skill_vs_spy_pct": -0.19,
    "trades_measured": 46,
    "trades_beating_spy_pct": 32.6,
    "pending": [],
@@ -2495,7 +2502,7 @@
     ],
     [
      "2026-12-30",
-     99683.63
+     99696.87
     ]
    ],
    "events": [
@@ -2575,8 +2582,8 @@
      "what": "TRADE: 3 members bought within 60 days. Bought $2,027 (2.0% of the portfolio, the 2% cap) at the 2026-12-28 open, 290.69; RSI 51 is neutral"
     }
    ],
-   "margin_vs_spy_pct": 3.44,
-   "gbp100_now": 99.68,
+   "margin_vs_spy_pct": 3.46,
+   "gbp100_now": 99.7,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -2884,13 +2891,13 @@
    "label": "The terminal's own signal score reaches 8+",
    "hold_days": 20,
    "started": "2026-11-01",
-   "value": 99013.81,
+   "value": 98895.68,
    "paused": false,
-   "drawdown_pct": -2.05,
+   "drawdown_pct": -2.35,
    "max_drawdown_pct": -10.44,
    "stops_hit": 0,
-   "return_pct": -0.99,
-   "cash": 5727.08,
+   "return_pct": -1.1,
+   "cash": 7599.94,
    "open": [
     {
      "symbol": "BKD",
@@ -2903,18 +2910,6 @@
      "size_x": 1.0,
      "stop_pct": 10.7,
      "industry": "Services-Nursing & Personal Care Facilities"
-    },
-    {
-     "symbol": "GAM",
-     "since": "2026-12-03",
-     "value": 1900.93,
-     "return_pct": -2.04,
-     "why": "score 11: 3 insiders bought $331,678 in 30 days (last 2026-12-01); Insider DAVIDSON SPENCER bought $220,000 on 2026-12-01",
-     "spy_same_days_pct": -0.15,
-     "excess_pct": -1.89,
-     "size_x": 1.0,
-     "stop_pct": 6.8,
-     "industry": ""
     },
     {
      "symbol": "APLD",
@@ -3135,11 +3130,11 @@
     {
      "symbol": "PNNT",
      "since": "2026-12-11",
-     "value": 2052.38,
-     "return_pct": 8.54,
+     "value": 2045.68,
+     "return_pct": 8.18,
      "why": "score 10: Chairman PENN ARTHUR H bought $145,460 on 2026-12-08; Chairman PENN ARTHUR H bought $172,506 on 2026-12-07",
      "spy_same_days_pct": 4.15,
-     "excess_pct": 4.39,
+     "excess_pct": 4.04,
      "size_x": 1.0,
      "stop_pct": 12.8,
      "industry": ""
@@ -3351,11 +3346,11 @@
     {
      "symbol": "EML",
      "since": "2026-12-21",
-     "value": 1928.27,
-     "return_pct": -2.64,
+     "value": 1844.92,
+     "return_pct": -6.85,
      "why": "score 12: 4 insiders bought $119,605 in 30 days (last 2026-12-16)",
      "spy_same_days_pct": -0.24,
-     "excess_pct": -2.4,
+     "excess_pct": -6.61,
      "size_x": 1.0,
      "stop_pct": 12.6,
      "industry": "Cutlery, Handtools & General Hardware"
@@ -3457,9 +3452,9 @@
      "industry": "Special Industry Machinery, NEC"
     }
    ],
-   "invested_pct": 94.2,
-   "open_excess_pct": 2.28,
-   "skill_vs_spy_pct": -0.1,
+   "invested_pct": 92.3,
+   "open_excess_pct": 2.27,
+   "skill_vs_spy_pct": -0.16,
    "trades_measured": 102,
    "trades_beating_spy_pct": 42.2,
    "pending": [
@@ -3477,31 +3472,24 @@
     "ORCL",
     "AAPL",
     "TSLA",
-    "PEP"
+    "PEP",
+    "TSM",
+    "BPRE",
+    "CRK",
+    "PML",
+    "BBT",
+    "WVVI",
+    "SPKLU",
+    "GABC",
+    "GOOG",
+    "ANT"
    ],
-   "closed_trades": 55,
-   "win_pct": 27.3,
-   "beat_spy_pct": 41.8,
+   "closed_trades": 56,
+   "win_pct": 26.8,
+   "beat_spy_pct": 41.1,
    "avg_return_pct": -3.09,
-   "avg_excess_pct": -0.86,
+   "avg_excess_pct": -0.9,
    "recent_trades": [
-    {
-     "strategy": "terminal_top_signals",
-     "symbol": "KYN",
-     "signal_date": "2026-11-06",
-     "entry_date": "2026-11-09",
-     "exit_date": "2026-12-07",
-     "entry": 13.1596,
-     "exit": 13.79,
-     "return_pct": 4.48,
-     "spy_return_pct": -2.8,
-     "excess_pct": 7.28,
-     "exit_reason": "held 20 days",
-     "size_x": 1.0,
-     "stop_pct": 6.4,
-     "industry": null,
-     "note": "score 8: 2 insiders bought $382,623 in 30 days (last 2026-11-05); President Baker James C bought $331,085 on 2026-11-05"
-    },
     {
      "strategy": "terminal_top_signals",
      "symbol": "OBIO",
@@ -3654,6 +3642,23 @@
      "stop_pct": 12.4,
      "industry": "13",
      "note": "score 10: 2 insiders bought $363,388 in 30 days (last 2026-11-27); Director GRAY STEVEN D bought $200,159 on 2026-11-25"
+    },
+    {
+     "strategy": "terminal_top_signals",
+     "symbol": "GAM",
+     "signal_date": "2026-12-02",
+     "entry_date": "2026-12-03",
+     "exit_date": "2026-12-31",
+     "entry": 56.0,
+     "exit": 54.21,
+     "return_pct": -3.49,
+     "spy_return_pct": -0.15,
+     "excess_pct": -3.34,
+     "exit_reason": "held 20 days",
+     "size_x": 1.0,
+     "stop_pct": 6.8,
+     "industry": "00",
+     "note": "score 11: 3 insiders bought $331,678 in 30 days (last 2026-12-01); Insider DAVIDSON SPENCER bought $220,000 on 2026-12-01"
     }
    ],
    "equity": [
@@ -3819,15 +3824,10 @@
     ],
     [
      "2026-12-30",
-     99013.81
+     98895.68
     ]
    ],
    "events": [
-    {
-     "date": "2026-12-29",
-     "sym": "FBLG",
-     "what": "NO_TRADE: penny stock or too thinly traded (under $1 or under $1M a day)"
-    },
     {
      "date": "2026-12-29",
      "sym": "KLXE",
@@ -3897,10 +3897,15 @@
      "date": "2026-12-31",
      "sym": "LRCX",
      "what": "TRADE: score 9: 4 politicians bought (~$177,000, last filed 2026-12-22); top gainer today: +3.8%. Bought $1,981 (2.0% of the portfolio, the 2% cap) at the 2026-12-30 open, 181.57; RSI 43 is neutral"
+    },
+    {
+     "date": "2027-01-01",
+     "sym": "GAM",
+     "what": "sold at 54.21 on 2026-12-31 (held 20 days)"
     }
    ],
-   "margin_vs_spy_pct": 2.77,
-   "gbp100_now": 99.01,
+   "margin_vs_spy_pct": 2.66,
+   "gbp100_now": 98.9,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -4123,12 +4128,12 @@
    "label": "2+ insiders each buy $25k+ within 30 days in a smaller company ($1M-$20M traded a day)",
    "hold_days": 60,
    "started": "2026-11-02",
-   "value": 100538.74,
+   "value": 100489.95,
    "paused": false,
-   "drawdown_pct": -2.39,
+   "drawdown_pct": -2.44,
    "max_drawdown_pct": -6.62,
    "stops_hit": 0,
-   "return_pct": 0.54,
+   "return_pct": 0.49,
    "cash": 1927.58,
    "open": [
     {
@@ -4182,11 +4187,11 @@
     {
      "symbol": "KYN",
      "since": "2026-11-09",
-     "value": 2217.16,
-     "return_pct": 10.81,
+     "value": 2197.28,
+     "return_pct": 9.82,
      "why": "2 insiders each bought $25k+ within 30 days",
      "spy_same_days_pct": -1.34,
-     "excess_pct": 12.15,
+     "excess_pct": 11.16,
      "size_x": 1.0,
      "stop_pct": 6.4,
      "industry": ""
@@ -4590,11 +4595,11 @@
     {
      "symbol": "NXG",
      "since": "2026-11-23",
-     "value": 2195.55,
-     "return_pct": 13.16,
+     "value": 2166.64,
+     "return_pct": 11.67,
      "why": "2 insiders each bought $25k+ within 30 days",
      "spy_same_days_pct": 1.06,
-     "excess_pct": 12.1,
+     "excess_pct": 10.61,
      "size_x": 1.0,
      "stop_pct": 15.0,
      "industry": ""
@@ -4733,12 +4738,14 @@
     }
    ],
    "invested_pct": 98.1,
-   "open_excess_pct": 4.08,
-   "skill_vs_spy_pct": 1.09,
+   "open_excess_pct": 4.03,
+   "skill_vs_spy_pct": 1.04,
    "trades_measured": 50,
    "trades_beating_spy_pct": 50.0,
    "pending": [
-    "MITT"
+    "MITT",
+    "BORR",
+    "GAM"
    ],
    "closed_trades": 0,
    "win_pct": null,
@@ -4909,7 +4916,7 @@
     ],
     [
      "2026-12-30",
-     100538.74
+     100489.95
     ]
    ],
    "events": [
@@ -4989,8 +4996,8 @@
      "what": "NO_TRADE: all 50 slots are full"
     }
    ],
-   "margin_vs_spy_pct": 4.3,
-   "gbp100_now": 100.54,
+   "margin_vs_spy_pct": 4.25,
+   "gbp100_now": 100.49,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -4998,12 +5005,12 @@
    "label": "Research setup: a smaller company, 2+ insiders each buying $25k+ within 30 days, operating cash flow above profit (added 4 Nov 2026)",
    "hold_days": 60,
    "started": "2026-11-04",
-   "value": 99491.84,
+   "value": 99407.05,
    "paused": false,
-   "drawdown_pct": -2.23,
+   "drawdown_pct": -2.31,
    "max_drawdown_pct": -4.09,
    "stops_hit": 0,
-   "return_pct": -0.51,
+   "return_pct": -0.59,
    "cash": 32296.04,
    "open": [
     {
@@ -5393,11 +5400,11 @@
     {
      "symbol": "EML",
      "since": "2026-12-21",
-     "value": 1961.41,
-     "return_pct": -2.64,
+     "value": 1876.62,
+     "return_pct": -6.85,
      "why": "research setup: 4 insiders bought $119,605 in total within 30 days (EVERETS JOHN, Galbato Chan, MITAROTONDA JAMES A, Scott Peggy); 4 officers or directors e",
      "spy_same_days_pct": -0.24,
-     "excess_pct": -2.4,
+     "excess_pct": -6.61,
      "size_x": 1.0,
      "stop_pct": 12.6,
      "industry": "Cutlery, Handtools & General Hardware"
@@ -5416,8 +5423,8 @@
     }
    ],
    "invested_pct": 67.5,
-   "open_excess_pct": 2.23,
-   "skill_vs_spy_pct": -0.51,
+   "open_excess_pct": 2.12,
+   "skill_vs_spy_pct": -0.64,
    "trades_measured": 34,
    "trades_beating_spy_pct": 35.3,
    "pending": [
@@ -5580,7 +5587,7 @@
     ],
     [
      "2026-12-30",
-     99491.84
+     99407.05
     ]
    ],
    "events": [
@@ -5660,8 +5667,8 @@
      "what": "NO_TRADE: already 4 positions in the same industry (Pharmaceutical Preparations)"
     }
    ],
-   "margin_vs_spy_pct": 3.25,
-   "gbp100_now": 99.49,
+   "margin_vs_spy_pct": 3.17,
+   "gbp100_now": 99.41,
    "yearly_pace_pct": null,
    "years_to_10000_at_pace": null
   },
@@ -6169,27 +6176,17 @@
     "invested_pct": 38.6,
     "margin_vs_spy_pct": 4.74,
     "gbp100_now": 100.98,
-    "days_live": 57
+    "days_live": 58
    },
    {
     "strategy": "insider_big_250k",
-    "skill_vs_spy_pct": 3.04,
+    "skill_vs_spy_pct": 3.02,
     "trades_measured": 50,
     "trades_beating_spy_pct": 60.0,
     "invested_pct": 100.0,
-    "margin_vs_spy_pct": 3.93,
-    "gbp100_now": 100.17,
-    "days_live": 60
-   },
-   {
-    "strategy": "insider_cluster2_smallcap",
-    "skill_vs_spy_pct": 1.09,
-    "trades_measured": 50,
-    "trades_beating_spy_pct": 50.0,
-    "invested_pct": 98.1,
-    "margin_vs_spy_pct": 4.3,
-    "gbp100_now": 100.54,
-    "days_live": 59
+    "margin_vs_spy_pct": 3.91,
+    "gbp100_now": 100.15,
+    "days_live": 61
    },
    {
     "strategy": "congress_big_100k",
@@ -6199,6 +6196,16 @@
     "invested_pct": 12.4,
     "margin_vs_spy_pct": 4.2,
     "gbp100_now": 100.44,
+    "days_live": 61
+   },
+   {
+    "strategy": "insider_cluster2_smallcap",
+    "skill_vs_spy_pct": 1.04,
+    "trades_measured": 50,
+    "trades_beating_spy_pct": 50.0,
+    "invested_pct": 98.1,
+    "margin_vs_spy_pct": 4.25,
+    "gbp100_now": 100.49,
     "days_live": 60
    },
    {
@@ -6209,37 +6216,37 @@
     "invested_pct": 98.4,
     "margin_vs_spy_pct": 3.23,
     "gbp100_now": 99.47,
-    "days_live": 60
+    "days_live": 61
    },
    {
     "strategy": "terminal_top_signals",
-    "skill_vs_spy_pct": -0.1,
+    "skill_vs_spy_pct": -0.16,
     "trades_measured": 102,
     "trades_beating_spy_pct": 42.2,
-    "invested_pct": 94.2,
-    "margin_vs_spy_pct": 2.77,
-    "gbp100_now": 99.01,
-    "days_live": 60
+    "invested_pct": 92.3,
+    "margin_vs_spy_pct": 2.66,
+    "gbp100_now": 98.9,
+    "days_live": 61
    },
    {
     "strategy": "congress_cluster3",
-    "skill_vs_spy_pct": -0.21,
+    "skill_vs_spy_pct": -0.19,
     "trades_measured": 46,
     "trades_beating_spy_pct": 32.6,
     "invested_pct": 92.8,
-    "margin_vs_spy_pct": 3.44,
-    "gbp100_now": 99.68,
-    "days_live": 60
+    "margin_vs_spy_pct": 3.46,
+    "gbp100_now": 99.7,
+    "days_live": 61
    },
    {
     "strategy": "research_setup",
-    "skill_vs_spy_pct": -0.51,
+    "skill_vs_spy_pct": -0.64,
     "trades_measured": 34,
     "trades_beating_spy_pct": 35.3,
     "invested_pct": 67.5,
-    "margin_vs_spy_pct": 3.25,
-    "gbp100_now": 99.49,
-    "days_live": 57
+    "margin_vs_spy_pct": 3.17,
+    "gbp100_now": 99.41,
+    "days_live": 58
    }
   ],
   "leader": "research_setup_trend",
