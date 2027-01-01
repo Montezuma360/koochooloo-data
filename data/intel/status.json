@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:19:57Z",
+ "updated": "2027-01-01T02:21:06Z",
  "market_open": false,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
@@ -13,16 +13,16 @@
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2027-01-01T02:19:57Z",
+   "last_try": "2027-01-01T02:21:06Z",
    "result": "3 perpetuals",
-   "last_ok": "2027-01-01T02:19:57Z",
+   "last_ok": "2027-01-01T02:21:06Z",
    "seconds": 0.2,
    "every_minutes": 1
   },
   "crypto_fear_greed": {
-   "last_try": "2027-01-01T01:21:39Z",
+   "last_try": "2027-01-01T02:21:06Z",
    "result": "19 (Extreme Fear)",
-   "last_ok": "2027-01-01T01:21:39Z",
+   "last_ok": "2027-01-01T02:21:06Z",
    "seconds": 0.3,
    "every_minutes": 60
   },
@@ -41,10 +41,10 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2027-01-01T02:19:57Z",
+   "last_try": "2027-01-01T02:21:06Z",
    "result": "30 quotes",
-   "last_ok": "2027-01-01T02:19:57Z",
-   "seconds": 1.0,
+   "last_ok": "2027-01-01T02:21:06Z",
+   "seconds": 1.3,
    "every_minutes": 1
   },
   "ecb_fx": {
@@ -62,17 +62,17 @@
    "every_minutes": 30
   },
   "calendar": {
-   "last_try": "2027-01-01T01:21:39Z",
+   "last_try": "2027-01-01T02:21:06Z",
    "result": "38 events, 0 high-impact still to come",
-   "last_ok": "2027-01-01T01:21:39Z",
-   "seconds": 0.3,
+   "last_ok": "2027-01-01T02:21:06Z",
+   "seconds": 0.1,
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2027-01-01T02:19:57Z",
+   "last_try": "2027-01-01T02:21:06Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2027-01-01T02:19:57Z",
-   "seconds": 2.1,
+   "last_ok": "2027-01-01T02:21:06Z",
+   "seconds": 3.0,
    "every_minutes": 1
   },
   "sec_filings": {
@@ -91,10 +91,10 @@
    "error": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
   },
   "fear_greed": {
-   "last_try": "2027-01-01T01:21:39Z",
+   "last_try": "2027-01-01T02:21:06Z",
    "result": "34.6 (Fear), 6 parts",
-   "last_ok": "2027-01-01T01:21:39Z",
-   "seconds": 0.9,
+   "last_ok": "2027-01-01T02:21:06Z",
+   "seconds": 1.0,
    "every_minutes": 60
   },
   "stocktwits": {
@@ -105,10 +105,10 @@
    "every_minutes": 15
   },
   "reddit_forums": {
-   "last_try": "2027-01-01T01:51:38Z",
+   "last_try": "2027-01-01T02:21:06Z",
    "result": "5 forums",
-   "last_ok": "2027-01-01T01:51:38Z",
-   "seconds": 1.7,
+   "last_ok": "2027-01-01T02:21:06Z",
+   "seconds": 1.6,
    "every_minutes": 30
   },
   "finnhub": {
@@ -119,17 +119,17 @@
    "every_minutes": 60
   },
   "crypto_sectors": {
-   "last_try": "2027-01-01T01:21:39Z",
-   "result": "382 sectors; best SocialFi +4.5%, worst Optimism Superchain Ecosystem -9.5%",
-   "last_ok": "2027-01-01T01:21:39Z",
+   "last_try": "2027-01-01T02:21:06Z",
+   "result": "382 sectors; best SocialFi +5.3%, worst Binance Alpha Spotlight -8.9%",
+   "last_ok": "2027-01-01T02:21:06Z",
    "seconds": 0.1,
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2027-01-01T02:19:57Z",
-   "result": "BTC 49240.6, ETH 1591.19, SOL 59.66 from 3 exchanges",
-   "last_ok": "2027-01-01T02:19:57Z",
-   "seconds": 0.7,
+   "last_try": "2027-01-01T02:21:06Z",
+   "result": "BTC 49269.45, ETH 1590.46, SOL 59.65 from 3 exchanges",
+   "last_ok": "2027-01-01T02:21:06Z",
+   "seconds": 1.3,
    "every_minutes": 1
   }
  }
