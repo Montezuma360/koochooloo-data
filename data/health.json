@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:29:26Z",
+ "updated": "2027-01-02T01:31:11Z",
  "healthy": false,
  "problems": [
   "intelligence: 1 part(s) failed"
@@ -9,8 +9,8 @@
  "repo_size_mb": 203.5,
  "feeds": {
   "prices": {
-   "updated": "2027-01-02T01:25:43Z",
-   "age_hours": 0.06,
+   "updated": "2027-01-02T01:30:57Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {},
@@ -19,8 +19,8 @@
    "on_target": null
   },
   "sec_insiders": {
-   "updated": "2027-01-02T01:25:46Z",
-   "age_hours": 0.06,
+   "updated": "2027-01-02T01:31:03Z",
+   "age_hours": 0.0,
    "stale_after_hours": 31,
    "stale": false,
    "failed_parts": {},
@@ -29,8 +29,8 @@
    "on_target": null
   },
   "signals": {
-   "updated": "2027-01-02T01:26:01Z",
-   "age_hours": 0.06,
+   "updated": "2027-01-02T01:31:11Z",
+   "age_hours": 0.0,
    "stale_after_hours": 3,
    "stale": false,
    "failed_parts": {},
@@ -40,7 +40,7 @@
   },
   "treasury_rates": {
    "updated": "2027-01-02T01:15:47Z",
-   "age_hours": 0.23,
+   "age_hours": 0.26,
    "stale_after_hours": 26,
    "stale": false,
    "failed_parts": {},
@@ -48,7 +48,7 @@
   },
   "alt_data": {
    "updated": "2027-01-01T03:55:14Z",
-   "age_hours": 21.57,
+   "age_hours": 21.6,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {},
@@ -56,15 +56,15 @@
   },
   "paper_trading": {
    "updated": "2027-01-01T03:48:36+00:00",
-   "age_hours": 21.68,
+   "age_hours": 21.71,
    "stale_after_hours": 60,
    "stale": false,
    "failed_parts": {},
    "ok": true
   },
   "intelligence": {
-   "updated": "2027-01-02T01:25:48Z",
-   "age_hours": 0.06,
+   "updated": "2027-01-02T01:31:06Z",
+   "age_hours": 0.0,
    "stale_after_hours": 2,
    "stale": false,
    "failed_parts": {
@@ -77,8 +77,8 @@
  },
  "workflows": {
   "Caesar's voice": {
-   "last": "skipped",
-   "at": "2027-01-02T01:29:20Z",
+   "last": "success",
+   "at": "2027-01-02T01:30:49Z",
    "failures_in_last_100": 0,
    "runs_in_last_100": 49
   },
@@ -86,13 +86,13 @@
    "last": "success",
    "at": "2027-01-02T01:29:17Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 48
+   "runs_in_last_100": 46
   },
   "Refresh signals and dashboard": {
    "last": "success",
-   "at": "2027-01-02T01:18:48Z",
+   "at": "2027-01-02T01:30:10Z",
    "failures_in_last_100": 0,
-   "runs_in_last_100": 1
+   "runs_in_last_100": 2
   },
   "Refresh brain data": {
    "last": "success",
