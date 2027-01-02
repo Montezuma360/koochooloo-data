@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:40:50Z",
+ "updated": "2027-01-02T03:45:58Z",
  "market_open": false,
  "failed": {
   "options": "RuntimeError: all option chains failed: {'SPY': \"<HTTPError 403: 'Forbidden'>\", 'QQQ': \"<HTTPError 403: 'Forbidden'>\", 'IWM': \"<HTTPError 403: 'Forbidden'>\", 'AAPL': \"<HTTPError 403: 'Forbidden'>\", 'NVDA': \"<HTTPEr"
@@ -13,9 +13,9 @@
    "every_minutes": 15
   },
   "crypto_derivatives": {
-   "last_try": "2027-01-02T03:40:50Z",
+   "last_try": "2027-01-02T03:45:58Z",
    "result": "3 perpetuals",
-   "last_ok": "2027-01-02T03:40:50Z",
+   "last_ok": "2027-01-02T03:45:58Z",
    "seconds": 0.2,
    "every_minutes": 1
   },
@@ -27,9 +27,9 @@
    "every_minutes": 60
   },
   "onchain": {
-   "last_try": "2027-01-02T03:40:50Z",
+   "last_try": "2027-01-02T03:45:58Z",
    "result": "block 982707, 1 sat/vB",
-   "last_ok": "2027-01-02T03:40:50Z",
+   "last_ok": "2027-01-02T03:45:58Z",
    "seconds": 1.9,
    "every_minutes": 5
   },
@@ -41,9 +41,9 @@
    "every_minutes": 360
   },
   "futures_fx": {
-   "last_try": "2027-01-02T03:40:50Z",
+   "last_try": "2027-01-02T03:45:58Z",
    "result": "30 quotes",
-   "last_ok": "2027-01-02T03:40:50Z",
+   "last_ok": "2027-01-02T03:45:58Z",
    "seconds": 1.7,
    "every_minutes": 1
   },
@@ -69,17 +69,17 @@
    "every_minutes": 60
   },
   "news": {
-   "last_try": "2027-01-02T03:40:50Z",
+   "last_try": "2027-01-02T03:45:58Z",
    "result": "0 new headlines from 15 feeds",
-   "last_ok": "2027-01-02T03:40:50Z",
-   "seconds": 3.0,
+   "last_ok": "2027-01-02T03:45:58Z",
+   "seconds": 2.6,
    "every_minutes": 1
   },
   "sec_filings": {
-   "last_try": "2027-01-02T03:40:50Z",
+   "last_try": "2027-01-02T03:45:58Z",
    "result": "14 new filings (0 with a red flag)",
-   "last_ok": "2027-01-02T03:40:50Z",
-   "seconds": 7.8,
+   "last_ok": "2027-01-02T03:45:58Z",
+   "seconds": 12.6,
    "every_minutes": 2
   },
   "options": {
@@ -126,9 +126,9 @@
    "every_minutes": 60
   },
   "crypto_live": {
-   "last_try": "2027-01-02T03:40:50Z",
-   "result": "BTC 47305.16, ETH 1545.66, SOL 58.08 from 3 exchanges",
-   "last_ok": "2027-01-02T03:40:50Z",
+   "last_try": "2027-01-02T03:45:58Z",
+   "result": "BTC 47305.45, ETH 1544.39, SOL 58.15 from 3 exchanges",
+   "last_ok": "2027-01-02T03:45:58Z",
    "seconds": 1.1,
    "every_minutes": 1
   }
